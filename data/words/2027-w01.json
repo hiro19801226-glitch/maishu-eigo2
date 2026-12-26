@@ -1,0 +1,95 @@
+{
+  "$schema": "../words.schema.json",
+  "words": [
+    {
+      "id": "animals-dog",
+      "word": "dog",
+      "meaning_ja": "犬",
+      "theme": "animals",
+      "grade_band": "3-4",
+      "example_en": "My dog runs fast.",
+      "example_ja": "わたしの犬は、走るのがはやいです。"
+    },
+    {
+      "id": "animals-cat",
+      "word": "cat",
+      "meaning_ja": "ねこ",
+      "theme": "animals",
+      "grade_band": "3-4",
+      "example_en": "I have a white cat.",
+      "example_ja": "わたしは白いねこをかっています。"
+    },
+    {
+      "id": "animals-rabbit",
+      "word": "rabbit",
+      "meaning_ja": "うさぎ",
+      "theme": "animals",
+      "grade_band": "3-4",
+      "example_en": "The rabbit has long ears.",
+      "example_ja": "そのうさぎは、耳が長いです。"
+    },
+    {
+      "id": "animals-elephant",
+      "word": "elephant",
+      "meaning_ja": "ぞう",
+      "theme": "animals",
+      "grade_band": "5-6",
+      "example_en": "The elephant is very big.",
+      "example_ja": "そのぞうは、とても大きいです。"
+    },
+    {
+      "id": "animals-penguin",
+      "word": "penguin",
+      "meaning_ja": "ペンギン",
+      "theme": "animals",
+      "grade_band": "5-6",
+      "example_en": "This penguin can swim fast.",
+      "example_ja": "このペンギンは、はやくおよげます。"
+    },
+    {
+      "id": "colors-red",
+      "word": "red",
+      "meaning_ja": "赤",
+      "theme": "colors",
+      "grade_band": "3-4",
+      "example_en": "This apple is red.",
+      "example_ja": "このりんごは赤いです。"
+    },
+    {
+      "id": "colors-blue",
+      "word": "blue",
+      "meaning_ja": "青",
+      "theme": "colors",
+      "grade_band": "3-4",
+      "example_en": "The sky is blue.",
+      "example_ja": "空は青いです。"
+    },
+    {
+      "id": "colors-yellow",
+      "word": "yellow",
+      "meaning_ja": "黄色",
+      "theme": "colors",
+      "grade_band": "3-4",
+      "example_en": "I like yellow flowers.",
+      "example_ja": "わたしは黄色い花がすきです。"
+    },
+    {
+      "id": "colors-green",
+      "word": "green",
+      "meaning_ja": "みどり",
+      "theme": "colors",
+      "grade_band": "3-4",
+      "example_en": "Look at the green frog.",
+      "example_ja": "みどり色のカエルを見て。"
+    },
+    {
+      "id": "colors-purple",
+      "word": "purple",
+      "meaning_ja": "むらさき",
+      "theme": "colors",
+      "grade_band": "5-6",
+      "example_en": "She has a purple bag.",
+      "example_ja": "かのじょは、むらさき色のかばんをもっています。"
+    }
+  ]
+}

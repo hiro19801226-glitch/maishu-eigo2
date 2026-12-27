@@ -1,0 +1,227 @@
+[
+  {
+    "id": "weather-sun",
+    "word": "sun",
+    "meaning_ja": "太陽",
+    "theme": "weather",
+    "grade_band": "3-4",
+    "example_en": "The sun rises in the east.",
+    "example_ja": "太陽は東からのぼります。"
+  },
+  {
+    "id": "weather-cloud",
+    "word": "cloud",
+    "meaning_ja": "雲",
+    "theme": "weather",
+    "grade_band": "3-4",
+    "example_en": "That cloud looks like a whale.",
+    "example_ja": "あの雲は、くじらみたいに見えます。"
+  },
+  {
+    "id": "weather-cherry-blossom",
+    "word": "cherry blossom",
+    "meaning_ja": "さくらの花",
+    "theme": "weather",
+    "grade_band": "3-4",
+    "example_en": "The cherry blossoms are beautiful.",
+    "example_ja": "さくらの花がきれいです。"
+  },
+  {
+    "id": "weather-sunset",
+    "word": "sunset",
+    "meaning_ja": "日の入り、夕焼け",
+    "theme": "weather",
+    "grade_band": "5-6",
+    "example_en": "We watched the sunset from the beach.",
+    "example_ja": "わたしたちは海辺から夕焼けを見ました。"
+  },
+  {
+    "id": "weather-humid",
+    "word": "humid",
+    "meaning_ja": "むし暑い",
+    "theme": "weather",
+    "grade_band": "5-6",
+    "example_en": "It is humid before the rain.",
+    "example_ja": "雨の前は、むし暑くなります。"
+  },
+  {
+    "id": "weather-lightning",
+    "word": "lightning",
+    "meaning_ja": "いなずま、いなびかり",
+    "theme": "weather",
+    "grade_band": "5-6",
+    "example_en": "I saw lightning in the dark sky.",
+    "example_ja": "暗い空に、いなずまが見えました。"
+  },
+  {
+    "id": "food-water",
+    "word": "water",
+    "meaning_ja": "水",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "Drink some water after you run.",
+    "example_ja": "走ったあとは、水を飲みましょう。"
+  },
+  {
+    "id": "food-curry",
+    "word": "curry",
+    "meaning_ja": "カレー",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "We eat curry every Friday.",
+    "example_ja": "わたしたちは毎週金曜日に、カレーを食べます。"
+  },
+  {
+    "id": "food-pancake",
+    "word": "pancake",
+    "meaning_ja": "パンケーキ、ホットケーキ",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "Dad makes pancakes on Sunday mornings.",
+    "example_ja": "お父さんは日曜日の朝に、パンケーキを作ります。"
+  },
+  {
+    "id": "food-watermelon",
+    "word": "watermelon",
+    "meaning_ja": "すいか",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "We shared a big watermelon.",
+    "example_ja": "みんなで大きなすいかを分けました。"
+  },
+  {
+    "id": "food-mushroom",
+    "word": "mushroom",
+    "meaning_ja": "きのこ",
+    "theme": "food",
+    "grade_band": "5-6",
+    "example_en": "Some mushrooms are not safe to eat.",
+    "example_ja": "食べると危ないきのこもあります。"
+  },
+  {
+    "id": "food-pork",
+    "word": "pork",
+    "meaning_ja": "ぶた肉",
+    "theme": "food",
+    "grade_band": "5-6",
+    "example_en": "He put pork in the fried rice.",
+    "example_ja": "かれはチャーハンに、ぶた肉を入れました。"
+  },
+  {
+    "id": "food-honey",
+    "word": "honey",
+    "meaning_ja": "はちみつ",
+    "theme": "food",
+    "grade_band": "5-6",
+    "example_en": "Bees make honey from flowers.",
+    "example_ja": "みつばちは、花からはちみつを作ります。"
+  },
+  {
+    "id": "sports-ball",
+    "word": "ball",
+    "meaning_ja": "ボール",
+    "theme": "sports",
+    "grade_band": "3-4",
+    "example_en": "The ball is under the bench.",
+    "example_ja": "ボールはベンチの下にあります。"
+  },
+  {
+    "id": "sports-team",
+    "word": "team",
+    "meaning_ja": "チーム",
+    "theme": "sports",
+    "grade_band": "3-4",
+    "example_en": "Which team do you support?",
+    "example_ja": "あなたはどのチームをおうえんしていますか。"
+  },
+  {
+    "id": "sports-hiking",
+    "word": "hiking",
+    "meaning_ja": "ハイキング",
+    "theme": "sports",
+    "grade_band": "5-6",
+    "example_en": "Wear a hat when you go hiking.",
+    "example_ja": "ハイキングに行くときは、ぼうしをかぶりましょう。"
+  },
+  {
+    "id": "sports-track-and-field",
+    "word": "track and field",
+    "meaning_ja": "陸上競技",
+    "theme": "sports",
+    "grade_band": "5-6",
+    "example_en": "She does track and field at school.",
+    "example_ja": "かのじょは学校で陸上競技をしています。"
+  },
+  {
+    "id": "sports-boxing",
+    "word": "boxing",
+    "meaning_ja": "ボクシング",
+    "theme": "sports",
+    "grade_band": "5-6",
+    "example_en": "Boxing gloves are big and soft.",
+    "example_ja": "ボクシングのグローブは、大きくてやわらかいです。"
+  },
+  {
+    "id": "sports-coach",
+    "word": "coach",
+    "meaning_ja": "コーチ",
+    "theme": "sports",
+    "grade_band": "5-6",
+    "example_en": "Our coach gives good advice.",
+    "example_ja": "わたしたちのコーチは、いいアドバイスをくれます。"
+  },
+  {
+    "id": "actions-cut",
+    "word": "cut",
+    "meaning_ja": "切る",
+    "theme": "actions",
+    "grade_band": "3-4",
+    "example_en": "I will cut the bread.",
+    "example_ja": "わたしがパンを切ります。"
+  },
+  {
+    "id": "actions-kick",
+    "word": "kick",
+    "meaning_ja": "ける",
+    "theme": "actions",
+    "grade_band": "3-4",
+    "example_en": "Kick the ball with your left foot.",
+    "example_ja": "左足でボールをけってください。"
+  },
+  {
+    "id": "actions-climb",
+    "word": "climb",
+    "meaning_ja": "登る",
+    "theme": "actions",
+    "grade_band": "3-4",
+    "example_en": "Cats can climb trees.",
+    "example_ja": "ねこは木に登れます。"
+  },
+  {
+    "id": "actions-plant",
+    "word": "plant",
+    "meaning_ja": "植える",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "We planted flowers in the garden.",
+    "example_ja": "わたしたちは庭に花を植えました。"
+  },
+  {
+    "id": "actions-enjoy",
+    "word": "enjoy",
+    "meaning_ja": "楽しむ",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "Did you enjoy the trip?",
+    "example_ja": "旅行を楽しみましたか。"
+  },
+  {
+    "id": "actions-visit",
+    "word": "visit",
+    "meaning_ja": "おとずれる、訪問する",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "I visited my aunt last weekend.",
+    "example_ja": "わたしは先週末、おばの家をおとずれました。"
+  }
+]

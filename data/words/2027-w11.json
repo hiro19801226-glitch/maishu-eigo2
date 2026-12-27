@@ -1,0 +1,227 @@
+[
+  {
+    "id": "school-teacher",
+    "word": "teacher",
+    "meaning_ja": "先生",
+    "theme": "school",
+    "grade_band": "3-4",
+    "example_en": "Our teacher is very funny.",
+    "example_ja": "わたしたちの先生は、とてもおもしろいです。"
+  },
+  {
+    "id": "school-test",
+    "word": "test",
+    "meaning_ja": "テスト",
+    "theme": "school",
+    "grade_band": "3-4",
+    "example_en": "We have a math test today.",
+    "example_ja": "今日は算数のテストがあります。"
+  },
+  {
+    "id": "school-graduation",
+    "word": "graduation",
+    "meaning_ja": "卒業、卒業式",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "We sang a song at graduation.",
+    "example_ja": "わたしたちは卒業式で歌を歌いました。"
+  },
+  {
+    "id": "school-report-card",
+    "word": "report card",
+    "meaning_ja": "通知表",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "I showed my report card to Dad.",
+    "example_ja": "わたしはお父さんに通知表を見せました。"
+  },
+  {
+    "id": "school-field-trip",
+    "word": "field trip",
+    "meaning_ja": "遠足",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "We went to a farm on our field trip.",
+    "example_ja": "わたしたちは遠足で農場に行きました。"
+  },
+  {
+    "id": "school-principal",
+    "word": "principal",
+    "meaning_ja": "校長先生",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "The principal shook my hand.",
+    "example_ja": "校長先生が、わたしとあくしゅをしてくれました。"
+  },
+  {
+    "id": "school-home-economics",
+    "word": "home economics",
+    "meaning_ja": "家庭科",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "We cooked eggs in home economics.",
+    "example_ja": "わたしたちは家庭科で、たまご料理を作りました。"
+  },
+  {
+    "id": "animals-chicken",
+    "word": "chicken",
+    "meaning_ja": "にわとり",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "The chicken laid an egg this morning.",
+    "example_ja": "けさ、にわとりがたまごを産みました。"
+  },
+  {
+    "id": "animals-puppy",
+    "word": "puppy",
+    "meaning_ja": "子犬",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "The puppy follows me everywhere.",
+    "example_ja": "その子犬は、どこにでもついてきます。"
+  },
+  {
+    "id": "animals-shark",
+    "word": "shark",
+    "meaning_ja": "さめ",
+    "theme": "animals",
+    "grade_band": "5-6",
+    "example_en": "Sharks have sharp teeth.",
+    "example_ja": "さめの歯は、するどいです。"
+  },
+  {
+    "id": "animals-seal",
+    "word": "seal",
+    "meaning_ja": "あざらし",
+    "theme": "animals",
+    "grade_band": "5-6",
+    "example_en": "The seal is lying on the ice.",
+    "example_ja": "あざらしが氷の上でねそべっています。"
+  },
+  {
+    "id": "animals-crocodile",
+    "word": "crocodile",
+    "meaning_ja": "わに",
+    "theme": "animals",
+    "grade_band": "5-6",
+    "example_en": "The crocodile opened its mouth wide.",
+    "example_ja": "わにが口を大きく開けました。"
+  },
+  {
+    "id": "animals-parrot",
+    "word": "parrot",
+    "meaning_ja": "オウム",
+    "theme": "animals",
+    "grade_band": "5-6",
+    "example_en": "This parrot can say my name.",
+    "example_ja": "このオウムは、わたしの名前を言えます。"
+  },
+  {
+    "id": "actions-go",
+    "word": "go",
+    "meaning_ja": "行く",
+    "theme": "actions",
+    "grade_band": "3-4",
+    "example_en": "I go to the library on Saturdays.",
+    "example_ja": "わたしは土曜日に図書館へ行きます。"
+  },
+  {
+    "id": "actions-come",
+    "word": "come",
+    "meaning_ja": "来る",
+    "theme": "actions",
+    "grade_band": "3-4",
+    "example_en": "Come here, please.",
+    "example_ja": "こっちに来てください。"
+  },
+  {
+    "id": "actions-draw",
+    "word": "draw",
+    "meaning_ja": "絵をかく",
+    "theme": "actions",
+    "grade_band": "3-4",
+    "example_en": "I like to draw animals.",
+    "example_ja": "わたしは動物の絵をかくのが好きです。"
+  },
+  {
+    "id": "actions-catch",
+    "word": "catch",
+    "meaning_ja": "とる、つかまえる",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "Can you catch this ball?",
+    "example_ja": "このボールをとれますか。"
+  },
+  {
+    "id": "actions-choose",
+    "word": "choose",
+    "meaning_ja": "選ぶ",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "Choose one card from these.",
+    "example_ja": "この中から、カードを1まい選んでください。"
+  },
+  {
+    "id": "actions-practice",
+    "word": "practice",
+    "meaning_ja": "練習する",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "I practice the piano after dinner.",
+    "example_ja": "わたしは夕ごはんのあとに、ピアノを練習します。"
+  },
+  {
+    "id": "numbers-number",
+    "word": "number",
+    "meaning_ja": "数、番号",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "Say a number from one to ten.",
+    "example_ja": "1から10までの数を、1つ言ってください。"
+  },
+  {
+    "id": "numbers-fourth",
+    "word": "fourth",
+    "meaning_ja": "4番目の",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "April is the fourth month of the year.",
+    "example_ja": "4月は1年の4番目の月です。"
+  },
+  {
+    "id": "numbers-fifth",
+    "word": "fifth",
+    "meaning_ja": "5番目の",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "My seat is in the fifth row.",
+    "example_ja": "わたしの席は5番目の列です。"
+  },
+  {
+    "id": "numbers-last",
+    "word": "last",
+    "meaning_ja": "最後の",
+    "theme": "numbers",
+    "grade_band": "5-6",
+    "example_en": "This is the last page.",
+    "example_ja": "これが最後のページです。"
+  },
+  {
+    "id": "numbers-million",
+    "word": "million",
+    "meaning_ja": "100万（ひゃくまん）",
+    "theme": "numbers",
+    "grade_band": "5-6",
+    "example_en": "One million people live in this city.",
+    "example_ja": "この市には100万人が住んでいます。"
+  },
+  {
+    "id": "numbers-twice",
+    "word": "twice",
+    "meaning_ja": "2回、2倍",
+    "theme": "numbers",
+    "grade_band": "5-6",
+    "example_en": "I brush my teeth twice a day.",
+    "example_ja": "わたしは1日に2回、歯をみがきます。"
+  }
+]

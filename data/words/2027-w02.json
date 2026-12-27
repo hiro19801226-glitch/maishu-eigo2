@@ -1,0 +1,227 @@
+[
+  {
+    "id": "sports-badminton",
+    "word": "badminton",
+    "meaning_ja": "バドミントン",
+    "theme": "sports",
+    "grade_band": "3-4",
+    "example_en": "Let's play badminton in the park.",
+    "example_ja": "公園でバドミントンをしましょう。"
+  },
+  {
+    "id": "sports-table-tennis",
+    "word": "table tennis",
+    "meaning_ja": "たっきゅう",
+    "theme": "sports",
+    "grade_band": "3-4",
+    "example_en": "I am good at table tennis.",
+    "example_ja": "わたしはたっきゅうが得意です。"
+  },
+  {
+    "id": "sports-skiing",
+    "word": "skiing",
+    "meaning_ja": "スキー",
+    "theme": "sports",
+    "grade_band": "5-6",
+    "example_en": "We go skiing in winter.",
+    "example_ja": "わたしたちは冬にスキーに行きます。"
+  },
+  {
+    "id": "sports-skating",
+    "word": "skating",
+    "meaning_ja": "スケート",
+    "theme": "sports",
+    "grade_band": "5-6",
+    "example_en": "Skating is a lot of fun.",
+    "example_ja": "スケートはとても楽しいです。"
+  },
+  {
+    "id": "sports-rugby",
+    "word": "rugby",
+    "meaning_ja": "ラグビー",
+    "theme": "sports",
+    "grade_band": "5-6",
+    "example_en": "Rugby players are very strong.",
+    "example_ja": "ラグビーの選手はとても強いです。"
+  },
+  {
+    "id": "actions-walk",
+    "word": "walk",
+    "meaning_ja": "歩く",
+    "theme": "actions",
+    "grade_band": "3-4",
+    "example_en": "I walk to school every day.",
+    "example_ja": "わたしは毎日、歩いて学校に行きます。"
+  },
+  {
+    "id": "actions-eat",
+    "word": "eat",
+    "meaning_ja": "食べる",
+    "theme": "actions",
+    "grade_band": "3-4",
+    "example_en": "What do you eat for breakfast?",
+    "example_ja": "朝ごはんに何を食べますか。"
+  },
+  {
+    "id": "actions-write",
+    "word": "write",
+    "meaning_ja": "書く",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "Please write your name here.",
+    "example_ja": "ここに名前を書いてください。"
+  },
+  {
+    "id": "actions-wash",
+    "word": "wash",
+    "meaning_ja": "洗う",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "Wash your hands before lunch.",
+    "example_ja": "昼ごはんの前に手を洗いましょう。"
+  },
+  {
+    "id": "actions-study",
+    "word": "study",
+    "meaning_ja": "勉強する",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "They study in the library.",
+    "example_ja": "かれらは図書館で勉強します。"
+  },
+  {
+    "id": "body-hair",
+    "word": "hair",
+    "meaning_ja": "かみの毛",
+    "theme": "body",
+    "grade_band": "3-4",
+    "example_en": "She has long hair.",
+    "example_ja": "かのじょはかみの毛が長いです。"
+  },
+  {
+    "id": "body-finger",
+    "word": "finger",
+    "meaning_ja": "指",
+    "theme": "body",
+    "grade_band": "3-4",
+    "example_en": "How many fingers can you see?",
+    "example_ja": "指は何本見えますか。"
+  },
+  {
+    "id": "body-knee",
+    "word": "knee",
+    "meaning_ja": "ひざ",
+    "theme": "body",
+    "grade_band": "3-4",
+    "example_en": "The ball hit my knee.",
+    "example_ja": "ボールがわたしのひざに当たりました。"
+  },
+  {
+    "id": "body-neck",
+    "word": "neck",
+    "meaning_ja": "首",
+    "theme": "body",
+    "grade_band": "5-6",
+    "example_en": "A giraffe has a long neck.",
+    "example_ja": "キリンは首が長いです。"
+  },
+  {
+    "id": "body-shoulder",
+    "word": "shoulder",
+    "meaning_ja": "かた",
+    "theme": "body",
+    "grade_band": "5-6",
+    "example_en": "A bird is on my shoulder.",
+    "example_ja": "鳥がわたしのかたにとまっています。"
+  },
+  {
+    "id": "weather-hot",
+    "word": "hot",
+    "meaning_ja": "暑い、熱い",
+    "theme": "weather",
+    "grade_band": "3-4",
+    "example_en": "It is very hot today.",
+    "example_ja": "今日はとても暑いです。"
+  },
+  {
+    "id": "weather-cold",
+    "word": "cold",
+    "meaning_ja": "寒い、冷たい",
+    "theme": "weather",
+    "grade_band": "3-4",
+    "example_en": "The water is too cold.",
+    "example_ja": "水が冷たすぎます。"
+  },
+  {
+    "id": "weather-windy",
+    "word": "windy",
+    "meaning_ja": "風の強い",
+    "theme": "weather",
+    "grade_band": "5-6",
+    "example_en": "Is it windy outside?",
+    "example_ja": "外は風が強いですか。"
+  },
+  {
+    "id": "weather-warm",
+    "word": "warm",
+    "meaning_ja": "あたたかい",
+    "theme": "weather",
+    "grade_band": "5-6",
+    "example_en": "This room is nice and warm.",
+    "example_ja": "この部屋はあたたかくて気持ちがいいです。"
+  },
+  {
+    "id": "weather-cool",
+    "word": "cool",
+    "meaning_ja": "すずしい",
+    "theme": "weather",
+    "grade_band": "5-6",
+    "example_en": "It gets cool at night.",
+    "example_ja": "夜はすずしくなります。"
+  },
+  {
+    "id": "family-baby",
+    "word": "baby",
+    "meaning_ja": "赤ちゃん",
+    "theme": "family",
+    "grade_band": "3-4",
+    "example_en": "The baby is smiling at me.",
+    "example_ja": "赤ちゃんがわたしに笑いかけています。"
+  },
+  {
+    "id": "family-uncle",
+    "word": "uncle",
+    "meaning_ja": "おじさん、おじ",
+    "theme": "family",
+    "grade_band": "5-6",
+    "example_en": "My uncle drives a bus.",
+    "example_ja": "おじはバスを運転しています。"
+  },
+  {
+    "id": "family-aunt",
+    "word": "aunt",
+    "meaning_ja": "おばさん、おば",
+    "theme": "family",
+    "grade_band": "5-6",
+    "example_en": "This is a present from my aunt.",
+    "example_ja": "これはおばからのプレゼントです。"
+  },
+  {
+    "id": "family-cousin",
+    "word": "cousin",
+    "meaning_ja": "いとこ",
+    "theme": "family",
+    "grade_band": "5-6",
+    "example_en": "I play games with my cousin.",
+    "example_ja": "わたしはいとことゲームをします。"
+  },
+  {
+    "id": "family-parent",
+    "word": "parent",
+    "meaning_ja": "親",
+    "theme": "family",
+    "grade_band": "5-6",
+    "example_en": "Do your parents like music?",
+    "example_ja": "あなたの両親は音楽が好きですか。"
+  }
+]

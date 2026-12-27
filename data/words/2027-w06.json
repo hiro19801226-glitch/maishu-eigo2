@@ -1,0 +1,227 @@
+[
+  {
+    "id": "sports-marathon",
+    "word": "marathon",
+    "meaning_ja": "マラソン",
+    "theme": "sports",
+    "grade_band": "3-4",
+    "example_en": "My dad ran a marathon last year.",
+    "example_ja": "お父さんは去年、マラソンを走りました。"
+  },
+  {
+    "id": "sports-golf",
+    "word": "golf",
+    "meaning_ja": "ゴルフ",
+    "theme": "sports",
+    "grade_band": "3-4",
+    "example_en": "My grandfather plays golf on Sundays.",
+    "example_ja": "おじいさんは日曜日にゴルフをします。"
+  },
+  {
+    "id": "sports-snowboarding",
+    "word": "snowboarding",
+    "meaning_ja": "スノーボード",
+    "theme": "sports",
+    "grade_band": "5-6",
+    "example_en": "Snowboarding looks fun, but it is hard.",
+    "example_ja": "スノーボードは楽しそうですが、難しいです。"
+  },
+  {
+    "id": "sports-curling",
+    "word": "curling",
+    "meaning_ja": "カーリング",
+    "theme": "sports",
+    "grade_band": "5-6",
+    "example_en": "A curling team has four players.",
+    "example_ja": "カーリングは1チーム4人です。"
+  },
+  {
+    "id": "sports-ice-hockey",
+    "word": "ice hockey",
+    "meaning_ja": "アイスホッケー",
+    "theme": "sports",
+    "grade_band": "5-6",
+    "example_en": "Ice hockey is a fast sport.",
+    "example_ja": "アイスホッケーは、スピードのあるスポーツです。"
+  },
+  {
+    "id": "sports-handball",
+    "word": "handball",
+    "meaning_ja": "ハンドボール",
+    "theme": "sports",
+    "grade_band": "5-6",
+    "example_en": "In handball, you throw the ball into the goal.",
+    "example_ja": "ハンドボールでは、ボールをゴールに投げ入れます。"
+  },
+  {
+    "id": "body-toe",
+    "word": "toe",
+    "meaning_ja": "足の指",
+    "theme": "body",
+    "grade_band": "3-4",
+    "example_en": "My toes are cold.",
+    "example_ja": "足の指が冷たいです。"
+  },
+  {
+    "id": "body-thumb",
+    "word": "thumb",
+    "meaning_ja": "親指",
+    "theme": "body",
+    "grade_band": "3-4",
+    "example_en": "Put your thumb here.",
+    "example_ja": "ここに親指を置いてください。"
+  },
+  {
+    "id": "body-cheek",
+    "word": "cheek",
+    "meaning_ja": "ほお、ほっぺた",
+    "theme": "body",
+    "grade_band": "5-6",
+    "example_en": "Your cheeks are red.",
+    "example_ja": "あなたのほおが赤くなっています。"
+  },
+  {
+    "id": "body-chin",
+    "word": "chin",
+    "meaning_ja": "あご",
+    "theme": "body",
+    "grade_band": "5-6",
+    "example_en": "There is some rice on your chin.",
+    "example_ja": "あなたのあごに、ごはんつぶがついています。"
+  },
+  {
+    "id": "body-wrist",
+    "word": "wrist",
+    "meaning_ja": "手首",
+    "theme": "body",
+    "grade_band": "5-6",
+    "example_en": "She wears a watch on her wrist.",
+    "example_ja": "かのじょは手首に時計をつけています。"
+  },
+  {
+    "id": "body-chest",
+    "word": "chest",
+    "meaning_ja": "胸",
+    "theme": "body",
+    "grade_band": "5-6",
+    "example_en": "Put your hand on your chest.",
+    "example_ja": "胸に手を当ててください。"
+  },
+  {
+    "id": "food-chocolate",
+    "word": "chocolate",
+    "meaning_ja": "チョコレート",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "I made chocolate for my friends.",
+    "example_ja": "友だちのために、チョコレートを作りました。"
+  },
+  {
+    "id": "food-cookie",
+    "word": "cookie",
+    "meaning_ja": "クッキー",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "These cookies smell good.",
+    "example_ja": "このクッキーは、いいにおいがします。"
+  },
+  {
+    "id": "food-corn",
+    "word": "corn",
+    "meaning_ja": "とうもろこし",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "We ate corn at the summer festival.",
+    "example_ja": "わたしたちは夏祭りで、とうもろこしを食べました。"
+  },
+  {
+    "id": "food-potato",
+    "word": "potato",
+    "meaning_ja": "じゃがいも",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "Potatoes grow under the ground.",
+    "example_ja": "じゃがいもは土の中で育ちます。"
+  },
+  {
+    "id": "food-onion",
+    "word": "onion",
+    "meaning_ja": "たまねぎ",
+    "theme": "food",
+    "grade_band": "5-6",
+    "example_en": "Onions make me cry.",
+    "example_ja": "たまねぎのせいで、なみだが出ます。"
+  },
+  {
+    "id": "food-butter",
+    "word": "butter",
+    "meaning_ja": "バター",
+    "theme": "food",
+    "grade_band": "5-6",
+    "example_en": "I put butter on my toast.",
+    "example_ja": "わたしはトーストにバターをぬります。"
+  },
+  {
+    "id": "food-fruit",
+    "word": "fruit",
+    "meaning_ja": "果物",
+    "theme": "food",
+    "grade_band": "5-6",
+    "example_en": "Eat some fruit every day.",
+    "example_ja": "毎日、果物を食べましょう。"
+  },
+  {
+    "id": "actions-open",
+    "word": "open",
+    "meaning_ja": "開ける、開く",
+    "theme": "actions",
+    "grade_band": "3-4",
+    "example_en": "Please open the window.",
+    "example_ja": "まどを開けてください。"
+  },
+  {
+    "id": "actions-make",
+    "word": "make",
+    "meaning_ja": "作る",
+    "theme": "actions",
+    "grade_band": "3-4",
+    "example_en": "Let's make a paper airplane.",
+    "example_ja": "紙飛行機を作りましょう。"
+  },
+  {
+    "id": "actions-help",
+    "word": "help",
+    "meaning_ja": "手伝う、助ける",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "I help my mother in the kitchen.",
+    "example_ja": "わたしは台所で母を手伝います。"
+  },
+  {
+    "id": "actions-give",
+    "word": "give",
+    "meaning_ja": "あげる、あたえる",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "I will give you this ticket.",
+    "example_ja": "あなたに、このチケットをあげます。"
+  },
+  {
+    "id": "actions-find",
+    "word": "find",
+    "meaning_ja": "見つける",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "I can't find my key.",
+    "example_ja": "かぎが見つかりません。"
+  },
+  {
+    "id": "actions-wait",
+    "word": "wait",
+    "meaning_ja": "待つ",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "Please wait for me here.",
+    "example_ja": "ここでわたしを待っていてください。"
+  }
+]

@@ -1,0 +1,227 @@
+[
+  {
+    "id": "weather-umbrella",
+    "word": "umbrella",
+    "meaning_ja": "かさ",
+    "theme": "weather",
+    "grade_band": "3-4",
+    "example_en": "You don't need an umbrella today.",
+    "example_ja": "今日は、かさはいりません。"
+  },
+  {
+    "id": "weather-wet",
+    "word": "wet",
+    "meaning_ja": "ぬれた",
+    "theme": "weather",
+    "grade_band": "3-4",
+    "example_en": "My hat got wet in the rain.",
+    "example_ja": "雨で、ぼうしがぬれました。"
+  },
+  {
+    "id": "weather-thunder",
+    "word": "thunder",
+    "meaning_ja": "かみなり",
+    "theme": "weather",
+    "grade_band": "5-6",
+    "example_en": "The thunder was very loud.",
+    "example_ja": "かみなりの音が、とても大きかったです。"
+  },
+  {
+    "id": "weather-foggy",
+    "word": "foggy",
+    "meaning_ja": "きりの出た",
+    "theme": "weather",
+    "grade_band": "5-6",
+    "example_en": "It is foggy in the mountains.",
+    "example_ja": "山では、きりが出ています。"
+  },
+  {
+    "id": "weather-temperature",
+    "word": "temperature",
+    "meaning_ja": "気温、温度",
+    "theme": "weather",
+    "grade_band": "5-6",
+    "example_en": "The temperature is five degrees.",
+    "example_ja": "気温は5度です。"
+  },
+  {
+    "id": "weather-dry",
+    "word": "dry",
+    "meaning_ja": "かわいた",
+    "theme": "weather",
+    "grade_band": "5-6",
+    "example_en": "The air is dry in winter.",
+    "example_ja": "冬は空気がかわいています。"
+  },
+  {
+    "id": "sports-swimming",
+    "word": "swimming",
+    "meaning_ja": "水泳",
+    "theme": "sports",
+    "grade_band": "3-4",
+    "example_en": "Swimming is my favorite sport.",
+    "example_ja": "水泳は、わたしのいちばん好きなスポーツです。"
+  },
+  {
+    "id": "sports-sumo",
+    "word": "sumo",
+    "meaning_ja": "すもう",
+    "theme": "sports",
+    "grade_band": "3-4",
+    "example_en": "My grandmother watches sumo on TV.",
+    "example_ja": "おばあさんは、テレビですもうを見ます。"
+  },
+  {
+    "id": "sports-judo",
+    "word": "judo",
+    "meaning_ja": "じゅうどう",
+    "theme": "sports",
+    "grade_band": "5-6",
+    "example_en": "Judo began in Japan.",
+    "example_ja": "じゅうどうは日本で始まりました。"
+  },
+  {
+    "id": "sports-cycling",
+    "word": "cycling",
+    "meaning_ja": "サイクリング",
+    "theme": "sports",
+    "grade_band": "5-6",
+    "example_en": "We went cycling along the river.",
+    "example_ja": "わたしたちは川にそって、サイクリングをしました。"
+  },
+  {
+    "id": "sports-archery",
+    "word": "archery",
+    "meaning_ja": "アーチェリー",
+    "theme": "sports",
+    "grade_band": "5-6",
+    "example_en": "Archery is an Olympic sport.",
+    "example_ja": "アーチェリーは、オリンピックの種目です。"
+  },
+  {
+    "id": "sports-skateboarding",
+    "word": "skateboarding",
+    "meaning_ja": "スケートボード",
+    "theme": "sports",
+    "grade_band": "5-6",
+    "example_en": "Skateboarding in the street is dangerous.",
+    "example_ja": "道路でスケートボードをするのは危険です。"
+  },
+  {
+    "id": "body-lip",
+    "word": "lip",
+    "meaning_ja": "くちびる",
+    "theme": "body",
+    "grade_band": "3-4",
+    "example_en": "My lips are dry.",
+    "example_ja": "くちびるがかわいています。"
+  },
+  {
+    "id": "body-nail",
+    "word": "nail",
+    "meaning_ja": "つめ",
+    "theme": "body",
+    "grade_band": "3-4",
+    "example_en": "Cut your nails, please.",
+    "example_ja": "つめを切ってください。"
+  },
+  {
+    "id": "body-ankle",
+    "word": "ankle",
+    "meaning_ja": "足首",
+    "theme": "body",
+    "grade_band": "5-6",
+    "example_en": "I hurt my ankle during the race.",
+    "example_ja": "わたしは競走中に、足首を痛めました。"
+  },
+  {
+    "id": "body-forehead",
+    "word": "forehead",
+    "meaning_ja": "おでこ、ひたい",
+    "theme": "body",
+    "grade_band": "5-6",
+    "example_en": "Mom touched my forehead.",
+    "example_ja": "お母さんが、わたしのおでこにさわりました。"
+  },
+  {
+    "id": "body-heart",
+    "word": "heart",
+    "meaning_ja": "心臓、心",
+    "theme": "body",
+    "grade_band": "5-6",
+    "example_en": "My heart is beating fast.",
+    "example_ja": "心臓がどきどきしています。"
+  },
+  {
+    "id": "body-bone",
+    "word": "bone",
+    "meaning_ja": "骨",
+    "theme": "body",
+    "grade_band": "5-6",
+    "example_en": "Milk is good for your bones.",
+    "example_ja": "牛乳は骨にいいです。"
+  },
+  {
+    "id": "actions-sit",
+    "word": "sit",
+    "meaning_ja": "すわる",
+    "theme": "actions",
+    "grade_band": "3-4",
+    "example_en": "Let's sit under that tree.",
+    "example_ja": "あの木の下にすわりましょう。"
+  },
+  {
+    "id": "actions-stand",
+    "word": "stand",
+    "meaning_ja": "立つ",
+    "theme": "actions",
+    "grade_band": "3-4",
+    "example_en": "Can you stand on one leg?",
+    "example_ja": "かた足で立てますか。"
+  },
+  {
+    "id": "actions-push",
+    "word": "push",
+    "meaning_ja": "おす",
+    "theme": "actions",
+    "grade_band": "3-4",
+    "example_en": "Push the red button.",
+    "example_ja": "赤いボタンをおしてください。"
+  },
+  {
+    "id": "actions-pull",
+    "word": "pull",
+    "meaning_ja": "引く、引っぱる",
+    "theme": "actions",
+    "grade_band": "3-4",
+    "example_en": "Don't pull my hair.",
+    "example_ja": "わたしのかみの毛を引っぱらないでください。"
+  },
+  {
+    "id": "actions-teach",
+    "word": "teach",
+    "meaning_ja": "教える",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "Can you teach me this song?",
+    "example_ja": "この歌を教えてくれますか。"
+  },
+  {
+    "id": "actions-carry",
+    "word": "carry",
+    "meaning_ja": "運ぶ",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "I will carry your bag.",
+    "example_ja": "わたしがあなたのかばんを運びます。"
+  },
+  {
+    "id": "actions-throw",
+    "word": "throw",
+    "meaning_ja": "投げる",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "Throw the ball to me.",
+    "example_ja": "わたしにボールを投げてください。"
+  }
+]

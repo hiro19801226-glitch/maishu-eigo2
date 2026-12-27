@@ -3,11 +3,9 @@
 
 import { BODIES, COLORS, MOUTHS, TOPS, type Look } from './art';
 import type { Selection } from './quiz';
-import { load, save } from './storage';
+import { KEYS, load, save } from './storage';
 import { THEME_LABELS, type Theme } from './types';
 import { allWords } from './words';
-
-const KEY = 'maishu-eigo:monsters:v1';
 
 export interface Monster {
   id: string;
@@ -74,7 +72,7 @@ const weekMonsters = [...new Set(allWords.map((w) => w.week))].map(createWeekMon
 
 export const allMonsters = [...weekMonsters, ...themeMonsters];
 
-const saved = load(KEY);
+const saved = load(KEYS.monsters);
 /** たおした順 */
 let defeated: string[] = Array.isArray(saved) ? saved : [];
 
@@ -85,7 +83,7 @@ export function isDefeated({ id }: Monster): boolean {
 export function defeat(monster: Monster) {
   if (isDefeated(monster)) return;
   defeated = [...defeated, monster.id];
-  save(KEY, defeated);
+  save(KEYS.monsters, defeated);
 }
 
 /** 新しくたおしたものが先頭 */

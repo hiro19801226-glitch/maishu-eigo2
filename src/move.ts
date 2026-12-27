@@ -4,7 +4,7 @@
 
 import type { WordRecord } from './progress';
 import { KEYS, load, save } from './storage';
-import { allWords } from './words';
+import { everyWord } from './words';
 
 const PREFIX = '#move=';
 /** 1つの単語の回数として、ありえる上限 */
@@ -26,7 +26,7 @@ function asRecord(value: unknown): WordRecord | null {
 function moveProgress(from: unknown) {
   const current = asObject(load(KEYS.progress));
   const merged = { ...current };
-  for (const { id } of allWords) {
+  for (const { id } of everyWord) {
     const moved = asRecord(asObject(from)[id]);
     if (!moved) continue;
     const mine = asRecord(current[id]);

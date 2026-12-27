@@ -8,7 +8,7 @@ import { createList } from './screens/list';
 import { showQuiz } from './screens/quiz';
 import { createZukan } from './screens/zukan';
 import { settings } from './settings';
-import { allWords, type ListedWord } from './words';
+import { allWords, hasNewWeek, type ListedWord } from './words';
 
 const app = document.querySelector<HTMLElement>('#app')!;
 
@@ -26,6 +26,11 @@ function createScreen(): HTMLElement {
   });
 }
 
+/** 開いたままの画面でも、月曜日になったら新しい週の単語を出す */
+function reloadOnNewWeek() {
+  if (location.hash !== '#quiz' && hasNewWeek()) location.reload();
+}
+
 function render() {
   if (location.hash === '#quiz' && session) {
     showQuiz(app, session, {
@@ -37,6 +42,7 @@ function render() {
   }
   app.replaceChildren(createScreen());
   window.scrollTo(0, 0);
+  reloadOnNewWeek();
 }
 
 /** 端末の「もどる」でサイトから出てしまわないように、画面ごとに履歴を残す */
@@ -56,6 +62,9 @@ function startRound() {
 }
 
 window.addEventListener('hashchange', render);
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden) reloadOnNewWeek();
+});
 // クイズの途中で再読み込みすると続きがないので、ホームから始める
 if (location.hash === '#quiz') history.replaceState(null, '', location.pathname + location.search);
 render();

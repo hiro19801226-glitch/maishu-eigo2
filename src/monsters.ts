@@ -5,7 +5,7 @@ import { BODIES, COLORS, MOUTHS, TOPS, type Look } from './art';
 import type { Selection } from './quiz';
 import { KEYS, load, save } from './storage';
 import { THEME_LABELS, type Theme } from './types';
-import { allWords } from './words';
+import { everyWeek, mondayOf, releasedWeeks } from './words';
 
 export interface Monster {
   id: string;
@@ -46,35 +46,35 @@ const themeMonsters = Object.entries(THEME_MONSTERS).map(
   }),
 );
 
-/** その週の月曜日を「1月4日の週」の形にする。1月4日のある週が、その年の第1週 */
-function weekLabel(year: number, week: number): string {
-  const january4 = new Date(Date.UTC(year, 0, 4));
-  const monday = 4 - ((january4.getUTCDay() + 6) % 7) + (week - 1) * 7;
-  const date = new Date(Date.UTC(year, 0, monday));
-  return `${date.getUTCMonth() + 1}月${date.getUTCDate()}日の週`;
-}
-
 function createWeekMonster(week: string): Monster {
   const [year, number] = week.split('-w').map(Number) as [number, number];
   // 部品の数はどの2つも公約数を持たないので、420週の間は同じ姿にならず、続く週は全部の部品が変わる
   const n = year * 53 + number;
   const color = n % COLORS.length;
+  const monday = mondayOf(week);
   return {
     id: `week-${week}`,
     name: `${COLOR_NAMES[color]}${NAME_ENDS[n % NAME_ENDS.length]}`,
-    place: weekLabel(year, number),
+    place: `${monday.getMonth() + 1}月${monday.getDate()}日の週`,
     look: { color, body: n % BODIES.length, top: n % TOPS.length, mouth: n % MOUTHS.length },
   };
 }
 
-/** 新しい週が先頭 */
-const weekMonsters = [...new Set(allWords.map((w) => w.week))].map(createWeekMonster);
-
-export const allMonsters = [...weekMonsters, ...themeMonsters];
-
 const saved = load(KEYS.monsters);
 /** たおした順 */
 let defeated: string[] = Array.isArray(saved) ? saved : [];
+
+/** 先の週も入れた、すべての週のモンスター。新しい週が先頭 */
+const everyWeekMonster = everyWeek.map(createWeekMonster);
+
+/** もう出ている週のモンスター */
+const weekMonsters = everyWeekMonster.filter((_, i) => releasedWeeks.includes(everyWeek[i]!));
+
+/** ずかんにのせるモンスター。先の週のものも、もうたおしていればのせる */
+export const allMonsters = [
+  ...everyWeekMonster.filter((m) => weekMonsters.includes(m) || isDefeated(m)),
+  ...themeMonsters,
+];
 
 export function isDefeated({ id }: Monster): boolean {
   return defeated.includes(id);

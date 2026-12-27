@@ -1,62 +1,56 @@
 import './style.css';
-import { speak, type SpeakResult } from './speech';
-import { themeGroups, type ListedWord } from './words';
+import { getRecord } from './progress';
+import { createSession, pickWords, type Session } from './quiz';
+import { createHome } from './screens/home';
+import { createList } from './screens/list';
+import { showQuiz } from './screens/quiz';
+import { allWords, type ListedWord } from './words';
 
-const MESSAGES: Record<SpeakResult, string> = {
-  ok: '',
-  unsupported: 'このブラウザでは、音を出せません。',
-  'no-voice': '英語の音声が見つかりません。端末の設定で、英語の音声を入れてください。',
-  failed: '音を出せませんでした。もう一度タップしてください。',
-};
+const app = document.querySelector<HTMLElement>('#app')!;
 
-const list = document.querySelector<HTMLElement>('#list')!;
-const status = document.querySelector<HTMLElement>('#status')!;
+let session: Session | null = null;
+/** ホームで選んだ範囲の単語 */
+let pool: ListedWord[] = [];
 
-let playing: HTMLElement | null = null;
-let playCount = 0;
-
-function el<K extends keyof HTMLElementTagNameMap>(tag: K, className: string, text = '', lang = '') {
-  const node = document.createElement(tag);
-  node.className = className;
-  node.textContent = text;
-  if (lang) node.lang = lang;
-  return node;
-}
-
-async function play(card: HTMLElement, word: ListedWord) {
-  const turn = ++playCount;
-  playing?.classList.remove('playing');
-  playing = card;
-  card.classList.add('playing');
-  status.textContent = '';
-
-  const result = await speak(word.word);
-
-  // 再生中に次のタップ（同じカードを含む）があったら、表示はそちらに任せる
-  if (turn !== playCount) return;
-  card.classList.remove('playing');
-  playing = null;
-  status.textContent = MESSAGES[result];
-}
-
-function createCard(word: ListedWord): HTMLElement {
-  const card = el('button', 'card');
-  card.type = 'button';
-  card.append(
-    el('span', 'word', word.word, 'en'),
-    el('span', 'meaning', word.meaning_ja),
-    el('span', 'example-en', word.example_en, 'en'),
-    el('span', 'example-ja', word.example_ja),
-    el('span', 'tags', `${word.grade_band}年・${word.week}`),
+function render() {
+  if (location.hash === '#quiz' && session) {
+    showQuiz(app, session, {
+      onRetry: startRound,
+      onReview: startQuiz,
+      onHome: () => navigate(''),
+    });
+    return;
+  }
+  app.replaceChildren(
+    location.hash === '#list'
+      ? createList(() => navigate(''))
+      : createHome(
+          (words) => {
+            pool = words;
+            startRound();
+          },
+          () => navigate('#list'),
+        ),
   );
-  card.addEventListener('click', () => void play(card, word));
-  return card;
+  window.scrollTo(0, 0);
 }
 
-for (const { label, words } of themeGroups) {
-  const section = el('section', 'theme');
-  const cards = el('div', 'cards');
-  cards.append(...words.map(createCard));
-  section.append(el('h2', 'theme-title', `${label}（${words.length}語）`), cards);
-  list.append(section);
+/** 端末の「もどる」でサイトから出てしまわないように、画面ごとに履歴を残す */
+function navigate(hash: '' | '#quiz' | '#list') {
+  if (location.hash !== hash) history.pushState(null, '', hash || location.pathname + location.search);
+  render();
 }
+
+function startQuiz(words: ListedWord[]) {
+  session = createSession(words, allWords);
+  navigate('#quiz');
+}
+
+function startRound() {
+  startQuiz(pickWords(pool, (id) => getRecord(id)?.lastCorrect));
+}
+
+window.addEventListener('hashchange', render);
+// クイズの途中で再読み込みすると続きがないので、ホームから始める
+if (location.hash === '#quiz') history.replaceState(null, '', location.pathname + location.search);
+render();

@@ -4,6 +4,7 @@
 
 import { readdirSync, readFileSync } from 'node:fs';
 import { Ajv } from 'ajv';
+import { KANJI_BY_GRADE } from './kanji-grades.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const WORDS_DIR = new URL('data/words/', ROOT);
@@ -97,6 +98,18 @@ function isUsedIn(word, sentence) {
   return new RegExp(`(?<![a-z])(?:${forms.join('|')})(?![a-z])`).test(sentence.toLowerCase());
 }
 
+/** その学年帯の子が習い終える学年より、上の学年の漢字を探す */
+function findHardKanji(text, gradeBand) {
+  const lastGrade = Number(gradeBand.at(-1));
+  // 「々」はくり返しの記号なので調べない
+  const kanji = new Set(text.match(/(?!々)\p{Script=Han}/gu));
+  return [...kanji].flatMap((char) => {
+    const grade = KANJI_BY_GRADE.findIndex((list) => list.includes(char)) + 1;
+    if (grade === 0) return `${char}（小学校で習わない）`;
+    return grade > lastGrade ? `${char}（${grade}年生）` : [];
+  });
+}
+
 function findWarnings(word) {
   const found = [];
   if (!isUsedIn(word.word, word.example_en)) found.push(`例文に ${word.word} が見当たりません: ${word.example_en}`);
@@ -104,6 +117,12 @@ function findWarnings(word) {
     found.push(`example_en が大文字で始まり . ! ? で終わる文になっていません: ${word.example_en}`);
   }
   if (!/[。！？]」?$/.test(word.example_ja)) found.push(`example_ja が 。！？ で終わっていません: ${word.example_ja}`);
+  for (const key of ['meaning_ja', 'example_ja']) {
+    const hard = findHardKanji(word[key], word.grade_band);
+    if (hard.length > 0) {
+      found.push(`${key} に ${word.grade_band} 年生には難しい漢字があります（ひらがなにします）: ${hard.join('、')}`);
+    }
+  }
   return found;
 }
 

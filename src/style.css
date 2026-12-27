@@ -160,26 +160,79 @@ button:focus-visible,
   margin: 0 auto;
 }
 
-.home > .main-button,
-.home > .sub-button {
+.home > .main-button {
   display: block;
   width: 100%;
+}
+
+.home-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
   margin-top: 12px;
+}
+
+.home-buttons > * {
+  flex: 1 1 auto;
+}
+
+.player {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 8px 0 12px;
+  padding: 8px 12px;
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.player .hero {
+  width: 52px;
+}
+
+.level {
+  flex: 1;
+}
+
+.level-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0 12px;
+}
+
+.level-row span {
+  color: var(--sub);
+  font-size: 0.875rem;
+}
+
+.theme-picker {
+  margin: 0 0 12px;
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.theme-picker summary {
+  padding: 8px 16px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.theme-picker .options {
+  margin: 0;
+  padding: 4px 12px 12px;
 }
 
 .options {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin: 0 0 20px;
+  margin: 0 0 12px;
   padding: 0;
   border: 0;
-}
-
-.options legend {
-  margin-bottom: 8px;
-  padding: 0;
-  font-weight: bold;
 }
 
 .option {
@@ -210,12 +263,327 @@ button:focus-visible,
 
 .learned {
   color: var(--sub);
+  font-size: 0.875rem;
+}
+
+/* バトルの場面 */
+
+.scene {
+  position: relative;
+  /* 小さい画面でも、選択肢が下にはみ出さない高さにする */
+  height: clamp(128px, 26vh, 200px);
+  overflow: hidden;
+  border-radius: 16px;
+  background: linear-gradient(#c4e5fb 55%, #a8db8f 55%);
+}
+
+.scene > * {
+  position: absolute;
+}
+
+.hero svg,
+.monster svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.scene .hero,
+.scene > .monster,
+.scene .enemy {
+  /* 下の文字と重ならない位置にする */
+  bottom: 21%;
+  height: 52%;
+  aspect-ratio: 1;
+}
+
+.scene .hero {
+  left: 8%;
+}
+
+.scene > .monster,
+.scene .enemy {
+  right: 8%;
+}
+
+.enemy .monster {
+  height: 100%;
+}
+
+.enemy svg {
+  /* 白旗は、モンスターの右にはみ出して描く */
+  overflow: visible;
+}
+
+.scene-top {
+  top: 8px;
+  right: 12px;
+  left: 12px;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.scene-top p {
+  display: flex;
+  justify-content: space-between;
+}
+
+.bar {
+  height: 12px;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #dbe3ec;
+}
+
+.bar.hp {
+  background: #fff;
+}
+
+.bar > div {
+  height: 100%;
+  border-radius: 6px;
+  background: #f2a71b;
+  transition: width 0.5s;
+}
+
+.bar.hp > div {
+  background: #2fa75b;
+}
+
+.scene-text {
+  z-index: 1;
+  padding: 2px 12px;
+  border-radius: 99px;
+  background: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.battle .scene-text {
+  bottom: 4px;
+  line-height: 1.4;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.battle.attack .scene-text,
+.battle.cheer .scene-text {
+  background: #ffcf3f;
+}
+
+.encounter {
+  margin-bottom: 12px;
+}
+
+.encounter .badge {
+  top: 10px;
+  left: 10px;
+  padding: 2px 12px;
+  border-radius: 99px;
+  background: #ffcf3f;
+  font-size: 0.875rem;
+  font-weight: bold;
+}
+
+.scene.encounter > .monster {
+  right: auto;
+  left: 50%;
+  height: 64%;
+  transform: translateX(-50%);
+}
+
+.encounter .scene-text {
+  bottom: 6px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.ending .scene-text {
+  top: 10px;
+  left: 50%;
+  max-width: calc(100% - 16px);
+  font-size: clamp(1rem, 5vw, 1.25rem);
+  transform: translateX(-50%);
+}
+
+.scene.ending .hero,
+.scene.ending > .monster {
+  bottom: 8%;
+  height: 58%;
+}
+
+.scene.won {
+  background: radial-gradient(circle at 50% 70%, #fff6cf, #ffd978);
+}
+
+.scene.won .hero {
+  left: 22%;
+}
+
+.scene.won > .monster {
+  right: 22%;
+}
+
+.escaped > .monster {
+  opacity: 0.6;
+}
+
+.confetti {
+  inset: 0;
+}
+
+.confetti i {
+  position: absolute;
+  width: 8px;
+  height: 12px;
+  border-radius: 2px;
+  animation: fall 2.8s linear infinite;
+}
+
+.attack .hero {
+  animation: lunge 0.45s ease-out;
+}
+
+.attack .enemy {
+  animation: shake 0.4s 0.15s;
+}
+
+.dodge .enemy {
+  animation: hop-aside 0.5s ease-out;
+}
+
+.cheer .hero {
+  animation: hop 0.4s ease-out;
+}
+
+.attack .scene-text,
+.cheer .scene-text {
+  animation: pop 0.3s ease-out;
+}
+
+@keyframes lunge {
+  40% {
+    transform: translateX(70%) rotate(8deg);
+  }
+}
+
+@keyframes shake {
+  25%,
+  75% {
+    transform: translateX(8px) rotate(6deg);
+  }
+
+  50% {
+    transform: translateX(-4px) rotate(-4deg);
+  }
+}
+
+@keyframes hop-aside {
+  40% {
+    transform: translate(12px, -28%);
+  }
+}
+
+@keyframes hop {
+  50% {
+    transform: translateY(-20%);
+  }
+}
+
+@keyframes pop {
+  from {
+    scale: 0.5;
+  }
+
+  60% {
+    scale: 1.15;
+  }
+}
+
+@keyframes fall {
+  from {
+    transform: translateY(-120px) rotate(0);
+  }
+
+  to {
+    transform: translateY(200px) rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scene *,
+  .bar > div {
+    animation: none !important;
+    transition: none;
+  }
+}
+
+/* モンスターずかん */
+
+.zukan > .sub-button {
+  margin-top: 12px;
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home .tiles {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.home .theme-title {
+  margin: 20px 0 8px;
+  font-size: 1.125rem;
+}
+
+.tile {
+  padding: 6px 0;
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.tile .monster,
+.question {
+  height: 56px;
+  font-size: 2rem;
+  line-height: 56px;
+}
+
+.tile-name {
+  font-weight: bold;
+}
+
+.tile.unknown {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #e6ebf1;
+}
+
+.tile.unknown,
+.tile-place {
+  color: var(--sub);
 }
 
 /* クイズ */
 
 .quiz:focus {
   outline: none;
+}
+
+.ending {
+  margin-top: 12px;
 }
 
 .quiz-top {
@@ -226,23 +594,19 @@ button:focus-visible,
 }
 
 .prompt {
-  padding: 16px;
-  border-radius: 12px;
-  background: #fff;
-  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px 12px;
+  margin: 8px 0 12px;
 }
 
 .prompt-word {
-  margin-bottom: 8px;
   color: var(--accent);
-  font-size: clamp(2rem, 12vw, 2.75rem);
+  font-size: clamp(1.75rem, 9vw, 2.5rem);
   line-height: 1.2;
   overflow-wrap: anywhere;
-}
-
-.ask {
-  margin: 12px 0;
-  text-align: center;
 }
 
 .choices {
@@ -340,11 +704,27 @@ button:focus-visible,
 }
 
 .score {
-  margin-top: 16px;
-  padding: 24px 16px;
+  margin-top: 12px;
+  padding: 12px 16px;
   border-radius: 12px;
   background: #fff;
   text-align: center;
+}
+
+.score-count {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.score .level {
+  margin-top: 8px;
+}
+
+/* 狭い画面では、ことばの途中ではなく空白で折り返す */
+.score,
+.verdict,
+.result-buttons {
+  word-break: keep-all;
 }
 
 .result-buttons {

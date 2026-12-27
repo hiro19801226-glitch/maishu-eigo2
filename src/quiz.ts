@@ -1,3 +1,4 @@
+import type { Monster } from './monsters';
 import type { GradeBand } from './types';
 import type { ListedWord } from './words';
 
@@ -18,6 +19,8 @@ export interface Question {
 
 export interface Session {
   questions: Question[];
+  /** たたかう相手。まちがえた単語のとっくんでは null */
+  monster: Monster | null;
   /** 答えた問題の正誤。長さが、次に出す問題の番号になる */
   results: boolean[];
 }
@@ -74,8 +77,12 @@ function createQuestion(word: ListedWord, allWords: ListedWord[]): Question {
   return { word, choices: shuffle(choices) };
 }
 
-export function createSession(words: ListedWord[], allWords: ListedWord[]): Session {
-  return { questions: shuffle(words).map((w) => createQuestion(w, allWords)), results: [] };
+export function createSession(
+  words: ListedWord[],
+  allWords: ListedWord[],
+  monster: Monster | null,
+): Session {
+  return { questions: shuffle(words).map((w) => createQuestion(w, allWords)), monster, results: [] };
 }
 
 export function missedWords({ questions, results }: Session): ListedWord[] {

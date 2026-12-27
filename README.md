@@ -7,7 +7,7 @@
 
 ## 起動
 
-Node.js 20.19 以上（20系）または 22.12 以上が必要です。コマンドはこのフォルダ（`word-quiz/`）で実行します。
+Node.js 20.19 以上（20系）または 22.12 以上が必要です。コマンドはリポジトリの直下で実行します。
 
 ```bash
 npm install
@@ -102,7 +102,7 @@ npm run dev     # 表示された URL（通常は http://localhost:5173/）を�
 ## 構成
 
 ```
-word-quiz/
+./
 ├── index.html
 ├── data/
 │   ├── words.schema.json   単語データの JSON Schema

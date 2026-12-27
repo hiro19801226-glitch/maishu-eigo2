@@ -1,0 +1,227 @@
+[
+  {
+    "id": "colors-brown",
+    "word": "brown",
+    "meaning_ja": "茶色",
+    "theme": "colors",
+    "grade_band": "3-4",
+    "example_en": "My dog has big brown eyes.",
+    "example_ja": "わたしの犬は、大きな茶色の目をしています。"
+  },
+  {
+    "id": "colors-purple",
+    "word": "purple",
+    "meaning_ja": "むらさき",
+    "theme": "colors",
+    "grade_band": "3-4",
+    "example_en": "Do you like purple?",
+    "example_ja": "あなたは、むらさきが好きですか。"
+  },
+  {
+    "id": "colors-gray",
+    "word": "gray",
+    "meaning_ja": "灰色",
+    "theme": "colors",
+    "grade_band": "5-6",
+    "example_en": "Elephants are big and gray.",
+    "example_ja": "ゾウは大きくて、灰色です。"
+  },
+  {
+    "id": "colors-gold",
+    "word": "gold",
+    "meaning_ja": "金色",
+    "theme": "colors",
+    "grade_band": "5-6",
+    "example_en": "Put the gold star on the tree.",
+    "example_ja": "金色の星を木にかざってください。"
+  },
+  {
+    "id": "colors-silver",
+    "word": "silver",
+    "meaning_ja": "銀色",
+    "theme": "colors",
+    "grade_band": "5-6",
+    "example_en": "Look at that silver train!",
+    "example_ja": "あの銀色の電車を見て！"
+  },
+  {
+    "id": "numbers-eleven",
+    "word": "eleven",
+    "meaning_ja": "11（じゅういち）",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "There are eleven players on a soccer team.",
+    "example_ja": "サッカーのチームには、選手が11人います。"
+  },
+  {
+    "id": "numbers-twelve",
+    "word": "twelve",
+    "meaning_ja": "12（じゅうに）",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "We need twelve eggs for the party.",
+    "example_ja": "パーティーに、たまごが12こ必要です。"
+  },
+  {
+    "id": "numbers-twenty",
+    "word": "twenty",
+    "meaning_ja": "20（にじゅう）",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "We can count to twenty in English.",
+    "example_ja": "わたしたちは英語で20まで数えられます。"
+  },
+  {
+    "id": "numbers-thirty",
+    "word": "thirty",
+    "meaning_ja": "30（さんじゅう）",
+    "theme": "numbers",
+    "grade_band": "5-6",
+    "example_en": "This class has thirty students.",
+    "example_ja": "このクラスは30人です。"
+  },
+  {
+    "id": "numbers-fifty",
+    "word": "fifty",
+    "meaning_ja": "50（ごじゅう）",
+    "theme": "numbers",
+    "grade_band": "5-6",
+    "example_en": "The bus has fifty seats.",
+    "example_ja": "そのバスには、席が50あります。"
+  },
+  {
+    "id": "numbers-hundred",
+    "word": "hundred",
+    "meaning_ja": "100（ひゃく）",
+    "theme": "numbers",
+    "grade_band": "5-6",
+    "example_en": "I can jump rope one hundred times.",
+    "example_ja": "わたしは、なわとびを100回とべます。"
+  },
+  {
+    "id": "school-desk",
+    "word": "desk",
+    "meaning_ja": "つくえ",
+    "theme": "school",
+    "grade_band": "3-4",
+    "example_en": "Your book is on the desk.",
+    "example_ja": "あなたの本は、つくえの上にあります。"
+  },
+  {
+    "id": "school-chair",
+    "word": "chair",
+    "meaning_ja": "いす",
+    "theme": "school",
+    "grade_band": "3-4",
+    "example_en": "Please sit on this chair.",
+    "example_ja": "このいすにすわってください。"
+  },
+  {
+    "id": "school-map",
+    "word": "map",
+    "meaning_ja": "地図",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "Can you find Japan on the map?",
+    "example_ja": "地図で日本を見つけられますか。"
+  },
+  {
+    "id": "school-textbook",
+    "word": "textbook",
+    "meaning_ja": "教科書",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "I forgot my textbook today.",
+    "example_ja": "今日、教科書をわすれました。"
+  },
+  {
+    "id": "school-homework",
+    "word": "homework",
+    "meaning_ja": "宿題",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "I do my homework before dinner.",
+    "example_ja": "わたしは夕ごはんの前に宿題をします。"
+  },
+  {
+    "id": "school-dictionary",
+    "word": "dictionary",
+    "meaning_ja": "辞書",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "Let's use a dictionary.",
+    "example_ja": "辞書を使いましょう。"
+  },
+  {
+    "id": "school-social-studies",
+    "word": "social studies",
+    "meaning_ja": "社会科",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "We learned about rice in social studies.",
+    "example_ja": "わたしたちは社会科で、お米について学びました。"
+  },
+  {
+    "id": "animals-cow",
+    "word": "cow",
+    "meaning_ja": "牛",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "How many cows are there?",
+    "example_ja": "牛は何頭いますか。"
+  },
+  {
+    "id": "animals-pig",
+    "word": "pig",
+    "meaning_ja": "ぶた",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "The little pig ran away.",
+    "example_ja": "その小さなぶたは、にげていきました。"
+  },
+  {
+    "id": "animals-sheep",
+    "word": "sheep",
+    "meaning_ja": "ひつじ",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "This sheep has soft white wool.",
+    "example_ja": "このひつじの毛は、白くてやわらかいです。"
+  },
+  {
+    "id": "animals-penguin",
+    "word": "penguin",
+    "meaning_ja": "ペンギン",
+    "theme": "animals",
+    "grade_band": "5-6",
+    "example_en": "Penguins can't fly, but they swim well.",
+    "example_ja": "ペンギンは飛べませんが、泳ぐのが上手です。"
+  },
+  {
+    "id": "animals-giraffe",
+    "word": "giraffe",
+    "meaning_ja": "キリン",
+    "theme": "animals",
+    "grade_band": "5-6",
+    "example_en": "A giraffe is eating leaves.",
+    "example_ja": "キリンが木の葉を食べています。"
+  },
+  {
+    "id": "animals-whale",
+    "word": "whale",
+    "meaning_ja": "くじら",
+    "theme": "animals",
+    "grade_band": "5-6",
+    "example_en": "I want to see a whale someday.",
+    "example_ja": "わたしはいつか、くじらを見たいです。"
+  },
+  {
+    "id": "animals-frog",
+    "word": "frog",
+    "meaning_ja": "かえる",
+    "theme": "animals",
+    "grade_band": "5-6",
+    "example_en": "A green frog jumped into the pond.",
+    "example_ja": "緑色のかえるが、池にとびこみました。"
+  }
+]

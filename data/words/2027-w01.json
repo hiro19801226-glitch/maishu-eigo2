@@ -6,7 +6,7 @@
     "theme": "animals",
     "grade_band": "3-4",
     "example_en": "I have a dog.",
-    "example_ja": "わたしは犬を飼っています。"
+    "example_ja": "わたしは犬をかっています。"
   },
   {
     "id": "animals-cat",
@@ -645,7 +645,7 @@
     "theme": "numbers",
     "grade_band": "3-4",
     "example_en": "I have two cats.",
-    "example_ja": "ねこを2ひき飼っています。"
+    "example_ja": "ねこを2ひきかっています。"
   },
   {
     "id": "numbers-three",

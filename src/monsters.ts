@@ -5,7 +5,8 @@ import { BODIES, COLORS, MOUTHS, TOPS, type Look } from './art';
 import type { Selection } from './quiz';
 import { KEYS, load, save } from './storage';
 import { THEME_LABELS, type Theme } from './types';
-import { everyWeek, mondayOf, releasedWeeks } from './words';
+import { mondayOf } from './weeks';
+import { everyWeek, releasedWeeks } from './words';
 
 export interface Monster {
   id: string;

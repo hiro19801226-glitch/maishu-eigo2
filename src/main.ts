@@ -7,7 +7,8 @@ import { createHome } from './screens/home';
 import { createList } from './screens/list';
 import { showQuiz } from './screens/quiz';
 import { createZukan } from './screens/zukan';
-import { settings } from './settings';
+import { changeSettings, settings } from './settings';
+import { THEME_LABELS } from './types';
 import { allWords, hasNewWeek, type ListedWord } from './words';
 
 const app = document.querySelector<HTMLElement>('#app')!;
@@ -65,6 +66,14 @@ window.addEventListener('hashchange', render);
 document.addEventListener('visibilitychange', () => {
   if (!document.hidden) reloadOnNewWeek();
 });
+// テーマ別のページから来たときは、そのテーマを選んでおく
+const url = new URL(location.href);
+const theme = url.searchParams.get('theme');
+if (theme !== null) {
+  if (Object.hasOwn(THEME_LABELS, theme)) changeSettings({ theme, grade: 'all' });
+  url.searchParams.delete('theme');
+  history.replaceState(null, '', url);
+}
 // クイズの途中で再読み込みすると続きがないので、ホームから始める
 if (location.hash === '#quiz') history.replaceState(null, '', location.pathname + location.search);
 render();

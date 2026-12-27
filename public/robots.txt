@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maishu-eigo.vercel.app/sitemap.xml

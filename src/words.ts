@@ -1,9 +1,7 @@
-import { THEME_LABELS, type Word, type WordFile } from './types';
+import { THEME_LABELS, type WordFile } from './types';
+import { findReleasedWeeks, listWeeks, listWords, type ListedWord } from './weeks';
 
-export interface ListedWord extends Word {
-  /** ファイル名から取った週（例: 2027-w01） */
-  week: string;
-}
+export type { ListedWord };
 
 export interface ThemeGroup {
   theme: string;
@@ -15,39 +13,23 @@ export interface ThemeGroup {
 const files = import.meta.glob<WordFile>('../data/words/*.json', { eager: true, import: 'default' });
 
 /** まだ出していない先の週も入れた、すべての単語。新しい週が先頭 */
-export const everyWord: ListedWord[] = Object.entries(files)
-  .map(([path, words]) => ({ week: path.slice(path.lastIndexOf('/') + 1, -'.json'.length), words }))
-  .sort((a, b) => b.week.localeCompare(a.week))
-  .flatMap(({ week, words }) => words.map((word) => ({ ...word, week })));
+export const everyWord = listWords(files);
 
 /** 新しい順 */
-export const everyWeek = [...new Set(everyWord.map((w) => w.week))];
-
-/** その週の月曜日の0時（端末の時刻）。1月4日のある週が、その年の第1週 */
-export function mondayOf(week: string): Date {
-  const [year, number] = week.split('-w').map(Number) as [number, number];
-  const daysFromMonday = (new Date(year, 0, 4).getDay() + 6) % 7;
-  return new Date(year, 0, 4 - daysFromMonday + (number - 1) * 7);
-}
+export const everyWeek = listWeeks(everyWord);
 
 /** 追加した単語を先に確かめられるように、URL に ?all を付けると先の週も出す */
 const showEveryWeek = new URLSearchParams(location.search).has('all');
 
-/** 月曜日が来た週。最初の週は、いつでも出す */
-function findReleasedWeeks(): string[] {
-  const now = new Date();
-  return everyWeek.filter((week) => showEveryWeek || week === everyWeek.at(-1) || mondayOf(week) <= now);
-}
-
 /** 新しい順 */
-export const releasedWeeks = findReleasedWeeks();
+export const releasedWeeks = showEveryWeek ? everyWeek : findReleasedWeeks(everyWeek);
 
 /** 今までに出した週の単語。新しい週が先頭 */
 export const allWords = everyWord.filter((w) => releasedWeeks.includes(w.week));
 
 /** ページを開いたあとに、次の週の月曜日が来たか */
 export function hasNewWeek(): boolean {
-  return findReleasedWeeks().length > releasedWeeks.length;
+  return findReleasedWeeks(everyWeek).length > releasedWeeks.length;
 }
 
 export function groupByTheme(words: ListedWord[]): ThemeGroup[] {

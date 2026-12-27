@@ -152,6 +152,54 @@ button:focus-visible,
   margin: 12px 0;
 }
 
+.site-name {
+  text-align: center;
+}
+
+.theme-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.theme-links a {
+  padding: 8px 14px;
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+}
+
+a {
+  color: var(--accent);
+}
+
+a.main-button {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+}
+
+.phrases {
+  margin: 0;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.phrases dt {
+  color: var(--accent);
+  font-size: 1.125rem;
+  font-weight: bold;
+}
+
+.phrases dd {
+  margin: 0;
+}
+
+.phrases dd + dt {
+  margin-top: 8px;
+}
+
 /* ホーム */
 
 .home,

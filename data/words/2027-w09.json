@@ -1,0 +1,227 @@
+[
+  {
+    "id": "colors-yellow-green",
+    "word": "yellow green",
+    "meaning_ja": "黄緑",
+    "theme": "colors",
+    "grade_band": "3-4",
+    "example_en": "The new leaves are yellow green.",
+    "example_ja": "新しい葉は黄緑色です。"
+  },
+  {
+    "id": "colors-dark",
+    "word": "dark",
+    "meaning_ja": "暗い、こい",
+    "theme": "colors",
+    "grade_band": "3-4",
+    "example_en": "She likes dark colors.",
+    "example_ja": "かのじょは、こい色が好きです。"
+  },
+  {
+    "id": "colors-bright",
+    "word": "bright",
+    "meaning_ja": "明るい、あざやかな",
+    "theme": "colors",
+    "grade_band": "3-4",
+    "example_en": "This room has bright yellow walls.",
+    "example_ja": "この部屋のかべは、明るい黄色です。"
+  },
+  {
+    "id": "colors-cream",
+    "word": "cream",
+    "meaning_ja": "クリーム色",
+    "theme": "colors",
+    "grade_band": "5-6",
+    "example_en": "My new sweater is cream.",
+    "example_ja": "わたしの新しいセーターは、クリーム色です。"
+  },
+  {
+    "id": "colors-khaki",
+    "word": "khaki",
+    "meaning_ja": "カーキ色",
+    "theme": "colors",
+    "grade_band": "5-6",
+    "example_en": "He wore a khaki hat at camp.",
+    "example_ja": "かれはキャンプで、カーキ色のぼうしをかぶっていました。"
+  },
+  {
+    "id": "colors-violet",
+    "word": "violet",
+    "meaning_ja": "すみれ色",
+    "theme": "colors",
+    "grade_band": "5-6",
+    "example_en": "The sky turned violet in the evening.",
+    "example_ja": "夕方、空がすみれ色になりました。"
+  },
+  {
+    "id": "family-man",
+    "word": "man",
+    "meaning_ja": "男の人",
+    "theme": "family",
+    "grade_band": "3-4",
+    "example_en": "That man is my uncle.",
+    "example_ja": "あの男の人は、わたしのおじです。"
+  },
+  {
+    "id": "family-woman",
+    "word": "woman",
+    "meaning_ja": "女の人",
+    "theme": "family",
+    "grade_band": "3-4",
+    "example_en": "The woman next door is very kind.",
+    "example_ja": "となりの家の女の人は、とても親切です。"
+  },
+  {
+    "id": "family-group",
+    "word": "group",
+    "meaning_ja": "グループ",
+    "theme": "family",
+    "grade_band": "3-4",
+    "example_en": "Let's make a group of four.",
+    "example_ja": "4人のグループを作りましょう。"
+  },
+  {
+    "id": "family-grandchild",
+    "word": "grandchild",
+    "meaning_ja": "まご",
+    "theme": "family",
+    "grade_band": "5-6",
+    "example_en": "She has only one grandchild.",
+    "example_ja": "かのじょには、まごが1人だけいます。"
+  },
+  {
+    "id": "family-adult",
+    "word": "adult",
+    "meaning_ja": "大人",
+    "theme": "family",
+    "grade_band": "5-6",
+    "example_en": "Two adults and one child, please.",
+    "example_ja": "大人2人と、子ども1人でお願いします。"
+  },
+  {
+    "id": "family-partner",
+    "word": "partner",
+    "meaning_ja": "パートナー、相手",
+    "theme": "family",
+    "grade_band": "5-6",
+    "example_en": "Find a partner for the dance.",
+    "example_ja": "ダンスのパートナーを見つけてください。"
+  },
+  {
+    "id": "animals-hamster",
+    "word": "hamster",
+    "meaning_ja": "ハムスター",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "My hamster runs at night.",
+    "example_ja": "わたしのハムスターは、夜に走り回ります。"
+  },
+  {
+    "id": "animals-gorilla",
+    "word": "gorilla",
+    "meaning_ja": "ゴリラ",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "The gorilla has strong arms.",
+    "example_ja": "そのゴリラは、うでの力が強いです。"
+  },
+  {
+    "id": "animals-deer",
+    "word": "deer",
+    "meaning_ja": "しか",
+    "theme": "animals",
+    "grade_band": "5-6",
+    "example_en": "We saw a deer near the road.",
+    "example_ja": "わたしたちは道の近くで、しかを見ました。"
+  },
+  {
+    "id": "animals-squirrel",
+    "word": "squirrel",
+    "meaning_ja": "りす",
+    "theme": "animals",
+    "grade_band": "5-6",
+    "example_en": "A squirrel is hiding nuts.",
+    "example_ja": "りすが木の実をかくしています。"
+  },
+  {
+    "id": "animals-owl",
+    "word": "owl",
+    "meaning_ja": "ふくろう",
+    "theme": "animals",
+    "grade_band": "5-6",
+    "example_en": "Owls can see well at night.",
+    "example_ja": "ふくろうは、夜でもよく見えます。"
+  },
+  {
+    "id": "animals-duck",
+    "word": "duck",
+    "meaning_ja": "あひる、かも",
+    "theme": "animals",
+    "grade_band": "5-6",
+    "example_en": "Five ducks are swimming in the pond.",
+    "example_ja": "5羽のかもが池で泳いでいます。"
+  },
+  {
+    "id": "animals-kangaroo",
+    "word": "kangaroo",
+    "meaning_ja": "カンガルー",
+    "theme": "animals",
+    "grade_band": "5-6",
+    "example_en": "A kangaroo can jump very far.",
+    "example_ja": "カンガルーは、とても遠くまでとべます。"
+  },
+  {
+    "id": "school-book",
+    "word": "book",
+    "meaning_ja": "本",
+    "theme": "school",
+    "grade_band": "3-4",
+    "example_en": "This book has many pictures.",
+    "example_ja": "この本には、絵がたくさんあります。"
+  },
+  {
+    "id": "school-clock",
+    "word": "clock",
+    "meaning_ja": "時計",
+    "theme": "school",
+    "grade_band": "3-4",
+    "example_en": "The clock on the wall is slow.",
+    "example_ja": "かべの時計は、おくれています。"
+  },
+  {
+    "id": "school-pencil-case",
+    "word": "pencil case",
+    "meaning_ja": "筆箱",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "My pencil case is full of pens.",
+    "example_ja": "わたしの筆箱は、ペンでいっぱいです。"
+  },
+  {
+    "id": "school-stapler",
+    "word": "stapler",
+    "meaning_ja": "ホッチキス",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "May I use the stapler?",
+    "example_ja": "ホッチキスを使ってもいいですか。"
+  },
+  {
+    "id": "school-school-lunch",
+    "word": "school lunch",
+    "meaning_ja": "給食",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "We had curry for school lunch.",
+    "example_ja": "給食はカレーでした。"
+  },
+  {
+    "id": "school-student",
+    "word": "student",
+    "meaning_ja": "生徒、学生",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "She is a student at this school.",
+    "example_ja": "かのじょは、この学校の生徒です。"
+  }
+]

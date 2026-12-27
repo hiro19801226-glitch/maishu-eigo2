@@ -1,0 +1,227 @@
+[
+  {
+    "id": "animals-kitten",
+    "word": "kitten",
+    "meaning_ja": "子ねこ",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "The kitten is playing with a string.",
+    "example_ja": "子ねこがひもで遊んでいます。"
+  },
+  {
+    "id": "animals-wolf",
+    "word": "wolf",
+    "meaning_ja": "おおかみ",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "A wolf looks like a big dog.",
+    "example_ja": "おおかみは、大きな犬のように見えます。"
+  },
+  {
+    "id": "animals-goat",
+    "word": "goat",
+    "meaning_ja": "やぎ",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "The goat ate my letter.",
+    "example_ja": "やぎがわたしの手紙を食べました。"
+  },
+  {
+    "id": "animals-octopus",
+    "word": "octopus",
+    "meaning_ja": "たこ",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "An octopus has eight arms.",
+    "example_ja": "たこには、うでが8本あります。"
+  },
+  {
+    "id": "animals-hippo",
+    "word": "hippo",
+    "meaning_ja": "かば",
+    "theme": "animals",
+    "grade_band": "5-6",
+    "example_en": "Hippos spend the day in the water.",
+    "example_ja": "かばは昼間、水の中ですごします。"
+  },
+  {
+    "id": "animals-camel",
+    "word": "camel",
+    "meaning_ja": "らくだ",
+    "theme": "animals",
+    "grade_band": "5-6",
+    "example_en": "Camels can live in the desert.",
+    "example_ja": "らくだは、さばくでも生きられます。"
+  },
+  {
+    "id": "animals-cheetah",
+    "word": "cheetah",
+    "meaning_ja": "チーター",
+    "theme": "animals",
+    "grade_band": "5-6",
+    "example_en": "The cheetah is the fastest land animal.",
+    "example_ja": "チーターは、陸上でいちばん速い動物です。"
+  },
+  {
+    "id": "school-paper",
+    "word": "paper",
+    "meaning_ja": "紙",
+    "theme": "school",
+    "grade_band": "3-4",
+    "example_en": "I need a big piece of paper.",
+    "example_ja": "大きな紙が1まい必要です。"
+  },
+  {
+    "id": "school-crayon",
+    "word": "crayon",
+    "meaning_ja": "クレヨン",
+    "theme": "school",
+    "grade_band": "3-4",
+    "example_en": "The blue crayon is short.",
+    "example_ja": "青いクレヨンは短いです。"
+  },
+  {
+    "id": "school-page",
+    "word": "page",
+    "meaning_ja": "ページ",
+    "theme": "school",
+    "grade_band": "3-4",
+    "example_en": "Turn the page, please.",
+    "example_ja": "ページをめくってください。"
+  },
+  {
+    "id": "school-answer",
+    "word": "answer",
+    "meaning_ja": "答え",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "Do you know the answer?",
+    "example_ja": "答えが分かりますか。"
+  },
+  {
+    "id": "school-computer",
+    "word": "computer",
+    "meaning_ja": "コンピューター",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "We use computers in class.",
+    "example_ja": "わたしたちは授業でコンピューターを使います。"
+  },
+  {
+    "id": "school-vacation",
+    "word": "vacation",
+    "meaning_ja": "長い休み",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "Spring vacation starts tomorrow.",
+    "example_ja": "あしたから春休みが始まります。"
+  },
+  {
+    "id": "food-candy",
+    "word": "candy",
+    "meaning_ja": "あめ、キャンディー",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "Don't eat candy before dinner.",
+    "example_ja": "夕ごはんの前に、あめを食べないでください。"
+  },
+  {
+    "id": "food-cherry",
+    "word": "cherry",
+    "meaning_ja": "さくらんぼ",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "This cherry is small and sweet.",
+    "example_ja": "このさくらんぼは、小さくてあまいです。"
+  },
+  {
+    "id": "food-jam",
+    "word": "jam",
+    "meaning_ja": "ジャム",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "I like strawberry jam on toast.",
+    "example_ja": "わたしは、いちごジャムをぬったトーストが好きです。"
+  },
+  {
+    "id": "food-cabbage",
+    "word": "cabbage",
+    "meaning_ja": "キャベツ",
+    "theme": "food",
+    "grade_band": "5-6",
+    "example_en": "Rabbits love cabbage.",
+    "example_ja": "うさぎはキャベツが大好きです。"
+  },
+  {
+    "id": "food-sugar",
+    "word": "sugar",
+    "meaning_ja": "さとう",
+    "theme": "food",
+    "grade_band": "5-6",
+    "example_en": "Do you put sugar in your tea?",
+    "example_ja": "紅茶にさとうを入れますか。"
+  },
+  {
+    "id": "food-breakfast",
+    "word": "breakfast",
+    "meaning_ja": "朝ごはん、朝食",
+    "theme": "food",
+    "grade_band": "5-6",
+    "example_en": "I had toast for breakfast.",
+    "example_ja": "わたしは朝ごはんにトーストを食べました。"
+  },
+  {
+    "id": "actions-smile",
+    "word": "smile",
+    "meaning_ja": "にっこりする、ほほえむ",
+    "theme": "actions",
+    "grade_band": "3-4",
+    "example_en": "Smile for the camera.",
+    "example_ja": "カメラに向かって、にっこりしてください。"
+  },
+  {
+    "id": "actions-stop",
+    "word": "stop",
+    "meaning_ja": "止まる、止める",
+    "theme": "actions",
+    "grade_band": "3-4",
+    "example_en": "Stop at the red light.",
+    "example_ja": "赤信号で止まってください。"
+  },
+  {
+    "id": "actions-touch",
+    "word": "touch",
+    "meaning_ja": "さわる",
+    "theme": "actions",
+    "grade_band": "3-4",
+    "example_en": "Don't touch the wet paint.",
+    "example_ja": "ぬりたてのペンキに、さわらないでください。"
+  },
+  {
+    "id": "actions-think",
+    "word": "think",
+    "meaning_ja": "考える、思う",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "Think before you speak.",
+    "example_ja": "話す前に、考えましょう。"
+  },
+  {
+    "id": "actions-remember",
+    "word": "remember",
+    "meaning_ja": "覚えている、思い出す",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "Do you remember my name?",
+    "example_ja": "わたしの名前を覚えていますか。"
+  },
+  {
+    "id": "actions-travel",
+    "word": "travel",
+    "meaning_ja": "旅行する",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "They travel by train every summer.",
+    "example_ja": "かれらは毎年夏に、電車で旅行します。"
+  }
+]

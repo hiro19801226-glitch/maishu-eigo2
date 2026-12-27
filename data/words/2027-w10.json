@@ -1,0 +1,227 @@
+[
+  {
+    "id": "numbers-seventeen",
+    "word": "seventeen",
+    "meaning_ja": "17（じゅうなな）",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "The bus comes in seventeen minutes.",
+    "example_ja": "バスは17分後に来ます。"
+  },
+  {
+    "id": "numbers-eighteen",
+    "word": "eighteen",
+    "meaning_ja": "18（じゅうはち）",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "There are eighteen candles on the cake.",
+    "example_ja": "ケーキの上に、ろうそくが18本あります。"
+  },
+  {
+    "id": "numbers-nineteen",
+    "word": "nineteen",
+    "meaning_ja": "19（じゅうきゅう）",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "Open your book to page nineteen.",
+    "example_ja": "本の19ページを開いてください。"
+  },
+  {
+    "id": "numbers-seventy",
+    "word": "seventy",
+    "meaning_ja": "70（ななじゅう）",
+    "theme": "numbers",
+    "grade_band": "5-6",
+    "example_en": "My grandfather is seventy years old.",
+    "example_ja": "わたしの祖父は70才です。"
+  },
+  {
+    "id": "numbers-eighty",
+    "word": "eighty",
+    "meaning_ja": "80（はちじゅう）",
+    "theme": "numbers",
+    "grade_band": "5-6",
+    "example_en": "I got eighty points on the test.",
+    "example_ja": "わたしはテストで80点をとりました。"
+  },
+  {
+    "id": "numbers-ninety",
+    "word": "ninety",
+    "meaning_ja": "90（きゅうじゅう）",
+    "theme": "numbers",
+    "grade_band": "5-6",
+    "example_en": "This book has ninety pages.",
+    "example_ja": "この本は90ページあります。"
+  },
+  {
+    "id": "food-cucumber",
+    "word": "cucumber",
+    "meaning_ja": "きゅうり",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "I picked a cucumber in the garden.",
+    "example_ja": "庭で、きゅうりをとりました。"
+  },
+  {
+    "id": "food-donut",
+    "word": "donut",
+    "meaning_ja": "ドーナツ",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "Who ate my donut?",
+    "example_ja": "わたしのドーナツを食べたのはだれですか。"
+  },
+  {
+    "id": "food-juice",
+    "word": "juice",
+    "meaning_ja": "ジュース",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "I'd like some orange juice, please.",
+    "example_ja": "オレンジジュースをください。"
+  },
+  {
+    "id": "food-pineapple",
+    "word": "pineapple",
+    "meaning_ja": "パイナップル",
+    "theme": "food",
+    "grade_band": "5-6",
+    "example_en": "Pineapples grow in warm places.",
+    "example_ja": "パイナップルは、あたたかい所で育ちます。"
+  },
+  {
+    "id": "food-spaghetti",
+    "word": "spaghetti",
+    "meaning_ja": "スパゲッティ",
+    "theme": "food",
+    "grade_band": "5-6",
+    "example_en": "He ate two plates of spaghetti.",
+    "example_ja": "かれはスパゲッティを2皿食べました。"
+  },
+  {
+    "id": "food-steak",
+    "word": "steak",
+    "meaning_ja": "ステーキ",
+    "theme": "food",
+    "grade_band": "5-6",
+    "example_en": "This steak is thick and juicy.",
+    "example_ja": "このステーキは、厚くてジューシーです。"
+  },
+  {
+    "id": "food-pumpkin",
+    "word": "pumpkin",
+    "meaning_ja": "かぼちゃ",
+    "theme": "food",
+    "grade_band": "5-6",
+    "example_en": "We made pumpkin soup.",
+    "example_ja": "わたしたちは、かぼちゃのスープを作りました。"
+  },
+  {
+    "id": "sports-jump-rope",
+    "word": "jump rope",
+    "meaning_ja": "なわとび",
+    "theme": "sports",
+    "grade_band": "3-4",
+    "example_en": "Jump rope is good exercise.",
+    "example_ja": "なわとびは、いい運動になります。"
+  },
+  {
+    "id": "sports-relay",
+    "word": "relay",
+    "meaning_ja": "リレー",
+    "theme": "sports",
+    "grade_band": "3-4",
+    "example_en": "Our class won the relay.",
+    "example_ja": "わたしたちのクラスが、リレーで勝ちました。"
+  },
+  {
+    "id": "sports-karate",
+    "word": "karate",
+    "meaning_ja": "空手",
+    "theme": "sports",
+    "grade_band": "5-6",
+    "example_en": "He has a black belt in karate.",
+    "example_ja": "かれは空手の黒帯を持っています。"
+  },
+  {
+    "id": "sports-climbing",
+    "word": "climbing",
+    "meaning_ja": "クライミング",
+    "theme": "sports",
+    "grade_band": "5-6",
+    "example_en": "You need strong fingers for climbing.",
+    "example_ja": "クライミングには、強い指の力が必要です。"
+  },
+  {
+    "id": "sports-fencing",
+    "word": "fencing",
+    "meaning_ja": "フェンシング",
+    "theme": "sports",
+    "grade_band": "5-6",
+    "example_en": "You wear a mask in fencing.",
+    "example_ja": "フェンシングでは、マスクをつけます。"
+  },
+  {
+    "id": "sports-jogging",
+    "word": "jogging",
+    "meaning_ja": "ジョギング",
+    "theme": "sports",
+    "grade_band": "5-6",
+    "example_en": "My father goes jogging before breakfast.",
+    "example_ja": "父は朝ごはんの前に、ジョギングをします。"
+  },
+  {
+    "id": "body-body",
+    "word": "body",
+    "meaning_ja": "体",
+    "theme": "body",
+    "grade_band": "3-4",
+    "example_en": "Move your body to the music.",
+    "example_ja": "音楽に合わせて、体を動かしてください。"
+  },
+  {
+    "id": "body-voice",
+    "word": "voice",
+    "meaning_ja": "声",
+    "theme": "body",
+    "grade_band": "3-4",
+    "example_en": "You have a beautiful voice.",
+    "example_ja": "あなたの声はきれいですね。"
+  },
+  {
+    "id": "body-tongue",
+    "word": "tongue",
+    "meaning_ja": "べろ、した",
+    "theme": "body",
+    "grade_band": "5-6",
+    "example_en": "The dog put out its tongue.",
+    "example_ja": "犬がべろを出しました。"
+  },
+  {
+    "id": "body-throat",
+    "word": "throat",
+    "meaning_ja": "のど",
+    "theme": "body",
+    "grade_band": "5-6",
+    "example_en": "I have a sore throat.",
+    "example_ja": "わたしは、のどが痛いです。"
+  },
+  {
+    "id": "body-eyebrow",
+    "word": "eyebrow",
+    "meaning_ja": "まゆ毛",
+    "theme": "body",
+    "grade_band": "5-6",
+    "example_en": "The clown has thick eyebrows.",
+    "example_ja": "そのピエロは、まゆ毛が太いです。"
+  },
+  {
+    "id": "body-brain",
+    "word": "brain",
+    "meaning_ja": "脳",
+    "theme": "body",
+    "grade_band": "5-6",
+    "example_en": "Your brain needs sleep.",
+    "example_ja": "あなたの脳には、ねむることが必要です。"
+  }
+]

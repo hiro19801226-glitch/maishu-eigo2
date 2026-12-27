@@ -23,12 +23,21 @@ function themePages(): Plugin {
   return {
     name: 'theme-pages',
     config: () => ({
-      build: { rolldownOptions: { input: [resolve(root, 'index.html'), ...pages.keys()] } },
+      build: {
+        rolldownOptions: {
+          input: [resolve(root, 'index.html'), ...pages.keys()],
+          // ページどうしで共有するファイルが先に動くと、move.ts が記録を受け取る前に、ずかんを読んでしまう
+          output: { strictExecutionOrder: true },
+        },
+      },
     }),
     resolveId: (id) => (pages.has(id) ? id : undefined),
     load: (id) => createPage(id),
     generateBundle() {
       this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: createSitemap() });
+      // プリントのお手本の字は、ライセンス文と一緒に配る決まりになっている
+      const license = readFileSync(resolve(root, 'node_modules/@fontsource/edu-sa-beginner/LICENSE'));
+      this.emitFile({ type: 'asset', fileName: 'font-license.txt', source: license });
     },
     configureServer(server) {
       server.middlewares.use(async (request, response, next) => {

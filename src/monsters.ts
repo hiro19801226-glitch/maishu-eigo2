@@ -93,7 +93,7 @@ export function defeatedMonsters(): Monster[] {
 }
 
 /** テーマを選んでいればそのテーマ、「ぜんぶ」ならまだたおしていない新しい週のモンスター */
-export function findOpponent({ theme }: Selection): Monster {
+export function findOpponent({ theme }: Pick<Selection, 'theme'>): Monster {
   return (
     themeMonsters.find((m) => m.id === `theme-${theme}`) ??
     weekMonsters.find((m) => !isDefeated(m)) ??

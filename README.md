@@ -3,7 +3,7 @@
 小学3〜6年生向けの、音声つき英単語クイズサイト（Vite + TypeScript の静的サイト）。
 登録不要で、ブラウザだけで遊べます。
 
-クイズと、単語の一覧（ことばいちらん）で遊べます。公開設定はまだありません。
+クイズと、単語の一覧（ことばいちらん）で遊べます。
 
 ## 起動
 
@@ -115,7 +115,7 @@ npm run dev     # 表示された URL（通常は http://localhost:5173/）を�
 
 ### 自動検査（GitHub Actions）
 
-PR を作ったときと更新したとき、`main` に入ったときに、`npm run check` と `npm run build` が自動で動きます（`.github/workflows/check.yml`）。
+PR を作ったときと更新したとき、`main` に入ったときに、`npm run check` と `npm run build` が自動で動きます（`.github/workflows/check.yml`）。`main` では、続けて公開まで行います（「公開」参照）。
 
 - **緑のチェック**：エラーなし。**赤い×**：エラーがあるか、ビルドできない。直るまでマージしない。
 - エラーと要確認は、PR の「Files changed」で、その単語の行に表示されます。**要確認だけのときは緑になる**ので、緑でも「Files changed」を見てください。
@@ -127,6 +127,14 @@ PR を作ったときと更新したとき、`main` に入ったときに、`npm
 - [ ] 意味、例文、訳が正しく、小学生に合っている
 - [ ] 公開済みのファイルの `id` を変えたり消したりしていない（検査では分からない）
 - [ ] ことばいちらんでタップして、読み上げの発音がおかしくない
+
+## 公開（GitHub Pages）
+
+PR を `main` にマージすると、検査とビルドを通ったものが自動で公開されます。途中で失敗したときは公開されず、前の版が残ります。
+
+- 最初の1回だけ、リポジトリの Settings → Pages → Build and deployment → Source を **GitHub Actions** にする。
+- 公開に失敗したときは、Actions の画面で失敗した実行を開き、「Re-run jobs」でやり直せる。
+- 学習記録は遊んだ人の端末だけに残る。ただし、GitHub Pages は安全のために、訪問者の IP アドレスを記録する。
 
 ## 音声について
 
@@ -146,7 +154,7 @@ PR を作ったときと更新したとき、`main` に入ったときに、`npm
 ```
 ./
 ├── .github/workflows/
-│   └── check.yml           PR と main での自動検査
+│   └── check.yml           PR と main での自動検査と、main からの公開
 ├── index.html
 ├── data/
 │   ├── words.schema.json   単語データの JSON Schema

@@ -1,6 +1,7 @@
 # PR と main で、単語データの検査とビルドを自動で行う。
 # エラーと要確認は、PR の「Files changed」の該当行にも表示される。
-name: 検査
+# main では、すべて通ったビルド結果をそのまま GitHub Pages に公開する。
+name: 検査と公開
 
 on:
   pull_request:
@@ -33,3 +34,29 @@ jobs:
 
       - name: 型チェックとビルド
         run: npm run build
+
+      - name: 公開するファイルを渡す
+        if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    name: GitHub Pages に公開
+    needs: check
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    # 続けてマージしても、公開の途中では止めず、順番に行う
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

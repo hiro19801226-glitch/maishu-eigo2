@@ -57,6 +57,11 @@ button:focus-visible,
   font-weight: bold;
 }
 
+/* クイズでは、固定すると小さい画面で英単語を隠してしまう */
+#status:has(+ #app .quiz) {
+  position: static;
+}
+
 .theme-title {
   margin: 32px 0 12px;
   font-size: 1.25rem;
@@ -230,12 +235,13 @@ button:focus-visible,
 .prompt-word {
   margin-bottom: 8px;
   color: var(--accent);
-  font-size: 2.75rem;
+  font-size: clamp(2rem, 12vw, 2.75rem);
   line-height: 1.2;
+  overflow-wrap: anywhere;
 }
 
 .ask {
-  margin: 12px 0 8px;
+  margin: 12px 0;
   text-align: center;
 }
 
@@ -277,22 +283,28 @@ button:focus-visible,
 /* 色だけに頼らず、記号でも正誤を示す */
 .choice.correct::before,
 .choice.wrong::before {
+  /* 長い意味の文字に重ならないように、角の外側に出す */
   position: absolute;
-  top: 2px;
-  left: 8px;
-  font-size: 1.75rem;
+  top: -10px;
+  right: -6px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 1.25rem;
   font-weight: bold;
-  line-height: 1;
+  line-height: 30px;
+  text-align: center;
 }
 
 .choice.correct::before {
-  content: '◯';
-  color: var(--good);
+  content: '○';
+  background: var(--good);
 }
 
 .choice.wrong::before {
   content: '×';
-  color: var(--warn);
+  background: var(--warn);
 }
 
 .feedback.good,

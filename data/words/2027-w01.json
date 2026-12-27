@@ -1,95 +1,902 @@
-{
-  "$schema": "../words.schema.json",
-  "words": [
-    {
-      "id": "animals-dog",
-      "word": "dog",
-      "meaning_ja": "犬",
-      "theme": "animals",
-      "grade_band": "3-4",
-      "example_en": "My dog runs fast.",
-      "example_ja": "わたしの犬は、走るのがはやいです。"
-    },
-    {
-      "id": "animals-cat",
-      "word": "cat",
-      "meaning_ja": "ねこ",
-      "theme": "animals",
-      "grade_band": "3-4",
-      "example_en": "I have a white cat.",
-      "example_ja": "わたしは白いねこをかっています。"
-    },
-    {
-      "id": "animals-rabbit",
-      "word": "rabbit",
-      "meaning_ja": "うさぎ",
-      "theme": "animals",
-      "grade_band": "3-4",
-      "example_en": "The rabbit has long ears.",
-      "example_ja": "そのうさぎは、耳が長いです。"
-    },
-    {
-      "id": "animals-elephant",
-      "word": "elephant",
-      "meaning_ja": "ぞう",
-      "theme": "animals",
-      "grade_band": "5-6",
-      "example_en": "The elephant is very big.",
-      "example_ja": "そのぞうは、とても大きいです。"
-    },
-    {
-      "id": "animals-penguin",
-      "word": "penguin",
-      "meaning_ja": "ペンギン",
-      "theme": "animals",
-      "grade_band": "5-6",
-      "example_en": "This penguin can swim fast.",
-      "example_ja": "このペンギンは、はやくおよげます。"
-    },
-    {
-      "id": "colors-red",
-      "word": "red",
-      "meaning_ja": "赤",
-      "theme": "colors",
-      "grade_band": "3-4",
-      "example_en": "This apple is red.",
-      "example_ja": "このりんごは赤いです。"
-    },
-    {
-      "id": "colors-blue",
-      "word": "blue",
-      "meaning_ja": "青",
-      "theme": "colors",
-      "grade_band": "3-4",
-      "example_en": "The sky is blue.",
-      "example_ja": "空は青いです。"
-    },
-    {
-      "id": "colors-yellow",
-      "word": "yellow",
-      "meaning_ja": "黄色",
-      "theme": "colors",
-      "grade_band": "3-4",
-      "example_en": "I like yellow flowers.",
-      "example_ja": "わたしは黄色い花がすきです。"
-    },
-    {
-      "id": "colors-green",
-      "word": "green",
-      "meaning_ja": "みどり",
-      "theme": "colors",
-      "grade_band": "3-4",
-      "example_en": "Look at the green frog.",
-      "example_ja": "みどり色のカエルを見て。"
-    },
-    {
-      "id": "colors-purple",
-      "word": "purple",
-      "meaning_ja": "むらさき",
-      "theme": "colors",
-      "grade_band": "5-6",
-      "example_en": "She has a purple bag.",
-      "example_ja": "かのじょは、むらさき色のかばんをもっています。"
-    }
-  ]
-}
+[
+  {
+    "id": "animals-dog",
+    "word": "dog",
+    "meaning_ja": "犬",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "I have a dog.",
+    "example_ja": "わたしは犬を飼っています。"
+  },
+  {
+    "id": "animals-cat",
+    "word": "cat",
+    "meaning_ja": "ねこ",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "The cat is sleeping.",
+    "example_ja": "ねこがねています。"
+  },
+  {
+    "id": "animals-rabbit",
+    "word": "rabbit",
+    "meaning_ja": "うさぎ",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "The rabbit has long ears.",
+    "example_ja": "うさぎは耳が長いです。"
+  },
+  {
+    "id": "animals-bird",
+    "word": "bird",
+    "meaning_ja": "鳥",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "A bird is singing.",
+    "example_ja": "鳥が鳴いています。"
+  },
+  {
+    "id": "animals-fish",
+    "word": "fish",
+    "meaning_ja": "魚",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "I see a big fish.",
+    "example_ja": "大きな魚が見えます。"
+  },
+  {
+    "id": "animals-bear",
+    "word": "bear",
+    "meaning_ja": "くま",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "The bear is brown.",
+    "example_ja": "そのくまは茶色です。"
+  },
+  {
+    "id": "animals-lion",
+    "word": "lion",
+    "meaning_ja": "ライオン",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "The lion is strong.",
+    "example_ja": "ライオンは強いです。"
+  },
+  {
+    "id": "animals-tiger",
+    "word": "tiger",
+    "meaning_ja": "トラ",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "A tiger can run fast.",
+    "example_ja": "トラは速く走れます。"
+  },
+  {
+    "id": "animals-elephant",
+    "word": "elephant",
+    "meaning_ja": "ゾウ",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "The elephant is very big.",
+    "example_ja": "ゾウはとても大きいです。"
+  },
+  {
+    "id": "animals-monkey",
+    "word": "monkey",
+    "meaning_ja": "サル",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "The monkey likes bananas.",
+    "example_ja": "サルはバナナが好きです。"
+  },
+  {
+    "id": "animals-panda",
+    "word": "panda",
+    "meaning_ja": "パンダ",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "I like pandas.",
+    "example_ja": "わたしはパンダが好きです。"
+  },
+  {
+    "id": "animals-horse",
+    "word": "horse",
+    "meaning_ja": "馬",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "The horse is running.",
+    "example_ja": "馬が走っています。"
+  },
+  {
+    "id": "colors-red",
+    "word": "red",
+    "meaning_ja": "赤",
+    "theme": "colors",
+    "grade_band": "3-4",
+    "example_en": "The apple is red.",
+    "example_ja": "そのりんごは赤いです。"
+  },
+  {
+    "id": "colors-blue",
+    "word": "blue",
+    "meaning_ja": "青",
+    "theme": "colors",
+    "grade_band": "3-4",
+    "example_en": "The sky is blue.",
+    "example_ja": "空は青いです。"
+  },
+  {
+    "id": "colors-yellow",
+    "word": "yellow",
+    "meaning_ja": "黄色",
+    "theme": "colors",
+    "grade_band": "3-4",
+    "example_en": "The banana is yellow.",
+    "example_ja": "そのバナナは黄色です。"
+  },
+  {
+    "id": "colors-green",
+    "word": "green",
+    "meaning_ja": "緑",
+    "theme": "colors",
+    "grade_band": "3-4",
+    "example_en": "The leaf is green.",
+    "example_ja": "その葉は緑です。"
+  },
+  {
+    "id": "colors-black",
+    "word": "black",
+    "meaning_ja": "黒",
+    "theme": "colors",
+    "grade_band": "3-4",
+    "example_en": "My cat is black.",
+    "example_ja": "わたしのねこは黒いです。"
+  },
+  {
+    "id": "colors-white",
+    "word": "white",
+    "meaning_ja": "白",
+    "theme": "colors",
+    "grade_band": "3-4",
+    "example_en": "Snow is white.",
+    "example_ja": "雪は白いです。"
+  },
+  {
+    "id": "colors-pink",
+    "word": "pink",
+    "meaning_ja": "ピンク",
+    "theme": "colors",
+    "grade_band": "3-4",
+    "example_en": "I like pink.",
+    "example_ja": "わたしはピンクが好きです。"
+  },
+  {
+    "id": "colors-orange",
+    "word": "orange",
+    "meaning_ja": "オレンジ色",
+    "theme": "colors",
+    "grade_band": "3-4",
+    "example_en": "My bag is orange.",
+    "example_ja": "わたしのかばんはオレンジ色です。"
+  },
+  {
+    "id": "food-apple",
+    "word": "apple",
+    "meaning_ja": "りんご",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "I eat an apple every morning.",
+    "example_ja": "毎朝りんごを食べます。"
+  },
+  {
+    "id": "food-banana",
+    "word": "banana",
+    "meaning_ja": "バナナ",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "This banana is sweet.",
+    "example_ja": "このバナナはあまいです。"
+  },
+  {
+    "id": "food-strawberry",
+    "word": "strawberry",
+    "meaning_ja": "いちご",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "I like strawberries.",
+    "example_ja": "わたしはいちごが好きです。"
+  },
+  {
+    "id": "food-melon",
+    "word": "melon",
+    "meaning_ja": "メロン",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "The melon is big.",
+    "example_ja": "そのメロンは大きいです。"
+  },
+  {
+    "id": "food-peach",
+    "word": "peach",
+    "meaning_ja": "もも",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "Peaches are soft.",
+    "example_ja": "ももはやわらかいです。"
+  },
+  {
+    "id": "food-lemon",
+    "word": "lemon",
+    "meaning_ja": "レモン",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "Lemons are sour.",
+    "example_ja": "レモンはすっぱいです。"
+  },
+  {
+    "id": "food-pizza",
+    "word": "pizza",
+    "meaning_ja": "ピザ",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "Let's eat pizza.",
+    "example_ja": "ピザを食べよう。"
+  },
+  {
+    "id": "food-ice-cream",
+    "word": "ice cream",
+    "meaning_ja": "アイスクリーム",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "I want ice cream.",
+    "example_ja": "アイスクリームがほしいです。"
+  },
+  {
+    "id": "food-hamburger",
+    "word": "hamburger",
+    "meaning_ja": "ハンバーガー",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "I eat a hamburger for lunch.",
+    "example_ja": "昼ごはんにハンバーガーを食べます。"
+  },
+  {
+    "id": "food-salad",
+    "word": "salad",
+    "meaning_ja": "サラダ",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "I make a salad with my mother.",
+    "example_ja": "お母さんとサラダを作ります。"
+  },
+  {
+    "id": "food-egg",
+    "word": "egg",
+    "meaning_ja": "たまご",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "This egg is big.",
+    "example_ja": "このたまごは大きいです。"
+  },
+  {
+    "id": "food-milk",
+    "word": "milk",
+    "meaning_ja": "牛乳",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "I drink milk every day.",
+    "example_ja": "毎日牛乳を飲みます。"
+  },
+  {
+    "id": "food-rice",
+    "word": "rice",
+    "meaning_ja": "ごはん、米",
+    "theme": "food",
+    "grade_band": "5-6",
+    "example_en": "Rice is my favorite food.",
+    "example_ja": "ごはんはわたしの大好きな食べ物です。"
+  },
+  {
+    "id": "food-bread",
+    "word": "bread",
+    "meaning_ja": "パン",
+    "theme": "food",
+    "grade_band": "5-6",
+    "example_en": "I eat bread for breakfast.",
+    "example_ja": "朝食にパンを食べます。"
+  },
+  {
+    "id": "body-head",
+    "word": "head",
+    "meaning_ja": "頭",
+    "theme": "body",
+    "grade_band": "3-4",
+    "example_en": "Touch your head.",
+    "example_ja": "頭をさわってください。"
+  },
+  {
+    "id": "body-face",
+    "word": "face",
+    "meaning_ja": "顔",
+    "theme": "body",
+    "grade_band": "3-4",
+    "example_en": "Wash your face.",
+    "example_ja": "顔をあらいましょう。"
+  },
+  {
+    "id": "body-eye",
+    "word": "eye",
+    "meaning_ja": "目",
+    "theme": "body",
+    "grade_band": "3-4",
+    "example_en": "Close your eyes.",
+    "example_ja": "目をとじてください。"
+  },
+  {
+    "id": "body-ear",
+    "word": "ear",
+    "meaning_ja": "耳",
+    "theme": "body",
+    "grade_band": "3-4",
+    "example_en": "I hear with my ears.",
+    "example_ja": "耳で聞きます。"
+  },
+  {
+    "id": "body-nose",
+    "word": "nose",
+    "meaning_ja": "鼻",
+    "theme": "body",
+    "grade_band": "3-4",
+    "example_en": "An elephant has a long nose.",
+    "example_ja": "ゾウは鼻が長いです。"
+  },
+  {
+    "id": "body-mouth",
+    "word": "mouth",
+    "meaning_ja": "口",
+    "theme": "body",
+    "grade_band": "3-4",
+    "example_en": "Open your mouth.",
+    "example_ja": "口を開けてください。"
+  },
+  {
+    "id": "body-hand",
+    "word": "hand",
+    "meaning_ja": "手",
+    "theme": "body",
+    "grade_band": "3-4",
+    "example_en": "Raise your hand.",
+    "example_ja": "手をあげてください。"
+  },
+  {
+    "id": "body-leg",
+    "word": "leg",
+    "meaning_ja": "あし",
+    "theme": "body",
+    "grade_band": "3-4",
+    "example_en": "My legs are tired.",
+    "example_ja": "あしがつかれました。"
+  },
+  {
+    "id": "family-father",
+    "word": "father",
+    "meaning_ja": "お父さん、父",
+    "theme": "family",
+    "grade_band": "5-6",
+    "example_en": "My father is tall.",
+    "example_ja": "わたしのお父さんは背が高いです。"
+  },
+  {
+    "id": "family-mother",
+    "word": "mother",
+    "meaning_ja": "お母さん、母",
+    "theme": "family",
+    "grade_band": "5-6",
+    "example_en": "My mother likes flowers.",
+    "example_ja": "わたしのお母さんは花が好きです。"
+  },
+  {
+    "id": "family-brother",
+    "word": "brother",
+    "meaning_ja": "兄、弟",
+    "theme": "family",
+    "grade_band": "5-6",
+    "example_en": "My brother plays baseball.",
+    "example_ja": "わたしの兄（弟）は野球をします。"
+  },
+  {
+    "id": "family-sister",
+    "word": "sister",
+    "meaning_ja": "姉、妹",
+    "theme": "family",
+    "grade_band": "5-6",
+    "example_en": "My sister can sing well.",
+    "example_ja": "わたしの姉（妹）は歌が上手です。"
+  },
+  {
+    "id": "family-grandfather",
+    "word": "grandfather",
+    "meaning_ja": "おじいさん、祖父",
+    "theme": "family",
+    "grade_band": "5-6",
+    "example_en": "My grandfather has a dog.",
+    "example_ja": "わたしのおじいさんは犬を飼っています。"
+  },
+  {
+    "id": "family-grandmother",
+    "word": "grandmother",
+    "meaning_ja": "おばあさん、祖母",
+    "theme": "family",
+    "grade_band": "5-6",
+    "example_en": "My grandmother makes good cookies.",
+    "example_ja": "わたしのおばあさんはおいしいクッキーを作ります。"
+  },
+  {
+    "id": "family-family",
+    "word": "family",
+    "meaning_ja": "家族",
+    "theme": "family",
+    "grade_band": "5-6",
+    "example_en": "I love my family.",
+    "example_ja": "わたしは家族が大好きです。"
+  },
+  {
+    "id": "family-friend",
+    "word": "friend",
+    "meaning_ja": "友だち",
+    "theme": "family",
+    "grade_band": "5-6",
+    "example_en": "Ken is my friend.",
+    "example_ja": "ケンはわたしの友だちです。"
+  },
+  {
+    "id": "school-pencil",
+    "word": "pencil",
+    "meaning_ja": "えんぴつ",
+    "theme": "school",
+    "grade_band": "3-4",
+    "example_en": "I have a pencil.",
+    "example_ja": "えんぴつを持っています。"
+  },
+  {
+    "id": "school-eraser",
+    "word": "eraser",
+    "meaning_ja": "消しゴム",
+    "theme": "school",
+    "grade_band": "3-4",
+    "example_en": "Can I use your eraser?",
+    "example_ja": "消しゴムを使ってもいいですか。"
+  },
+  {
+    "id": "school-ruler",
+    "word": "ruler",
+    "meaning_ja": "じょうぎ",
+    "theme": "school",
+    "grade_band": "3-4",
+    "example_en": "This ruler is long.",
+    "example_ja": "このじょうぎは長いです。"
+  },
+  {
+    "id": "school-notebook",
+    "word": "notebook",
+    "meaning_ja": "ノート",
+    "theme": "school",
+    "grade_band": "3-4",
+    "example_en": "Open your notebook.",
+    "example_ja": "ノートを開いてください。"
+  },
+  {
+    "id": "school-bag",
+    "word": "bag",
+    "meaning_ja": "かばん",
+    "theme": "school",
+    "grade_band": "3-4",
+    "example_en": "My bag is heavy.",
+    "example_ja": "わたしのかばんは重いです。"
+  },
+  {
+    "id": "school-classroom",
+    "word": "classroom",
+    "meaning_ja": "教室",
+    "theme": "school",
+    "grade_band": "3-4",
+    "example_en": "This is my classroom.",
+    "example_ja": "ここはわたしの教室です。"
+  },
+  {
+    "id": "school-library",
+    "word": "library",
+    "meaning_ja": "図書館、図書室",
+    "theme": "school",
+    "grade_band": "3-4",
+    "example_en": "I read books in the library.",
+    "example_ja": "図書室で本を読みます。"
+  },
+  {
+    "id": "school-gym",
+    "word": "gym",
+    "meaning_ja": "体育館",
+    "theme": "school",
+    "grade_band": "3-4",
+    "example_en": "We play basketball in the gym.",
+    "example_ja": "体育館でバスケットボールをします。"
+  },
+  {
+    "id": "school-english",
+    "word": "English",
+    "meaning_ja": "英語",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "I like English.",
+    "example_ja": "わたしは英語が好きです。"
+  },
+  {
+    "id": "school-math",
+    "word": "math",
+    "meaning_ja": "算数",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "Math is fun.",
+    "example_ja": "算数は楽しいです。"
+  },
+  {
+    "id": "school-science",
+    "word": "science",
+    "meaning_ja": "理科",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "We have science today.",
+    "example_ja": "今日は理科があります。"
+  },
+  {
+    "id": "school-music",
+    "word": "music",
+    "meaning_ja": "音楽",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "I like music class.",
+    "example_ja": "わたしは音楽の授業が好きです。"
+  },
+  {
+    "id": "weather-sunny",
+    "word": "sunny",
+    "meaning_ja": "晴れの",
+    "theme": "weather",
+    "grade_band": "3-4",
+    "example_en": "It is sunny today.",
+    "example_ja": "今日は晴れです。"
+  },
+  {
+    "id": "weather-rainy",
+    "word": "rainy",
+    "meaning_ja": "雨の",
+    "theme": "weather",
+    "grade_band": "3-4",
+    "example_en": "It is rainy today.",
+    "example_ja": "今日は雨です。"
+  },
+  {
+    "id": "weather-cloudy",
+    "word": "cloudy",
+    "meaning_ja": "くもりの",
+    "theme": "weather",
+    "grade_band": "3-4",
+    "example_en": "It is cloudy this morning.",
+    "example_ja": "今朝はくもりです。"
+  },
+  {
+    "id": "weather-snowy",
+    "word": "snowy",
+    "meaning_ja": "雪のふる",
+    "theme": "weather",
+    "grade_band": "3-4",
+    "example_en": "It is snowy and cold.",
+    "example_ja": "雪がふっていて寒いです。"
+  },
+  {
+    "id": "weather-spring",
+    "word": "spring",
+    "meaning_ja": "春",
+    "theme": "weather",
+    "grade_band": "5-6",
+    "example_en": "Spring is warm.",
+    "example_ja": "春はあたたかいです。"
+  },
+  {
+    "id": "weather-summer",
+    "word": "summer",
+    "meaning_ja": "夏",
+    "theme": "weather",
+    "grade_band": "5-6",
+    "example_en": "I swim in summer.",
+    "example_ja": "夏に泳ぎます。"
+  },
+  {
+    "id": "weather-fall",
+    "word": "fall",
+    "meaning_ja": "秋",
+    "theme": "weather",
+    "grade_band": "5-6",
+    "example_en": "Leaves turn red in fall.",
+    "example_ja": "秋には葉が赤くなります。"
+  },
+  {
+    "id": "weather-winter",
+    "word": "winter",
+    "meaning_ja": "冬",
+    "theme": "weather",
+    "grade_band": "5-6",
+    "example_en": "It snows in winter.",
+    "example_ja": "冬には雪がふります。"
+  },
+  {
+    "id": "numbers-one",
+    "word": "one",
+    "meaning_ja": "1（いち）",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "I have one pencil.",
+    "example_ja": "えんぴつを1本持っています。"
+  },
+  {
+    "id": "numbers-two",
+    "word": "two",
+    "meaning_ja": "2（に）",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "I have two cats.",
+    "example_ja": "ねこを2ひき飼っています。"
+  },
+  {
+    "id": "numbers-three",
+    "word": "three",
+    "meaning_ja": "3（さん）",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "I see three birds.",
+    "example_ja": "鳥が3羽見えます。"
+  },
+  {
+    "id": "numbers-four",
+    "word": "four",
+    "meaning_ja": "4（よん）",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "A dog has four legs.",
+    "example_ja": "犬にはあしが4本あります。"
+  },
+  {
+    "id": "numbers-five",
+    "word": "five",
+    "meaning_ja": "5（ご）",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "My hand has five fingers.",
+    "example_ja": "手には指が5本あります。"
+  },
+  {
+    "id": "numbers-six",
+    "word": "six",
+    "meaning_ja": "6（ろく）",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "I eat six strawberries.",
+    "example_ja": "いちごを6こ食べます。"
+  },
+  {
+    "id": "numbers-seven",
+    "word": "seven",
+    "meaning_ja": "7（なな）",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "A week has seven days.",
+    "example_ja": "1週間は7日です。"
+  },
+  {
+    "id": "numbers-eight",
+    "word": "eight",
+    "meaning_ja": "8（はち）",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "A spider has eight legs.",
+    "example_ja": "クモにはあしが8本あります。"
+  },
+  {
+    "id": "numbers-nine",
+    "word": "nine",
+    "meaning_ja": "9（きゅう）",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "I go to bed at nine.",
+    "example_ja": "わたしは9時にねます。"
+  },
+  {
+    "id": "numbers-ten",
+    "word": "ten",
+    "meaning_ja": "10（じゅう）",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "I am ten years old.",
+    "example_ja": "わたしは10さいです。"
+  },
+  {
+    "id": "days-monday",
+    "word": "Monday",
+    "meaning_ja": "月曜日",
+    "theme": "days",
+    "grade_band": "3-4",
+    "example_en": "I have English on Monday.",
+    "example_ja": "月曜日に英語があります。"
+  },
+  {
+    "id": "days-tuesday",
+    "word": "Tuesday",
+    "meaning_ja": "火曜日",
+    "theme": "days",
+    "grade_band": "3-4",
+    "example_en": "I play soccer on Tuesday.",
+    "example_ja": "火曜日にサッカーをします。"
+  },
+  {
+    "id": "days-wednesday",
+    "word": "Wednesday",
+    "meaning_ja": "水曜日",
+    "theme": "days",
+    "grade_band": "3-4",
+    "example_en": "Today is Wednesday.",
+    "example_ja": "今日は水曜日です。"
+  },
+  {
+    "id": "days-thursday",
+    "word": "Thursday",
+    "meaning_ja": "木曜日",
+    "theme": "days",
+    "grade_band": "3-4",
+    "example_en": "I go to the library on Thursday.",
+    "example_ja": "木曜日に図書室へ行きます。"
+  },
+  {
+    "id": "days-friday",
+    "word": "Friday",
+    "meaning_ja": "金曜日",
+    "theme": "days",
+    "grade_band": "3-4",
+    "example_en": "I like Friday.",
+    "example_ja": "わたしは金曜日が好きです。"
+  },
+  {
+    "id": "days-saturday",
+    "word": "Saturday",
+    "meaning_ja": "土曜日",
+    "theme": "days",
+    "grade_band": "3-4",
+    "example_en": "I watch TV on Saturday.",
+    "example_ja": "土曜日にテレビを見ます。"
+  },
+  {
+    "id": "days-sunday",
+    "word": "Sunday",
+    "meaning_ja": "日曜日",
+    "theme": "days",
+    "grade_band": "3-4",
+    "example_en": "I play with my friends on Sunday.",
+    "example_ja": "日曜日に友だちと遊びます。"
+  },
+  {
+    "id": "sports-soccer",
+    "word": "soccer",
+    "meaning_ja": "サッカー",
+    "theme": "sports",
+    "grade_band": "3-4",
+    "example_en": "I play soccer after school.",
+    "example_ja": "放課後にサッカーをします。"
+  },
+  {
+    "id": "sports-baseball",
+    "word": "baseball",
+    "meaning_ja": "野球",
+    "theme": "sports",
+    "grade_band": "3-4",
+    "example_en": "Do you like baseball?",
+    "example_ja": "野球は好きですか。"
+  },
+  {
+    "id": "sports-basketball",
+    "word": "basketball",
+    "meaning_ja": "バスケットボール",
+    "theme": "sports",
+    "grade_band": "3-4",
+    "example_en": "Basketball is exciting.",
+    "example_ja": "バスケットボールはわくわくします。"
+  },
+  {
+    "id": "sports-tennis",
+    "word": "tennis",
+    "meaning_ja": "テニス",
+    "theme": "sports",
+    "grade_band": "3-4",
+    "example_en": "I play tennis with my father.",
+    "example_ja": "お父さんとテニスをします。"
+  },
+  {
+    "id": "sports-volleyball",
+    "word": "volleyball",
+    "meaning_ja": "バレーボール",
+    "theme": "sports",
+    "grade_band": "3-4",
+    "example_en": "We play volleyball in the gym.",
+    "example_ja": "体育館でバレーボールをします。"
+  },
+  {
+    "id": "sports-dodgeball",
+    "word": "dodgeball",
+    "meaning_ja": "ドッジボール",
+    "theme": "sports",
+    "grade_band": "3-4",
+    "example_en": "Let's play dodgeball!",
+    "example_ja": "ドッジボールをしよう！"
+  },
+  {
+    "id": "actions-run",
+    "word": "run",
+    "meaning_ja": "走る",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "I can run fast.",
+    "example_ja": "わたしは速く走れます。"
+  },
+  {
+    "id": "actions-jump",
+    "word": "jump",
+    "meaning_ja": "とぶ、ジャンプする",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "Rabbits can jump high.",
+    "example_ja": "うさぎは高くとべます。"
+  },
+  {
+    "id": "actions-swim",
+    "word": "swim",
+    "meaning_ja": "泳ぐ",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "I can swim.",
+    "example_ja": "わたしは泳げます。"
+  },
+  {
+    "id": "actions-sing",
+    "word": "sing",
+    "meaning_ja": "歌う",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "Let's sing a song.",
+    "example_ja": "歌を歌おう。"
+  },
+  {
+    "id": "actions-dance",
+    "word": "dance",
+    "meaning_ja": "おどる",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "My sister can dance well.",
+    "example_ja": "わたしの姉（妹）はおどるのが上手です。"
+  },
+  {
+    "id": "actions-cook",
+    "word": "cook",
+    "meaning_ja": "料理する",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "My father can cook curry.",
+    "example_ja": "わたしのお父さんはカレーを作れます。"
+  },
+  {
+    "id": "actions-read",
+    "word": "read",
+    "meaning_ja": "読む",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "I read a book every night.",
+    "example_ja": "毎晩本を読みます。"
+  }
+]

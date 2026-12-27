@@ -40,10 +40,9 @@ header p {
   font-weight: bold;
 }
 
-.week-title {
-  margin: 24px 0 12px;
-  color: var(--sub);
-  font-size: 1rem;
+.theme-title {
+  margin: 32px 0 12px;
+  font-size: 1.25rem;
 }
 
 .cards {
@@ -53,9 +52,11 @@ header p {
 }
 
 .card {
-  display: grid;
-  grid-template-columns: 1fr auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
   align-items: baseline;
+  align-content: flex-start;
   gap: 4px 12px;
   padding: 16px;
   border: 2px solid var(--line);
@@ -86,13 +87,19 @@ header p {
 }
 
 .meaning {
+  /* 単語と同じ行に入りきらないときは、次の行の右端に送る */
+  margin-left: auto;
   font-size: 1.125rem;
 }
 
 .example-en,
 .example-ja,
 .tags {
-  grid-column: 1 / -1;
+  flex-basis: 100%;
+}
+
+.tags {
+  text-align: right;
 }
 
 .example-ja,

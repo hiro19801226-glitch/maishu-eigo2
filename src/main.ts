@@ -1,7 +1,6 @@
 import './style.css';
 import { speak, type SpeakResult } from './speech';
-import { THEME_LABELS, type Word } from './types';
-import { weeks } from './words';
+import { themeGroups, type ListedWord } from './words';
 
 const MESSAGES: Record<SpeakResult, string> = {
   ok: '',
@@ -24,7 +23,7 @@ function el<K extends keyof HTMLElementTagNameMap>(tag: K, className: string, te
   return node;
 }
 
-async function play(card: HTMLElement, word: Word) {
+async function play(card: HTMLElement, word: ListedWord) {
   const turn = ++playCount;
   playing?.classList.remove('playing');
   playing = card;
@@ -40,7 +39,7 @@ async function play(card: HTMLElement, word: Word) {
   status.textContent = MESSAGES[result];
 }
 
-function createCard(word: Word): HTMLElement {
+function createCard(word: ListedWord): HTMLElement {
   const card = el('button', 'card');
   card.type = 'button';
   card.append(
@@ -48,16 +47,16 @@ function createCard(word: Word): HTMLElement {
     el('span', 'meaning', word.meaning_ja),
     el('span', 'example-en', word.example_en, 'en'),
     el('span', 'example-ja', word.example_ja),
-    el('span', 'tags', `${THEME_LABELS[word.theme] ?? word.theme}・${word.grade_band}年`),
+    el('span', 'tags', `${word.grade_band}年・${word.week}`),
   );
   card.addEventListener('click', () => void play(card, word));
   return card;
 }
 
-for (const { week, words } of weeks) {
-  const section = el('section', 'week');
+for (const { label, words } of themeGroups) {
+  const section = el('section', 'theme');
   const cards = el('div', 'cards');
   cards.append(...words.map(createCard));
-  section.append(el('h2', 'week-title', `${week}（${words.length}語）`), cards);
+  section.append(el('h2', 'theme-title', `${label}（${words.length}語）`), cards);
   list.append(section);
 }

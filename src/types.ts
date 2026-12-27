@@ -1,9 +1,18 @@
 // 単語データの型。data/words.schema.json と対応しているので、変更するときは両方そろえる。
 
-/** テーマと画面での表示名 */
+/** テーマと画面での表示名。画面にはこの順で並ぶ */
 export const THEME_LABELS = {
   animals: 'どうぶつ',
   colors: '色',
+  food: '食べもの',
+  body: '体',
+  family: '家族・友だち',
+  school: '学校',
+  weather: '天気・きせつ',
+  numbers: '数',
+  days: '曜日',
+  sports: 'スポーツ',
+  actions: '動き',
 } as const;
 
 export type Theme = keyof typeof THEME_LABELS;
@@ -18,13 +27,10 @@ export interface Word {
   meaning_ja: string;
   theme: Theme;
   grade_band: GradeBand;
-  /** word をそのままの形で含む例文 */
+  /** word を使った例文。複数形などに変わっていることもある */
   example_en: string;
   example_ja: string;
 }
 
 /** data/words/YYYY-wNN.json の中身 */
-export interface WordFile {
-  $schema?: string;
-  words: Word[];
-}
+export type WordFile = Word[];

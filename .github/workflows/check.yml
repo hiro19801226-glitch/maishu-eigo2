@@ -1,6 +1,7 @@
 # PR と main で、単語データの検査とビルドを自動で行う。
 # エラーと要確認は、PR の「Files changed」の該当行にも表示される。
-# main では、すべて通ったビルド結果をそのまま GitHub Pages に公開する。
+# サイトの公開は Vercel が行う（vercel.json）。ここでは、前の URL（GitHub Pages）に
+# 新しい URL へ案内するページ（moved/）だけを公開する。
 name: 検査と公開
 
 on:
@@ -39,10 +40,10 @@ jobs:
         if: github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v5
         with:
-          path: dist
+          path: moved
 
   deploy:
-    name: GitHub Pages に公開
+    name: 前の URL の案内ページを公開
     needs: check
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest

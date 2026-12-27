@@ -3,6 +3,8 @@
 小学3〜6年生向けの、音声つき英単語クイズサイト（Vite + TypeScript の静的サイト）。
 登録不要で、ブラウザだけで遊べます。
 
+公開先：https://maishu-eigo.vercel.app/
+
 クイズに正解してモンスターとたたかう「バトル」と、単語の一覧（ことばいちらん）で遊べます。
 
 ## 起動
@@ -138,7 +140,7 @@ npm run dev     # 表示された URL（通常は http://localhost:5173/）を�
 
 ### 自動検査（GitHub Actions）
 
-PR を作ったときと更新したとき、`main` に入ったときに、`npm run check` と `npm run build` が自動で動きます（`.github/workflows/check.yml`）。`main` では、続けて公開まで行います（「公開」参照）。
+PR を作ったときと更新したとき、`main` に入ったときに、`npm run check` と `npm run build` が自動で動きます（`.github/workflows/check.yml`）。サイトの公開は Vercel が行います（「公開」参照）。
 
 - **緑のチェック**：エラーなし。**赤い×**：エラーがあるか、ビルドできない。直るまでマージしない。
 - エラーと要確認は、PR の「Files changed」で、その単語の行に表示されます。**要確認だけのときは緑になる**ので、緑でも「Files changed」を見てください。
@@ -151,13 +153,18 @@ PR を作ったときと更新したとき、`main` に入ったときに、`npm
 - [ ] 公開済みのファイルの `id` を変えたり消したりしていない（検査では分からない）
 - [ ] ことばいちらんでタップして、読み上げの発音がおかしくない
 
-## 公開（GitHub Pages）
+## 公開（Vercel）
 
-PR を `main` にマージすると、検査とビルドを通ったものが自動で公開されます。途中で失敗したときは公開されず、前の版が残ります。
+PR を `main` にマージすると、Vercel が検査とビルドを行い、通ったものを https://maishu-eigo.vercel.app/ に自動で公開します。途中で失敗したときは公開されず、前の版が残ります。設定は `vercel.json` にあり、公開するのは `main` だけです。
 
-- 最初の1回だけ、リポジトリの Settings → Pages → Build and deployment → Source を **GitHub Actions** にする。
-- 公開に失敗したときは、Actions の画面で失敗した実行を開き、「Re-run jobs」でやり直せる。
-- 学習記録は遊んだ人の端末だけに残る。ただし、GitHub Pages は安全のために、訪問者の IP アドレスを記録する。
+- 公開に失敗したときは、Vercel の画面で `maishu-eigo` を開き、失敗した Deployment のログを見る。
+- 学習記録は遊んだ人の端末だけに残る。ただし、公開に使っている Vercel と GitHub Pages は、訪問者の IP アドレスなどを記録することがある。
+
+### 前の URL からの引きつぎ
+
+前は GitHub Pages で公開していました。前の URL には案内ページ（`moved/`）だけを置き、開くと新しい URL に移ります。そのとき、端末にある学習記録、ずかん、効果音の設定も新しい URL に渡します。記録は URL の `#` より後ろに付けるので、サーバーには送られません。受け取りは `src/move.ts` が行います。
+
+前の URL を使う人がいなくなったら、`moved/`、`src/move.ts`、`check.yml` の公開の部分は消せます。
 
 ## 音声について
 
@@ -177,8 +184,10 @@ PR を `main` にマージすると、検査とビルドを通ったものが自
 ```
 ./
 ├── .github/workflows/
-│   └── check.yml           PR と main での自動検査と、main からの公開
+│   └── check.yml           PR と main での自動検査と、前の URL の案内ページの公開
+├── vercel.json             公開（Vercel）の設定
 ├── index.html
+├── moved/                  前の URL に置く案内ページ
 ├── data/
 │   ├── words.schema.json   単語データの JSON Schema
 │   └── words/              週ごとの単語データ
@@ -196,6 +205,7 @@ PR を `main` にマージすると、検査とビルドを通ったものが自
     ├── progress.ts         学習記録
     ├── settings.ts         ホームで選んだこと、効果音の設定
     ├── storage.ts          localStorage の読み書き
+    ├── move.ts             前の URL の記録の受け取り
     ├── speech.ts           読み上げ
     ├── player.ts           読み上げ中の表示と、音が出ないときの案内
     ├── dom.ts              画面の部品を作る関数

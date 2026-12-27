@@ -1,4 +1,5 @@
 import './style.css';
+import './move';
 import { findOpponent, type Monster } from './monsters';
 import { getRecord } from './progress';
 import { createSession, filterWords, pickWords, type Session } from './quiz';

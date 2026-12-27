@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- 前の URL は検索に出さない -->
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="data:," />
+    <title>まいしゅうえいご</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 48px 16px;
+        background: #f3f7fa;
+        color: #1f2a37;
+        font-family: sans-serif;
+        line-height: 1.8;
+        text-align: center;
+      }
+      a {
+        display: inline-block;
+        padding: 12px 24px;
+        border-radius: 12px;
+        background: #0b6bb5;
+        color: #fff;
+        font-weight: bold;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>まいしゅうえいご</h1>
+    <p>新しいばしょに ひっこしました。</p>
+    <p><a href="https://maishu-eigo.vercel.app/">新しいサイトをひらく</a></p>
+    <script>
+      // この端末の記録を、新しい URL の # より後ろに付けて渡す。この部分はサーバーに送られない。
+      // 受け取る側は src/move.ts
+      const records = {};
+      for (const name of ['progress', 'monsters', 'settings']) {
+        try {
+          records[name] = JSON.parse(localStorage.getItem(`maishu-eigo:${name}:v1`));
+        } catch {
+          // 読めない記録は渡さない
+        }
+      }
+      const link = document.querySelector('a');
+      if (Object.values(records).some(Boolean)) {
+        link.hash = `move=${encodeURIComponent(JSON.stringify(records))}`;
+      }
+      location.replace(link.href);
+    </script>
+  </body>
+</html>

@@ -1,8 +1,6 @@
 // 学習記録。この端末の localStorage だけに保存し、どこにも送らない。
 
-import { load, save } from './storage';
-
-const KEY = 'maishu-eigo:progress:v1';
+import { KEYS, load, save } from './storage';
 
 export interface WordRecord {
   correct: number;
@@ -13,7 +11,7 @@ export interface WordRecord {
 
 type Progress = Record<string, WordRecord>;
 
-const saved = load(KEY);
+const saved = load(KEYS.progress);
 let progress: Progress = saved && typeof saved === 'object' && !Array.isArray(saved) ? (saved as Progress) : {};
 
 export function getRecord(id: string): WordRecord | undefined {
@@ -35,5 +33,5 @@ export function recordAnswer(id: string, correct: boolean) {
       lastCorrect: correct,
     },
   };
-  save(KEY, progress);
+  save(KEYS.progress, progress);
 }

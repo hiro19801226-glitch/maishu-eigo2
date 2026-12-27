@@ -1,0 +1,227 @@
+[
+  {
+    "id": "food-grapes",
+    "word": "grapes",
+    "meaning_ja": "ぶどう",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "These grapes have no seeds.",
+    "example_ja": "このぶどうには、たねがありません。"
+  },
+  {
+    "id": "food-cake",
+    "word": "cake",
+    "meaning_ja": "ケーキ",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "We baked a cake for Mom.",
+    "example_ja": "お母さんのために、ケーキをやきました。"
+  },
+  {
+    "id": "food-tomato",
+    "word": "tomato",
+    "meaning_ja": "トマト",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "I grow tomatoes at school.",
+    "example_ja": "学校でトマトを育てています。"
+  },
+  {
+    "id": "food-carrot",
+    "word": "carrot",
+    "meaning_ja": "にんじん",
+    "theme": "food",
+    "grade_band": "3-4",
+    "example_en": "Cut the carrot into small pieces.",
+    "example_ja": "にんじんを小さく切ってください。"
+  },
+  {
+    "id": "food-vegetable",
+    "word": "vegetable",
+    "meaning_ja": "野菜",
+    "theme": "food",
+    "grade_band": "5-6",
+    "example_en": "My favorite vegetable is corn.",
+    "example_ja": "わたしのいちばん好きな野菜は、とうもろこしです。"
+  },
+  {
+    "id": "food-soup",
+    "word": "soup",
+    "meaning_ja": "スープ",
+    "theme": "food",
+    "grade_band": "5-6",
+    "example_en": "Be careful, the soup is hot.",
+    "example_ja": "スープが熱いので、気をつけてください。"
+  },
+  {
+    "id": "food-cheese",
+    "word": "cheese",
+    "meaning_ja": "チーズ",
+    "theme": "food",
+    "grade_band": "5-6",
+    "example_en": "Can I have more cheese?",
+    "example_ja": "チーズをもっともらえますか。"
+  },
+  {
+    "id": "food-sandwich",
+    "word": "sandwich",
+    "meaning_ja": "サンドイッチ",
+    "theme": "food",
+    "grade_band": "5-6",
+    "example_en": "He is making a big sandwich.",
+    "example_ja": "かれは大きなサンドイッチを作っています。"
+  },
+  {
+    "id": "actions-sleep",
+    "word": "sleep",
+    "meaning_ja": "ねむる、ねる",
+    "theme": "actions",
+    "grade_band": "3-4",
+    "example_en": "Bears sleep in winter.",
+    "example_ja": "くまは冬の間、ねむります。"
+  },
+  {
+    "id": "actions-drink",
+    "word": "drink",
+    "meaning_ja": "飲む",
+    "theme": "actions",
+    "grade_band": "3-4",
+    "example_en": "What do you want to drink?",
+    "example_ja": "何を飲みたいですか。"
+  },
+  {
+    "id": "actions-buy",
+    "word": "buy",
+    "meaning_ja": "買う",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "Where can I buy stamps?",
+    "example_ja": "切手はどこで買えますか。"
+  },
+  {
+    "id": "actions-clean",
+    "word": "clean",
+    "meaning_ja": "そうじする",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "We clean our classroom every day.",
+    "example_ja": "わたしたちは毎日、教室をそうじします。"
+  },
+  {
+    "id": "actions-ride",
+    "word": "ride",
+    "meaning_ja": "乗る",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "Can you ride a unicycle?",
+    "example_ja": "あなたは一輪車に乗れますか。"
+  },
+  {
+    "id": "actions-listen",
+    "word": "listen",
+    "meaning_ja": "聞く",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "Listen to this song.",
+    "example_ja": "この歌を聞いてください。"
+  },
+  {
+    "id": "actions-speak",
+    "word": "speak",
+    "meaning_ja": "話す",
+    "theme": "actions",
+    "grade_band": "5-6",
+    "example_en": "My teacher speaks three languages.",
+    "example_ja": "わたしの先生は、3か国語を話します。"
+  },
+  {
+    "id": "sports-softball",
+    "word": "softball",
+    "meaning_ja": "ソフトボール",
+    "theme": "sports",
+    "grade_band": "3-4",
+    "example_en": "Our softball team won the game.",
+    "example_ja": "わたしたちのソフトボールチームが、試合に勝ちました。"
+  },
+  {
+    "id": "sports-bowling",
+    "word": "bowling",
+    "meaning_ja": "ボウリング",
+    "theme": "sports",
+    "grade_band": "3-4",
+    "example_en": "Let's go bowling this Saturday.",
+    "example_ja": "今度の土曜日に、ボウリングに行きましょう。"
+  },
+  {
+    "id": "sports-gymnastics",
+    "word": "gymnastics",
+    "meaning_ja": "体操",
+    "theme": "sports",
+    "grade_band": "5-6",
+    "example_en": "She practices gymnastics four times a week.",
+    "example_ja": "かのじょは週に4回、体操の練習をします。"
+  },
+  {
+    "id": "sports-surfing",
+    "word": "surfing",
+    "meaning_ja": "サーフィン",
+    "theme": "sports",
+    "grade_band": "5-6",
+    "example_en": "Surfing is popular in Hawaii.",
+    "example_ja": "ハワイではサーフィンが人気です。"
+  },
+  {
+    "id": "sports-wrestling",
+    "word": "wrestling",
+    "meaning_ja": "レスリング",
+    "theme": "sports",
+    "grade_band": "5-6",
+    "example_en": "We watched wrestling on TV.",
+    "example_ja": "わたしたちはテレビでレスリングを見ました。"
+  },
+  {
+    "id": "body-arm",
+    "word": "arm",
+    "meaning_ja": "うで",
+    "theme": "body",
+    "grade_band": "3-4",
+    "example_en": "My arm hurts a little.",
+    "example_ja": "うでが少しいたいです。"
+  },
+  {
+    "id": "body-tooth",
+    "word": "tooth",
+    "meaning_ja": "歯",
+    "theme": "body",
+    "grade_band": "3-4",
+    "example_en": "I lost a tooth yesterday.",
+    "example_ja": "きのう、歯が1本ぬけました。"
+  },
+  {
+    "id": "body-back",
+    "word": "back",
+    "meaning_ja": "背中",
+    "theme": "body",
+    "grade_band": "5-6",
+    "example_en": "There is a bug on your back.",
+    "example_ja": "あなたの背中に虫がついています。"
+  },
+  {
+    "id": "body-stomach",
+    "word": "stomach",
+    "meaning_ja": "おなか",
+    "theme": "body",
+    "grade_band": "5-6",
+    "example_en": "My stomach is full.",
+    "example_ja": "おなかがいっぱいです。"
+  },
+  {
+    "id": "body-elbow",
+    "word": "elbow",
+    "meaning_ja": "ひじ",
+    "theme": "body",
+    "grade_band": "5-6",
+    "example_en": "Don't put your elbows on the table.",
+    "example_ja": "テーブルにひじをつかないでください。"
+  }
+]

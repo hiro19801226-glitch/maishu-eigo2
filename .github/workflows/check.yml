@@ -1,0 +1,35 @@
+# PR と main で、単語データの検査とビルドを自動で行う。
+# エラーと要確認は、PR の「Files changed」の該当行にも表示される。
+name: 検査
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: 単語データの検査とビルド
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: 部品のインストール
+        run: npm ci
+
+      - name: 単語データの検査
+        run: npm run check
+
+      - name: 型チェックとビルド
+        run: npm run build

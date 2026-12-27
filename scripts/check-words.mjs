@@ -12,6 +12,7 @@ const WORDS_PER_FILE = 25;
 /** 初回だけ語数が違う */
 const WORD_COUNTS = { '2027-w01.json': 100 };
 
+/** { file: リポジトリ直下からのパス, line: 行番号（分かるときだけ）, text: 表示する文 } の並び */
 const errors = [];
 const warnings = [];
 
@@ -112,11 +113,30 @@ function checkThemes() {
   const labels = [...(body ?? '').matchAll(/^\s*'?([\w-]+)'?:/gm)].map((m) => m[1]);
   const themes = schema.definitions.word.properties.theme.enum;
   for (const theme of themes.filter((t) => !labels.includes(t))) {
-    errors.push(`src/types.ts: THEME_LABELS にテーマ ${theme} がありません（data/words.schema.json にはあります）`);
+    const text = `src/types.ts: THEME_LABELS にテーマ ${theme} がありません（data/words.schema.json にはあります）`;
+    errors.push({ file: 'src/types.ts', text });
   }
   for (const theme of labels.filter((t) => !themes.includes(t))) {
-    errors.push(`data/words.schema.json: theme にテーマ ${theme} がありません（src/types.ts にはあります）`);
+    const text = `data/words.schema.json: theme にテーマ ${theme} がありません（src/types.ts にはあります）`;
+    errors.push({ file: 'data/words.schema.json', text });
   }
+}
+
+/** 単語ごとの行番号。id の数が単語の数と合わないときは、ずれるので使わない */
+function findLines(text, count) {
+  const lines = [...text.matchAll(/"id"\s*:/g)].map((m) => text.slice(0, m.index).split('\n').length);
+  return lines.length === count ? lines : [];
+}
+
+/** GitHub Actions では、PR の該当行に出る形式で表示する */
+function print(label, command, { file, line, text }) {
+  if (process.env.GITHUB_ACTIONS !== 'true') {
+    console.log(`${label}  ${text}`);
+    return;
+  }
+  const escape = (value) => value.replaceAll('%', '%25').replaceAll('\r', '%0D').replaceAll('\n', '%0A');
+  const path = escape(file).replaceAll(':', '%3A').replaceAll(',', '%2C');
+  console.log(`::${command} file=${path},line=${line ?? 1},title=${label}::${escape(text)}`);
 }
 
 checkThemes();
@@ -124,7 +144,7 @@ checkThemes();
 const names = readdirSync(WORDS_DIR)
   .filter((name) => !name.startsWith('.'))
   .sort();
-if (names.length === 0) errors.push('data/words/: ファイルがありません');
+if (names.length === 0) errors.push({ file: 'data/words', text: 'data/words/: ファイルがありません' });
 // 前の週までの単語は確認済みなので、要確認は最新の週だけに出す
 const latest = names.at(-1);
 
@@ -133,59 +153,69 @@ const seenWords = new Map();
 let total = 0;
 
 for (const name of names) {
-  const nameError = checkFileName(name);
-  if (nameError) errors.push(`${name}: ${nameError}`);
+  const file = `data/words/${name}`;
+  const fileError = (message) => errors.push({ file, text: `${name}: ${message}` });
 
+  const nameError = checkFileName(name);
+  if (nameError) fileError(nameError);
+
+  const source = readFileSync(new URL(name, WORDS_DIR), 'utf8');
   let words;
   try {
-    words = JSON.parse(readFileSync(new URL(name, WORDS_DIR), 'utf8'));
+    words = JSON.parse(source);
   } catch (error) {
-    errors.push(`${name}: JSON の書式が正しくありません（${error.message}）`);
+    fileError(`JSON の書式が正しくありません（${error.message}）`);
     continue;
   }
 
+  const lines = Array.isArray(words) ? findLines(source, words.length) : [];
   const at = (index) => {
     const id = words[index]?.id;
     return `${name} ${index + 1}語目${typeof id === 'string' ? `（${id}）` : ''}`;
   };
+  const about = (index, message) => ({ file, line: lines[index], text: `${at(index)}: ${message}` });
 
   validate(words);
   const broken = new Set();
   for (const error of validate.errors ?? []) {
     const index = error.instancePath.split('/')[1];
-    if (index !== undefined) broken.add(Number(index));
-    errors.push(`${index === undefined ? name : at(Number(index))}: ${describe(error)}`);
+    if (index === undefined) {
+      fileError(describe(error));
+    } else {
+      broken.add(Number(index));
+      errors.push(about(Number(index), describe(error)));
+    }
   }
   if (!Array.isArray(words)) continue;
   total += words.length;
 
   const expected = WORD_COUNTS[name] ?? WORDS_PER_FILE;
-  if (words.length !== expected) errors.push(`${name}: ${words.length}語あります（${expected}語にします）`);
+  if (words.length !== expected) fileError(`${words.length}語あります（${expected}語にします）`);
 
   for (const [index, word] of words.entries()) {
     // 重複は、ほかの項目に誤りがある単語でも調べる
     if (typeof word?.id === 'string') {
-      if (seenIds.has(word.id)) errors.push(`${at(index)}: id が ${seenIds.get(word.id)} と重複しています`);
+      if (seenIds.has(word.id)) errors.push(about(index, `id が ${seenIds.get(word.id)} と重複しています`));
       else seenIds.set(word.id, at(index));
     }
     if (broken.has(index)) continue;
 
-    errors.push(...findErrors(word).map((message) => `${at(index)}: ${message}`));
+    errors.push(...findErrors(word).map((message) => about(index, message)));
 
     const spelling = word.word.toLowerCase();
     if (name === latest) {
       const same = seenWords.get(spelling);
       if (same && same.id !== word.id) {
-        warnings.push(`${at(index)}: 同じつづりの単語が ${same.place} にあります`);
+        warnings.push(about(index, `同じつづりの単語が ${same.place} にあります`));
       }
-      warnings.push(...findWarnings(word).map((message) => `${at(index)}: ${message}`));
+      warnings.push(...findWarnings(word).map((message) => about(index, message)));
     }
     if (!seenWords.has(spelling)) seenWords.set(spelling, { id: word.id, place: at(index) });
   }
 }
 
-for (const message of errors) console.log(`エラー  ${message}`);
-for (const message of warnings) console.log(`要確認  ${message}`);
+for (const error of errors) print('エラー', 'error', error);
+for (const warning of warnings) print('要確認', 'warning', warning);
 if (errors.length + warnings.length > 0) console.log('');
 console.log(
   `${names.length}ファイル、${total}語を検査しました。エラー ${errors.length}件、要確認 ${warnings.length}件（要確認は最新の ${latest ?? '週'} だけ）`,

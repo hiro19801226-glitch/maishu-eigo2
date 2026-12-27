@@ -1,0 +1,227 @@
+[
+  {
+    "id": "numbers-fifteen",
+    "word": "fifteen",
+    "meaning_ja": "15（じゅうご）",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "Lunch starts in fifteen minutes.",
+    "example_ja": "昼ごはんは15分後に始まります。"
+  },
+  {
+    "id": "numbers-sixteen",
+    "word": "sixteen",
+    "meaning_ja": "16（じゅうろく）",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "There are sixteen cookies in the box.",
+    "example_ja": "箱の中に、クッキーが16まい入っています。"
+  },
+  {
+    "id": "numbers-forty",
+    "word": "forty",
+    "meaning_ja": "40（よんじゅう）",
+    "theme": "numbers",
+    "grade_band": "5-6",
+    "example_en": "The game is forty minutes long.",
+    "example_ja": "その試合の時間は40分です。"
+  },
+  {
+    "id": "numbers-sixty",
+    "word": "sixty",
+    "meaning_ja": "60（ろくじゅう）",
+    "theme": "numbers",
+    "grade_band": "5-6",
+    "example_en": "One hour has sixty minutes.",
+    "example_ja": "1時間は60分です。"
+  },
+  {
+    "id": "numbers-thousand",
+    "word": "thousand",
+    "meaning_ja": "1000（せん）",
+    "theme": "numbers",
+    "grade_band": "5-6",
+    "example_en": "The ticket is one thousand yen.",
+    "example_ja": "そのチケットは1000円です。"
+  },
+  {
+    "id": "numbers-half",
+    "word": "half",
+    "meaning_ja": "半分",
+    "theme": "numbers",
+    "grade_band": "5-6",
+    "example_en": "Cut the apple in half.",
+    "example_ja": "りんごを半分に切ってください。"
+  },
+  {
+    "id": "family-boy",
+    "word": "boy",
+    "meaning_ja": "男の子",
+    "theme": "family",
+    "grade_band": "3-4",
+    "example_en": "That boy is my best friend.",
+    "example_ja": "あの男の子は、わたしの親友です。"
+  },
+  {
+    "id": "family-girl",
+    "word": "girl",
+    "meaning_ja": "女の子",
+    "theme": "family",
+    "grade_band": "3-4",
+    "example_en": "The girl with glasses is my friend.",
+    "example_ja": "めがねをかけた女の子は、わたしの友だちです。"
+  },
+  {
+    "id": "family-twin",
+    "word": "twin",
+    "meaning_ja": "ふたご",
+    "theme": "family",
+    "grade_band": "5-6",
+    "example_en": "The twins wear the same shoes.",
+    "example_ja": "そのふたごは、同じくつをはいています。"
+  },
+  {
+    "id": "family-neighbor",
+    "word": "neighbor",
+    "meaning_ja": "近所の人",
+    "theme": "family",
+    "grade_band": "5-6",
+    "example_en": "Our neighbor has three cats.",
+    "example_ja": "近所の人は、ねこを3びき飼っています。"
+  },
+  {
+    "id": "family-teammate",
+    "word": "teammate",
+    "meaning_ja": "チームメート",
+    "theme": "family",
+    "grade_band": "5-6",
+    "example_en": "My teammates cheered for me.",
+    "example_ja": "チームメートが、わたしをおうえんしてくれました。"
+  },
+  {
+    "id": "school-pen",
+    "word": "pen",
+    "meaning_ja": "ペン",
+    "theme": "school",
+    "grade_band": "3-4",
+    "example_en": "Can I borrow your pen?",
+    "example_ja": "あなたのペンを借りてもいいですか。"
+  },
+  {
+    "id": "school-scissors",
+    "word": "scissors",
+    "meaning_ja": "はさみ",
+    "theme": "school",
+    "grade_band": "3-4",
+    "example_en": "Be careful with the scissors.",
+    "example_ja": "はさみに気をつけてください。"
+  },
+  {
+    "id": "school-glue",
+    "word": "glue",
+    "meaning_ja": "のり",
+    "theme": "school",
+    "grade_band": "3-4",
+    "example_en": "Put some glue on the paper.",
+    "example_ja": "紙にのりをつけてください。"
+  },
+  {
+    "id": "school-blackboard",
+    "word": "blackboard",
+    "meaning_ja": "黒板",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "Look at the blackboard, please.",
+    "example_ja": "黒板を見てください。"
+  },
+  {
+    "id": "school-question",
+    "word": "question",
+    "meaning_ja": "質問",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "Do you have any questions?",
+    "example_ja": "何か質問はありますか。"
+  },
+  {
+    "id": "school-uniform",
+    "word": "uniform",
+    "meaning_ja": "制服",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "Do you wear a uniform at school?",
+    "example_ja": "あなたは学校で制服を着ますか。"
+  },
+  {
+    "id": "school-recess",
+    "word": "recess",
+    "meaning_ja": "休み時間",
+    "theme": "school",
+    "grade_band": "5-6",
+    "example_en": "We play tag at recess.",
+    "example_ja": "わたしたちは休み時間に、おにごっこをします。"
+  },
+  {
+    "id": "animals-mouse",
+    "word": "mouse",
+    "meaning_ja": "ねずみ",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "The mouse ran under the bed.",
+    "example_ja": "ねずみがベッドの下に走っていきました。"
+  },
+  {
+    "id": "animals-koala",
+    "word": "koala",
+    "meaning_ja": "コアラ",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "Koalas sleep almost all day.",
+    "example_ja": "コアラは、ほとんど一日中ねています。"
+  },
+  {
+    "id": "animals-snake",
+    "word": "snake",
+    "meaning_ja": "へび",
+    "theme": "animals",
+    "grade_band": "3-4",
+    "example_en": "Some snakes can swim.",
+    "example_ja": "泳げるへびもいます。"
+  },
+  {
+    "id": "animals-dolphin",
+    "word": "dolphin",
+    "meaning_ja": "いるか",
+    "theme": "animals",
+    "grade_band": "5-6",
+    "example_en": "Dolphins are very smart.",
+    "example_ja": "いるかは、とてもかしこいです。"
+  },
+  {
+    "id": "animals-turtle",
+    "word": "turtle",
+    "meaning_ja": "かめ",
+    "theme": "animals",
+    "grade_band": "5-6",
+    "example_en": "The turtle walks slowly.",
+    "example_ja": "そのかめは、ゆっくり歩きます。"
+  },
+  {
+    "id": "animals-fox",
+    "word": "fox",
+    "meaning_ja": "きつね",
+    "theme": "animals",
+    "grade_band": "5-6",
+    "example_en": "A fox lives in that forest.",
+    "example_ja": "あの森には、きつねがすんでいます。"
+  },
+  {
+    "id": "animals-zebra",
+    "word": "zebra",
+    "meaning_ja": "しまうま",
+    "theme": "animals",
+    "grade_band": "5-6",
+    "example_en": "Zebras have black and white stripes.",
+    "example_ja": "しまうまには、黒と白のしまがあります。"
+  }
+]

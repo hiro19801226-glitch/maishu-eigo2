@@ -1,0 +1,227 @@
+[
+  {
+    "id": "weather-rainbow",
+    "word": "rainbow",
+    "meaning_ja": "にじ",
+    "theme": "weather",
+    "grade_band": "3-4",
+    "example_en": "There is a rainbow over the lake.",
+    "example_ja": "湖の上に、にじがかかっています。"
+  },
+  {
+    "id": "weather-snowman",
+    "word": "snowman",
+    "meaning_ja": "雪だるま",
+    "theme": "weather",
+    "grade_band": "3-4",
+    "example_en": "Let's make a snowman together.",
+    "example_ja": "いっしょに雪だるまを作りましょう。"
+  },
+  {
+    "id": "weather-sky",
+    "word": "sky",
+    "meaning_ja": "空",
+    "theme": "weather",
+    "grade_band": "3-4",
+    "example_en": "The sky is very blue today.",
+    "example_ja": "今日は空がとても青いです。"
+  },
+  {
+    "id": "weather-weather",
+    "word": "weather",
+    "meaning_ja": "天気",
+    "theme": "weather",
+    "grade_band": "5-6",
+    "example_en": "How is the weather in Tokyo?",
+    "example_ja": "東京の天気はどうですか。"
+  },
+  {
+    "id": "weather-season",
+    "word": "season",
+    "meaning_ja": "季節",
+    "theme": "weather",
+    "grade_band": "5-6",
+    "example_en": "Which season do you like best?",
+    "example_ja": "どの季節がいちばん好きですか。"
+  },
+  {
+    "id": "weather-storm",
+    "word": "storm",
+    "meaning_ja": "あらし",
+    "theme": "weather",
+    "grade_band": "5-6",
+    "example_en": "The storm stopped our train.",
+    "example_ja": "あらしで、わたしたちの電車が止まりました。"
+  },
+  {
+    "id": "weather-typhoon",
+    "word": "typhoon",
+    "meaning_ja": "台風",
+    "theme": "weather",
+    "grade_band": "5-6",
+    "example_en": "A big typhoon is coming.",
+    "example_ja": "大きな台風が近づいています。"
+  },
+  {
+    "id": "family-child",
+    "word": "child",
+    "meaning_ja": "子ども",
+    "theme": "family",
+    "grade_band": "3-4",
+    "example_en": "Every child got a balloon.",
+    "example_ja": "子どもはみんな、風船をもらいました。"
+  },
+  {
+    "id": "family-classmate",
+    "word": "classmate",
+    "meaning_ja": "クラスメート、同級生",
+    "theme": "family",
+    "grade_band": "3-4",
+    "example_en": "My new classmate is from Canada.",
+    "example_ja": "新しいクラスメートは、カナダから来ました。"
+  },
+  {
+    "id": "family-son",
+    "word": "son",
+    "meaning_ja": "むすこ",
+    "theme": "family",
+    "grade_band": "5-6",
+    "example_en": "Their son plays the drums.",
+    "example_ja": "かれらのむすこは、ドラムをたたきます。"
+  },
+  {
+    "id": "family-daughter",
+    "word": "daughter",
+    "meaning_ja": "むすめ",
+    "theme": "family",
+    "grade_band": "5-6",
+    "example_en": "His daughter is five years old.",
+    "example_ja": "かれのむすめは5才です。"
+  },
+  {
+    "id": "family-husband",
+    "word": "husband",
+    "meaning_ja": "夫",
+    "theme": "family",
+    "grade_band": "5-6",
+    "example_en": "Her husband cooks very well.",
+    "example_ja": "かのじょの夫は、料理がとても上手です。"
+  },
+  {
+    "id": "family-wife",
+    "word": "wife",
+    "meaning_ja": "妻",
+    "theme": "family",
+    "grade_band": "5-6",
+    "example_en": "He gave flowers to his wife.",
+    "example_ja": "かれは妻に花をおくりました。"
+  },
+  {
+    "id": "numbers-zero",
+    "word": "zero",
+    "meaning_ja": "0（ゼロ）",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "The score is three to zero.",
+    "example_ja": "点数は3対0です。"
+  },
+  {
+    "id": "numbers-thirteen",
+    "word": "thirteen",
+    "meaning_ja": "13（じゅうさん）",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "My cousin is thirteen years old.",
+    "example_ja": "わたしのいとこは13才です。"
+  },
+  {
+    "id": "numbers-fourteen",
+    "word": "fourteen",
+    "meaning_ja": "14（じゅうよん）",
+    "theme": "numbers",
+    "grade_band": "3-4",
+    "example_en": "There are fourteen days in two weeks.",
+    "example_ja": "2週間は14日です。"
+  },
+  {
+    "id": "numbers-first",
+    "word": "first",
+    "meaning_ja": "1番目の、最初の",
+    "theme": "numbers",
+    "grade_band": "5-6",
+    "example_en": "The first train leaves at five.",
+    "example_ja": "最初の電車は5時に出ます。"
+  },
+  {
+    "id": "numbers-second",
+    "word": "second",
+    "meaning_ja": "2番目の",
+    "theme": "numbers",
+    "grade_band": "5-6",
+    "example_en": "Turn left at the second corner.",
+    "example_ja": "2番目の角を左に曲がってください。"
+  },
+  {
+    "id": "numbers-third",
+    "word": "third",
+    "meaning_ja": "3番目の",
+    "theme": "numbers",
+    "grade_band": "5-6",
+    "example_en": "The third question was hard.",
+    "example_ja": "3番目の問題は難しかったです。"
+  },
+  {
+    "id": "colors-color",
+    "word": "color",
+    "meaning_ja": "色",
+    "theme": "colors",
+    "grade_band": "3-4",
+    "example_en": "What color do you like?",
+    "example_ja": "あなたは何色が好きですか。"
+  },
+  {
+    "id": "colors-light-blue",
+    "word": "light blue",
+    "meaning_ja": "水色",
+    "theme": "colors",
+    "grade_band": "3-4",
+    "example_en": "I want a light blue umbrella.",
+    "example_ja": "水色のかさがほしいです。"
+  },
+  {
+    "id": "colors-navy",
+    "word": "navy",
+    "meaning_ja": "こん色",
+    "theme": "colors",
+    "grade_band": "5-6",
+    "example_en": "Our school uniform is navy.",
+    "example_ja": "わたしたちの学校の制服は、こん色です。"
+  },
+  {
+    "id": "colors-beige",
+    "word": "beige",
+    "meaning_ja": "ベージュ",
+    "theme": "colors",
+    "grade_band": "5-6",
+    "example_en": "He is wearing beige pants.",
+    "example_ja": "かれはベージュのズボンをはいています。"
+  },
+  {
+    "id": "colors-bronze",
+    "word": "bronze",
+    "meaning_ja": "銅色",
+    "theme": "colors",
+    "grade_band": "5-6",
+    "example_en": "We won a bronze medal.",
+    "example_ja": "わたしたちは銅メダルをとりました。"
+  },
+  {
+    "id": "colors-colorful",
+    "word": "colorful",
+    "meaning_ja": "カラフルな、色とりどりの",
+    "theme": "colors",
+    "grade_band": "5-6",
+    "example_en": "The fish in this sea are colorful.",
+    "example_ja": "この海の魚はカラフルです。"
+  }
+]

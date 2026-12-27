@@ -160,6 +160,10 @@ PR を `main` にマージすると、Vercel が検査とビルドを行い、�
 - 公開に失敗したときは、Vercel の画面で `maishu-eigo` を開き、失敗した Deployment のログを見る。
 - 学習記録は遊んだ人の端末だけに残る。ただし、公開に使っている Vercel と GitHub Pages は、訪問者の IP アドレスなどを記録することがある。
 
+### Google の検索
+
+`index.html` の `google-site-verification` は、Google Search Console でサイトの持ち主を確認するためのものです。遊んだ人の情報は送りません。消すと確認が外れます。
+
 ### 前の URL からの引きつぎ
 
 前は GitHub Pages で公開していました。前の URL には案内ページ（`moved/`）だけを置き、開くと新しい URL に移ります。そのとき、端末にある学習記録、ずかん、効果音の設定も新しい URL に渡します。記録は URL の `#` より後ろに付けるので、サーバーには送られません。受け取りは `src/move.ts` が行います。

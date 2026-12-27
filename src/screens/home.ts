@@ -1,16 +1,26 @@
+import { drawHero } from '../art';
 import { button, el } from '../dom';
+import { allMonsters, defeatedMonsters, findOpponent, isDefeated } from '../monsters';
 import { getRecord } from '../progress';
 import { filterWords, ROUND_SIZE, type Selection } from '../quiz';
-import { allWords, groupByTheme, type ListedWord } from '../words';
+import { changeSettings, settings } from '../settings';
+import { playSound } from '../sound';
+import { allWords, groupByTheme } from '../words';
+import { createLevel } from './level';
+import { createEncounter } from './scene';
+import { createTiles, createZukanTitle } from './zukan';
+
+interface HomeActions {
+  onStart: () => void;
+  onList: () => void;
+  onZukan: () => void;
+}
 
 const GRADES: [Selection['grade'], string][] = [
   ['3-4', '3・4年'],
   ['5-6', '5・6年'],
   ['all', 'ぜんぶ'],
 ];
-
-// クイズから戻ったときに、前の選択を残す
-const selection: Selection = { grade: '3-4', theme: 'all' };
 
 function createOptions<T extends string>(
   name: string,
@@ -20,7 +30,7 @@ function createOptions<T extends string>(
   onSelect: (value: T) => void,
 ): HTMLElement {
   const fieldset = el('fieldset', 'options');
-  fieldset.append(el('legend', '', title));
+  fieldset.setAttribute('aria-label', title);
   for (const [value, label] of options) {
     const input = el('input');
     input.type = 'radio';
@@ -34,44 +44,74 @@ function createOptions<T extends string>(
   return fieldset;
 }
 
-export function createHome(onStart: (pool: ListedWord[]) => void, onList: () => void): HTMLElement {
+export function createHome({ onStart, onList, onZukan }: HomeActions): HTMLElement {
   const screen = el('div', 'home');
-  const themes = el('div');
+  const encounter = el('div');
   const learned = el('p', 'learned');
-  const start = button('main-button', '', () => onStart(filterWords(allWords, selection)));
+  const start = button('main-button', '', onStart);
+  const themes = el('div');
+  const themeTitle = el('summary');
+  const themePicker = el('details', 'theme-picker');
+  themePicker.append(themeTitle, themes);
 
-  function updateStart() {
-    const pool = filterWords(allWords, selection);
+  function update() {
+    const pool = filterWords(allWords, settings);
     const count = pool.filter((w) => getRecord(w.id)?.lastCorrect).length;
     learned.textContent = `おぼえたことば ${count} / ${pool.length}`;
-    start.textContent = `はじめる（${Math.min(pool.length, ROUND_SIZE)}もん）`;
+    start.textContent = `たたかう（${Math.min(pool.length, ROUND_SIZE)}もん）`;
+    encounter.replaceChildren(createEncounter(findOpponent(settings)));
   }
 
-  // 選んだ学年に単語がないテーマは出さない
   function updateThemes() {
-    const groups = groupByTheme(filterWords(allWords, { ...selection, theme: 'all' }));
-    if (!groups.some((g) => g.theme === selection.theme)) selection.theme = 'all';
-    const options = groups.map((g): [string, string] => [g.theme, g.label]);
+    // 選んだ学年に単語がないテーマは出さない
+    const groups = groupByTheme(filterWords(allWords, { ...settings, theme: 'all' }));
+    if (!groups.some((g) => g.theme === settings.theme)) changeSettings({ theme: 'all' });
+    const options: [string, string][] = [['all', 'ぜんぶ'], ...groups.map((g): [string, string] => [g.theme, g.label])];
+    const updateTitle = () => {
+      themeTitle.textContent = `テーマ：${options.find(([theme]) => theme === settings.theme)![1]}`;
+    };
     themes.replaceChildren(
-      createOptions('theme', 'テーマ', [['all', 'ぜんぶ'], ...options], selection.theme, (theme) => {
-        selection.theme = theme;
-        updateStart();
+      createOptions('theme', 'テーマ', options, settings.theme, (theme) => {
+        changeSettings({ theme });
+        updateTitle();
+        update();
       }),
     );
-    updateStart();
+    updateTitle();
+    update();
   }
+
+  const player = el('div', 'player');
+  const status = createLevel();
+  status.append(learned);
+  player.append(drawHero(), status);
+
+  const soundLabel = () => `こうかおん：${settings.sound ? 'あり' : 'なし'}`;
+  const buttons = el('div', 'home-buttons');
+  buttons.append(
+    button('sub-button', 'ずかんを見る', onZukan),
+    button('sub-button', 'ことばいちらんを見る', onList),
+    button('sub-button', soundLabel(), (self) => {
+      changeSettings({ sound: !settings.sound });
+      self.textContent = soundLabel();
+      playSound('hit');
+    }),
+  );
 
   updateThemes();
   screen.append(
-    el('p', 'lead', 'えいごの音を聞いて、いみをえらぼう。'),
-    createOptions('grade', '学年', GRADES, selection.grade, (grade) => {
-      selection.grade = grade;
+    player,
+    encounter,
+    createOptions('grade', '学年', GRADES, settings.grade, (grade) => {
+      changeSettings({ grade });
       updateThemes();
     }),
-    themes,
-    learned,
+    themePicker,
     start,
-    button('sub-button', 'ことばいちらんを見る', onList),
+    createZukanTitle(),
+    // さいきんたおした3体と、まだのもの
+    createTiles([...defeatedMonsters().slice(0, 3), ...allMonsters.filter((m) => !isDefeated(m))].slice(0, 4)),
+    buttons,
   );
   return screen;
 }

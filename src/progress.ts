@@ -1,5 +1,7 @@
 // 学習記録。この端末の localStorage だけに保存し、どこにも送らない。
 
+import { load, save } from './storage';
+
 const KEY = 'maishu-eigo:progress:v1';
 
 export interface WordRecord {
@@ -11,20 +13,16 @@ export interface WordRecord {
 
 type Progress = Record<string, WordRecord>;
 
-function load(): Progress {
-  try {
-    const data: unknown = JSON.parse(localStorage.getItem(KEY) ?? '{}');
-    if (data && typeof data === 'object' && !Array.isArray(data)) return data as Progress;
-  } catch {
-    // 保存が禁止されている、または記録が壊れているときは、記録なしとして続ける
-  }
-  return {};
-}
-
-let progress = load();
+const saved = load(KEY);
+let progress: Progress = saved && typeof saved === 'object' && !Array.isArray(saved) ? (saved as Progress) : {};
 
 export function getRecord(id: string): WordRecord | undefined {
   return Object.hasOwn(progress, id) ? progress[id] : undefined;
+}
+
+/** これまでに正解した回数の合計。レベルのもとになる */
+export function totalCorrect(): number {
+  return Object.values(progress).reduce((sum, record) => sum + (Number(record?.correct) || 0), 0);
 }
 
 export function recordAnswer(id: string, correct: boolean) {
@@ -37,9 +35,5 @@ export function recordAnswer(id: string, correct: boolean) {
       lastCorrect: correct,
     },
   };
-  try {
-    localStorage.setItem(KEY, JSON.stringify(progress));
-  } catch {
-    // 保存できない端末でも、ページを開いている間は記録を使える
-  }
+  save(KEY, progress);
 }

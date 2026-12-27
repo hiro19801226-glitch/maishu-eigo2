@@ -116,7 +116,7 @@ npm run dev     # 表示された URL（通常は http://localhost:5173/）を�
 | `sports` | スポーツ |
 | `actions` | 動き |
 
-形式の定義は `data/words.schema.json`（JSON Schema）と `src/types.ts`（TypeScript）にあります。テーマを増やすときは、schema の `theme` の `enum`、`types.ts` の `THEME_LABELS`、`monsters.ts` の `THEME_MONSTERS` に足します。
+形式の定義は `data/words.schema.json`（JSON Schema）と `src/types.ts`（TypeScript）にあります。テーマを増やすときは、schema の `theme` の `enum`、`types.ts` の `THEME_LABELS`、`monsters.ts` の `THEME_MONSTERS`、`theme-html.ts` の `THEME_PAGES` に足します。
 
 ### 検査（`npm run check`）
 
@@ -163,6 +163,12 @@ PR を `main` にマージすると、Vercel が検査とビルドを行い、�
 
 ### Google の検索
 
+検索で見つけてもらうために、**テーマ別の単語ページ**（`/words/animals/` など11ページ）があります。ビルドのときに `data/words/` から自動で作るので、単語を足しても手作業は要りません。
+
+- 先の週の単語は、クイズと同じで、その週の月曜日から出る。
+- 見出しと「つかってみよう」の文は、`src/theme-html.ts` にある。
+- ページの一覧を `sitemap.xml` に書き出し、`public/robots.txt` で検索のロボットに知らせる。
+
 `index.html` の `google-site-verification` は、Google Search Console でサイトの持ち主を確認するためのものです。遊んだ人の情報は送りません。消すと確認が外れます。
 
 ### 前の URL からの引きつぎ
@@ -191,7 +197,9 @@ PR を `main` にマージすると、Vercel が検査とビルドを行い、�
 ├── .github/workflows/
 │   └── check.yml           PR と main での自動検査と、前の URL の案内ページの公開
 ├── vercel.json             公開（Vercel）の設定
+├── vite.config.ts          ビルドの設定と、テーマ別のページの書き出し
 ├── index.html
+├── public/robots.txt       検索のロボットへの案内
 ├── moved/                  前の URL に置く案内ページ
 ├── data/
 │   ├── words.schema.json   単語データの JSON Schema
@@ -202,6 +210,9 @@ PR を `main` にマージすると、Vercel が検査とビルドを行い、�
 └── src/
     ├── types.ts            単語データの型、テーマの表示名と並び順
     ├── words.ts            data/words/ の読み込みとテーマ別の分類
+    ├── weeks.ts            週の並べ方と、出す日の決まり
+    ├── theme-html.ts       テーマ別のページの HTML と、サイトマップ
+    ├── theme-page.ts       テーマ別のページの動き
     ├── quiz.ts             出題する単語と選択肢の決め方
     ├── battle.ts           体力、連続正解、レベルの計算
     ├── monsters.ts         モンスターの一覧、出てくる相手、ずかんの記録

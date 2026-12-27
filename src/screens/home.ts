@@ -44,6 +44,17 @@ function createOptions<T extends string>(
   return fieldset;
 }
 
+/** テーマ別のページへのリンク。検索のロボットも、ここからたどる */
+function createThemeLinks(): HTMLElement {
+  const links = el('nav', 'theme-links');
+  for (const { theme, label } of groupByTheme(allWords)) {
+    const link = el('a', '', label);
+    link.href = `words/${theme}/`;
+    links.append(link);
+  }
+  return links;
+}
+
 export function createHome({ onStart, onList, onZukan }: HomeActions): HTMLElement {
   const screen = el('div', 'home');
   const encounter = el('div');
@@ -112,6 +123,8 @@ export function createHome({ onStart, onList, onZukan }: HomeActions): HTMLEleme
     // さいきんたおした3体と、まだのもの
     createTiles([...defeatedMonsters().slice(0, 3), ...allMonsters.filter((m) => !isDefeated(m))].slice(0, 4)),
     buttons,
+    el('h2', 'theme-title', 'テーマ別の英単語'),
+    createThemeLinks(),
   );
   return screen;
 }

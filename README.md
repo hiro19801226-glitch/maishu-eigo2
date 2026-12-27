@@ -169,6 +169,8 @@ PR を `main` にマージすると、Vercel が検査とビルドを行い、�
 - 見出しと「つかってみよう」の文は、`src/theme-html.ts` にある。
 - ページの一覧を `sitemap.xml` に書き出し、`public/robots.txt` で検索のロボットに知らせる。
 
+検索結果に出る**サイト名**は `index.html` の `WebSite` の情報で伝えます。**アイコン**は `public/icon.svg` で、`icon-192.png`（192px）と `apple-touch-icon.png`（180px）は同じ絵を PNG にしたものです。絵を変えるときは、3つともそろえます。
+
 `index.html` の `google-site-verification` は、Google Search Console でサイトの持ち主を確認するためのものです。遊んだ人の情報は送りません。消すと確認が外れます。
 
 ### 前の URL からの引きつぎ
@@ -199,7 +201,7 @@ PR を `main` にマージすると、Vercel が検査とビルドを行い、�
 ├── vercel.json             公開（Vercel）の設定
 ├── vite.config.ts          ビルドの設定と、テーマ別のページの書き出し
 ├── index.html
-├── public/robots.txt       検索のロボットへの案内
+├── public/                 サイトのアイコンと、検索のロボットへの案内（robots.txt）
 ├── moved/                  前の URL に置く案内ページ
 ├── data/
 │   ├── words.schema.json   単語データの JSON Schema

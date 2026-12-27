@@ -132,7 +132,9 @@ export function createThemeHtml(theme: Theme, words: ListedWord[]): string {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="${escape(description)}" />
     <link rel="canonical" href="${SITE_URL}words/${theme}/" />
-    <link rel="icon" href="data:," />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" sizes="any" />
+    <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <title>${heading}（小学生向け・音声つき）｜まいしゅうえいご</title>
   </head>
   <body>

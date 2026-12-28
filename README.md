@@ -168,6 +168,7 @@ PR を `main` にマージすると、Vercel が検査とビルドを行い、�
 - 先の週の単語は、クイズと同じで、その週の月曜日から出る。
 - 見出しと「つかってみよう」の文は、`src/theme-html.ts` にある。
 - ページの一覧を `sitemap.xml` に書き出し、`public/robots.txt` で検索のロボットに知らせる。
+- 学年ごとに、書いて覚える**練習プリント**（A4、1枚12語）を印刷できる。出ている単語から作るので、単語を足せばプリントも増える。お手本の字には [Edu SA Beginner](https://github.com/MezMerrit/AU-School-Handwriting-Fonts)（SIL Open Font License 1.1）を使い、ライセンス文を `font-license.txt` として一緒に公開している。
 
 検索結果に出る**サイト名**は `index.html` の `WebSite` の情報で伝えます。**アイコン**は `public/icon.svg` で、`icon-192.png`（192px）と `apple-touch-icon.png`（180px）は同じ絵を PNG にしたものです。絵を変えるときは、3つともそろえます。
 
@@ -215,6 +216,7 @@ PR を `main` にマージすると、Vercel が検査とビルドを行い、�
     ├── weeks.ts            週の並べ方と、出す日の決まり
     ├── theme-html.ts       テーマ別のページの HTML と、サイトマップ
     ├── theme-page.ts       テーマ別のページの動き
+    ├── print.ts            練習プリント
     ├── quiz.ts             出題する単語と選択肢の決め方
     ├── battle.ts           体力、連続正解、レベルの計算
     ├── monsters.ts         モンスターの一覧、出てくる相手、ずかんの記録

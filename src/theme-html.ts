@@ -4,7 +4,7 @@
 import { THEME_LABELS, type GradeBand, type Theme } from './types.ts';
 import type { ListedWord } from './weeks.ts';
 
-const SITE_URL = 'https://maishu-eigo.vercel.app/';
+export const SITE_URL = 'https://maishu-eigo.vercel.app/';
 
 export const THEMES = Object.keys(THEME_LABELS) as Theme[];
 
@@ -108,7 +108,18 @@ export function cardContent(word: ListedWord): string {
   ].join('');
 }
 
-export const gradeTitle = (grade: GradeBand, count: number) => `${grade.replace('-', '・')}年（${count}語）`;
+/** 練習プリント1枚の行の数 */
+export const SHEET_ROWS = 12;
+
+export const gradeName = (grade: GradeBand) => `${grade.replace('-', '・')}年`;
+export const gradeTitle = (grade: GradeBand, count: number) => `${gradeName(grade)}（${count}語）`;
+export const printTitle = (grade: GradeBand, count: number) =>
+  `${gradeName(grade)}のプリント（${Math.ceil(count / SHEET_ROWS)}まい）`;
+
+function createPrintButton(grade: GradeBand, words: ListedWord[]): string {
+  const hidden = words.length === 0 ? ' hidden' : '';
+  return `<button class="sub-button" type="button" data-print="${grade}"${hidden}>${printTitle(grade, words.length)}</button>`;
+}
 
 function createSection(grade: GradeBand, words: ListedWord[]): string {
   const cards = words.map((word) => `<button class="card" type="button">${cardContent(word)}</button>`);
@@ -122,8 +133,9 @@ function createSection(grade: GradeBand, words: ListedWord[]): string {
 export function createThemeHtml(theme: Theme, words: ListedWord[]): string {
   const { heading, phrases } = THEME_PAGES[theme];
   const own = words.filter((w) => w.theme === theme);
+  const [lower, upper] = (['3-4', '5-6'] as const).map((grade) => own.filter((w) => w.grade_band === grade));
   const examples = own.slice(0, 5).map((w) => w.word);
-  const description = `${examples.join('、')} など、${heading}を、意味・例文・音声つきで見られます。小学3〜6年生向け。無料・登録不要で、毎週新しい単語が増えます。`;
+  const description = `${examples.join('、')} など、${heading}を、意味・例文・音声つきで見られます。書いて覚える練習プリント（A4）も無料で印刷できます。小学3〜6年生向け。登録不要で、毎週新しい単語が増えます。`;
   const others = THEMES.filter((t) => t !== theme).map((t) => `<a href="../${t}/">${THEME_LABELS[t]}</a>`);
   return `<!doctype html>
 <html lang="ja">
@@ -135,7 +147,7 @@ export function createThemeHtml(theme: Theme, words: ListedWord[]): string {
     <link rel="icon" href="/icon.svg" type="image/svg+xml" sizes="any" />
     <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <title>${heading}（小学生向け・音声つき）｜まいしゅうえいご</title>
+    <title>${heading}（小学生向け・音声と無料プリント）｜まいしゅうえいご</title>
   </head>
   <body>
     <header>
@@ -150,8 +162,14 @@ export function createThemeHtml(theme: Theme, words: ListedWord[]): string {
       <dl class="phrases">
         ${phrases.map(([en, ja]) => `<dt lang="en">${escape(en)}</dt><dd>${escape(ja)}</dd>`).join('\n        ')}
       </dl>
-      ${createSection('3-4', own.filter((w) => w.grade_band === '3-4'))}
-      ${createSection('5-6', own.filter((w) => w.grade_band === '5-6'))}
+      <h2 class="theme-title">れんしゅうプリント</h2>
+      <p class="lead">なぞって、書いておぼえよう。A4の紙に むりょうで いんさつできるよ。</p>
+      <div class="print-buttons">
+        ${createPrintButton('3-4', lower!)}
+        ${createPrintButton('5-6', upper!)}
+      </div>
+      ${createSection('3-4', lower!)}
+      ${createSection('5-6', upper!)}
       <h2 class="theme-title">ほかのテーマ</h2>
       <nav class="theme-links">${others.join('\n')}</nav>
     </main>

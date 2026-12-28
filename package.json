@@ -10,6 +10,7 @@
     "check": "node scripts/check-words.mjs"
   },
   "devDependencies": {
+    "@fontsource/edu-sa-beginner": "^6.0.0",
     "ajv": "^8.21.0",
     "typescript": "^7.1.2",
     "vite": "^8.4.6"

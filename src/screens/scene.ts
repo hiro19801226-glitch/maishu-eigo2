@@ -28,6 +28,7 @@ export function createEncounter(monster: Monster): HTMLElement {
   return createScene(
     'encounter',
     el('p', 'badge', isNewest(monster) ? '今週のモンスター' : `${monster.place}のモンスター`),
+    drawHero(),
     drawMonster(monster.look),
     el('p', 'scene-text', `${monster.name}が あらわれた！`),
   );

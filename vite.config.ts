@@ -35,9 +35,10 @@ function themePages(): Plugin {
     load: (id) => createPage(id),
     generateBundle() {
       this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: createSitemap() });
-      // プリントのお手本の字は、ライセンス文と一緒に配る決まりになっている
-      const license = readFileSync(resolve(root, 'node_modules/@fontsource/edu-sa-beginner/LICENSE'));
-      this.emitFile({ type: 'asset', fileName: 'font-license.txt', source: license });
+      // 英単語の字と見出しの字は、ライセンス文と一緒に配る決まりになっている
+      const licenses = ['node_modules/@fontsource/edu-sa-beginner/LICENSE', 'src/fonts/rocknroll-one-LICENSE.txt'];
+      const source = licenses.map((path) => readFileSync(resolve(root, path), 'utf8')).join('\n\n');
+      this.emitFile({ type: 'asset', fileName: 'font-license.txt', source });
     },
     configureServer(server) {
       server.middlewares.use(async (request, response, next) => {

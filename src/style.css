@@ -1,33 +1,96 @@
+/* 見出しの字。使う字だけを入れてある（README の「見た目の決まり」参照） */
+@font-face {
+  font-family: 'RocknRoll One';
+  src: url('./fonts/rocknroll-one-subset.woff2') format('woff2');
+  font-display: swap;
+}
+
+/* 英単語の字。練習プリントのお手本と同じ字の、太いもの */
+@font-face {
+  font-family: 'Edu SA Beginner Bold';
+  src: url('@fontsource/edu-sa-beginner/files/edu-sa-beginner-latin-700-normal.woff2') format('woff2');
+  font-display: swap;
+}
+
 :root {
-  --ink: #1f2a37;
-  --sub: #55616f;
-  --line: #c9d3dd;
-  --bg: #f3f7fa;
-  --accent: #0b6bb5;
-  --accent-soft: #e2f0fb;
+  --ink: #22304d;
+  --sub: #4a5873;
+  --sky: #bfe4f8;
+  --field: #e1f2cf;
+  --field-edge: #a9c98e;
+  --paper: #fff;
+  /* 部品は、モンスターの絵と同じように「塗り＋同じ系統のこい色のふち」で描く */
+  --edge: #8195ab;
+  --sun: #ffc93c;
+  --sun-edge: #b9791a;
+  --water: #a9dcf7;
+  --water-edge: #1f6fa3;
   --warn: #a12a1c;
   --good: #1a7340;
-  --good-soft: #e5f5ea;
-  --bad-soft: #fcebe8;
+  --good-soft: #cdeed6;
+  --bad-soft: #fbded9;
+  /* 英語ノートの4本線 */
+  --rule: #b4c6d6;
+  --base-line: #e0705f;
+  --body-font: 'UD Digi Kyokasho NK-R', 'Hiragino Maru Gothic ProN', 'BIZ UDPGothic', sans-serif;
+  --title-font: 'RocknRoll One', var(--body-font);
+  --word-font: 'Edu SA Beginner Bold', var(--body-font);
+  /* 空と丘。画面の左右いっぱいにのばして使う */
+  --hills: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 100' preserveAspectRatio='none'%3E%3Cpath fill='%23bfe4f8' d='M0 0h120v100H0z'/%3E%3Cpath fill='%23a5d98b' d='M0 62Q7 44 15 58T31 56 46 60 60 52 75 60 91 55 105 60 120 54V100H0z'/%3E%3Cpath fill='%23e1f2cf' d='M0 76Q10 66 20 74T40 72 60 76 80 71 100 75 120 72V101H0z'/%3E%3C/svg%3E");
+  /* 場面がない画面の見出し用。文字に重ならないように、丘を低くしたもの */
+  --low-hills: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -45 120 145' preserveAspectRatio='none'%3E%3Cpath fill='%23bfe4f8' d='M0-45h120V100H0z'/%3E%3Cpath fill='%23a5d98b' d='M0 62Q7 44 15 58T31 56 46 60 60 52 75 60 91 55 105 60 120 54V100H0z'/%3E%3Cpath fill='%23e1f2cf' d='M0 76Q10 66 20 74T40 72 60 76 80 71 100 75 120 72V101H0z'/%3E%3C/svg%3E");
 }
 
 * {
   box-sizing: border-box;
 }
 
+html {
+  background: var(--field);
+  /* 左右いっぱいの空や丘で、横スクロールが出ないようにする */
+  overflow-x: hidden;
+}
+
+/* けっかで勝ったときは、空を夕やけの色にする */
+body:has(.scene.won) {
+  --sky: #ffdf8a;
+}
+
 body {
   max-width: 960px;
   margin: 0 auto;
-  padding: 16px 16px 48px;
-  background: var(--bg);
+  padding: 0 16px 48px;
   color: var(--ink);
-  font-family: 'UD Digi Kyokasho NK-R', 'Hiragino Maru Gothic ProN', 'BIZ UDPGothic', sans-serif;
+  font-family: var(--body-font);
   line-height: 1.6;
+  /* ことばの途中で折り返さない。使えないブラウザでは、ふつうの折り返しになる */
+  word-break: auto-phrase;
+}
+
+/* 空の続き */
+header,
+.level-sky,
+.quiz-top,
+body:has(.scene) #status {
+  border-image: linear-gradient(var(--sky) 0 0) fill 0 / 0 / 0 100vw;
+}
+
+header {
+  padding: 10px 0 4px;
+}
+
+/* 場面がない画面では、見出しの下に丘を出す */
+body:not(:has(.scene)) header {
+  padding-bottom: 48px;
+  border-image: var(--low-hills) fill 0 / 0 / 0 100vw;
 }
 
 h1 {
   margin: 0;
-  font-size: 1.375rem;
+  font-family: var(--title-font);
+  font-size: 1.5rem;
+  font-weight: normal;
+  line-height: 1.4;
   text-align: center;
 }
 
@@ -43,18 +106,24 @@ button {
 }
 
 button:focus-visible,
+a:focus-visible,
+summary:focus-visible,
 .option input:focus-visible + span {
-  outline: 3px solid var(--accent);
-  outline-offset: 2px;
+  outline: 3px solid var(--water-edge);
+  outline-offset: 3px;
 }
 
 #status {
   position: sticky;
   top: 0;
-  z-index: 1;
-  background: var(--bg);
+  z-index: 2;
+  background: var(--field);
   color: var(--warn);
   font-weight: bold;
+}
+
+body:has(.scene) #status {
+  background: none;
 }
 
 /* クイズでは、固定すると小さい画面で英単語を隠してしまう */
@@ -64,57 +133,100 @@ button:focus-visible,
 
 .theme-title {
   margin: 32px 0 12px;
+  font-family: var(--title-font);
   font-size: 1.25rem;
+  font-weight: normal;
+  line-height: 1.4;
 }
+
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px 8px;
+  margin: 28px 0 10px;
+}
+
+.section-head .theme-title {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.section-head .sub-button {
+  min-height: 44px;
+  padding: 6px 12px;
+  font-size: 0.9375rem;
+  white-space: nowrap;
+}
+
+/* 単語カード。ノートの紙に、4本線を引いて単語をのせる */
 
 .cards {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
-  gap: 12px;
+  gap: 14px 12px;
 }
 
 .card {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
   align-items: baseline;
   align-content: flex-start;
-  gap: 4px 12px;
-  padding: 16px;
-  border: 2px solid var(--line);
-  border-radius: 12px;
-  background: #fff;
+  gap: 2px 12px;
+  padding: 8px 16px 12px;
+  border: 0;
+  border-radius: 3px;
+  background: var(--paper);
+  box-shadow: 0 3px 0 var(--field-edge);
   color: inherit;
   text-align: left;
 }
 
-.card.playing,
-.listen.playing {
-  border-color: var(--accent);
-  background: var(--accent-soft);
+.card:active {
+  translate: 0 2px;
+  box-shadow: 0 1px 0 var(--field-edge);
+}
+
+.card.playing {
+  background: #fff6d6;
+}
+
+/* 線の高さは、字の大きさを1としたときの位置。print.ts の4本線と同じ割合 */
+.word,
+.prompt-word {
+  background:
+    linear-gradient(transparent 0.395em, var(--rule) 0 calc(0.395em + 1px), transparent 0) 0 0 / 100% 1.6em,
+    linear-gradient(transparent 0.755em, var(--rule) 0 calc(0.755em + 1px), transparent 0) 0 0 / 100% 1.6em,
+    linear-gradient(transparent 1.18em, var(--base-line) 0 calc(1.18em + 2px), transparent 0) 0 0 / 100% 1.6em,
+    linear-gradient(transparent 1.54em, var(--rule) 0 calc(1.54em + 1px), transparent 0) 0 0 / 100% 1.6em;
+  font-family: var(--word-font);
+  font-weight: normal;
+  line-height: 1.6;
 }
 
 .word {
-  color: var(--accent);
-  font-size: 1.75rem;
-  font-weight: bold;
-  line-height: 1.3;
+  flex-basis: 100%;
+  margin-bottom: 6px;
+  padding-left: 6px;
+  font-size: 1.875rem;
 }
 
 .meaning {
-  /* 単語と同じ行に入りきらないときは、次の行の右端に送る */
-  margin-left: auto;
+  flex: 1;
   font-size: 1.125rem;
+  font-weight: bold;
 }
 
 .example-en,
-.example-ja,
-.tags {
+.example-ja {
   flex-basis: 100%;
 }
 
-.tags {
-  text-align: right;
+/* 意味と同じ行の右に置く。読み上げる順番は変えない */
+.example-en,
+.example-ja {
+  order: 1;
 }
 
 .example-ja,
@@ -123,29 +235,70 @@ button:focus-visible,
   font-size: 0.875rem;
 }
 
+/* スピーカーの印。押すと音が出るものに付ける */
+.listen::before,
+.word::after {
+  display: inline-block;
+  width: 1.25em;
+  height: 1.25em;
+  background: var(--water-edge);
+  content: '';
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 9v6h4l6 5V4L7 9z'/%3E%3Cpath d='M16 8.5q3 3.5 0 7M18.5 5.5q6 6.5 0 13' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.listen::before {
+  margin-right: 6px;
+  vertical-align: -0.25em;
+}
+
+.word::after {
+  float: right;
+  width: 24px;
+  height: 1.6em;
+}
+
+/* ボタン */
+
 .main-button,
+.sub-button,
+.listen,
+.choice {
+  border: 2px solid var(--edge);
+  border-radius: 12px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
 .sub-button,
 .listen {
   min-height: 48px;
-  padding: 8px 20px;
-  border: 2px solid var(--accent);
-  border-radius: 12px;
-  background: #fff;
-  color: var(--accent);
+  padding: 8px 18px;
+}
+
+.listen {
+  border-color: var(--water-edge);
   font-weight: bold;
 }
 
-.main-button {
-  min-height: 56px;
-  background: var(--accent);
-  color: #fff;
-  font-size: 1.25rem;
+.listen.playing {
+  background: var(--water);
 }
 
-.sub-button {
-  border-color: var(--line);
-  color: var(--ink);
-  font-weight: normal;
+.main-button {
+  min-height: 60px;
+  padding: 8px 20px;
+  border: 3px solid var(--sun-edge);
+  border-radius: 16px;
+  background: var(--sun);
+  box-shadow: 0 5px 0 var(--sun-edge);
+  font-family: var(--title-font);
+  font-size: 1.375rem;
+  line-height: 1.4;
+}
+
+.main-button:active {
+  translate: 0 4px;
+  box-shadow: 0 1px 0 var(--sun-edge);
 }
 
 .lead {
@@ -163,18 +316,25 @@ button:focus-visible,
 }
 
 .theme-links a {
-  padding: 8px 14px;
-  border: 2px solid var(--line);
-  border-radius: 12px;
-  background: #fff;
+  padding: 9px 16px;
+  border-radius: 99px;
+  background: var(--paper);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.theme-links a:hover {
+  background: var(--water);
 }
 
 a {
-  color: var(--accent);
+  color: var(--ink);
 }
 
 a.main-button {
-  display: block;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   text-align: center;
   text-decoration: none;
 }
@@ -188,14 +348,15 @@ a.main-button {
 .phrases {
   margin: 0;
   padding: 12px 16px;
-  border-radius: 12px;
-  background: #fff;
+  border-radius: 3px;
+  background: var(--paper);
+  box-shadow: 0 3px 0 var(--field-edge);
 }
 
 .phrases dt {
-  color: var(--accent);
-  font-size: 1.125rem;
-  font-weight: bold;
+  font-family: var(--word-font);
+  font-size: 1.375rem;
+  line-height: 1.4;
 }
 
 .phrases dd {
@@ -203,7 +364,7 @@ a.main-button {
 }
 
 .phrases dd + dt {
-  margin-top: 8px;
+  margin-top: 10px;
 }
 
 /* ホーム */
@@ -219,34 +380,13 @@ a.main-button {
   width: 100%;
 }
 
-.home-buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 12px;
+.home > .sound {
+  display: block;
+  margin: 28px auto 0;
 }
 
-.home-buttons > * {
-  flex: 1 1 auto;
-}
-
-.player {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin: 8px 0 12px;
-  padding: 8px 12px;
-  border: 2px solid var(--line);
-  border-radius: 12px;
-  background: #fff;
-}
-
-.player .hero {
-  width: 52px;
-}
-
-.level {
-  flex: 1;
+.level-sky {
+  padding-bottom: 4px;
 }
 
 .level-row {
@@ -257,20 +397,26 @@ a.main-button {
   gap: 0 12px;
 }
 
+.level-row b {
+  font-family: var(--title-font);
+  font-size: 1.125rem;
+  font-weight: normal;
+}
+
 .level-row span {
-  color: var(--sub);
   font-size: 0.875rem;
 }
 
 .theme-picker {
-  margin: 0 0 12px;
-  border: 2px solid var(--line);
+  margin: 0 0 14px;
+  border: 2px solid var(--edge);
   border-radius: 12px;
-  background: #fff;
+  background: var(--paper);
 }
 
 .theme-picker summary {
-  padding: 8px 16px;
+  padding: 9px 16px;
+  border-radius: 10px;
   cursor: pointer;
   touch-action: manipulation;
 }
@@ -284,9 +430,14 @@ a.main-button {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin: 0 0 12px;
+  margin: 0 0 10px;
   padding: 0;
   border: 0;
+}
+
+.home > .options .option {
+  flex: 1;
+  text-align: center;
 }
 
 .option {
@@ -301,22 +452,20 @@ a.main-button {
 
 .option span {
   display: block;
-  padding: 8px 16px;
-  border: 2px solid var(--line);
+  padding: 9px 14px;
+  border: 2px solid var(--edge);
   border-radius: 12px;
-  background: #fff;
+  background: var(--paper);
   cursor: pointer;
 }
 
 .option input:checked + span {
-  border-color: var(--accent);
-  background: var(--accent-soft);
-  color: var(--accent);
+  border-color: var(--water-edge);
+  background: var(--water);
   font-weight: bold;
 }
 
 .learned {
-  color: var(--sub);
   font-size: 0.875rem;
 }
 
@@ -326,9 +475,7 @@ a.main-button {
   position: relative;
   /* 小さい画面でも、選択肢が下にはみ出さない高さにする */
   height: clamp(128px, 26vh, 200px);
-  overflow: hidden;
-  border-radius: 16px;
-  background: linear-gradient(#c4e5fb 55%, #a8db8f 55%);
+  border-image: var(--hills) fill 0 / 0 / 0 100vw;
 }
 
 .scene > * {
@@ -346,7 +493,7 @@ a.main-button {
 .scene > .monster,
 .scene .enemy {
   /* 下の文字と重ならない位置にする */
-  bottom: 21%;
+  bottom: 23%;
   height: 52%;
   aspect-ratio: 1;
 }
@@ -370,9 +517,9 @@ a.main-button {
 }
 
 .scene-top {
-  top: 8px;
-  right: 12px;
-  left: 12px;
+  top: 4px;
+  right: 0;
+  left: 0;
   font-size: 0.875rem;
   line-height: 1.4;
 }
@@ -383,78 +530,92 @@ a.main-button {
 }
 
 .bar {
-  height: 12px;
+  height: 14px;
   overflow: hidden;
-  border-radius: 6px;
-  background: #dbe3ec;
-}
-
-.bar.hp {
-  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: 7px;
+  background: var(--paper);
 }
 
 .bar > div {
   height: 100%;
-  border-radius: 6px;
-  background: #f2a71b;
+  background: var(--sun);
   transition: width 0.5s;
 }
 
 .bar.hp > div {
-  background: #2fa75b;
+  background: #3fb56b;
 }
 
+/* RPG のメッセージの窓 */
 .scene-text {
   z-index: 1;
-  padding: 2px 12px;
-  border-radius: 99px;
-  background: #fff;
+  padding: 4px 16px;
+  border: 2px solid #fff;
+  border-radius: 6px;
+  background: var(--ink);
+  box-shadow: 0 0 0 3px var(--ink);
+  color: #fff;
+  font-family: var(--title-font);
   font-size: 1rem;
-  font-weight: bold;
+  font-weight: normal;
+  line-height: 1.4;
   white-space: nowrap;
 }
 
-.battle .scene-text {
+.battle .scene-text,
+.encounter .scene-text {
   bottom: 4px;
-  line-height: 1.4;
   left: 50%;
   transform: translateX(-50%);
 }
 
 .battle.attack .scene-text,
 .battle.cheer .scene-text {
-  background: #ffcf3f;
+  border-color: var(--ink);
+  background: var(--sun);
+  color: var(--ink);
 }
 
-.encounter {
-  margin-bottom: 12px;
+.scene.encounter {
+  height: clamp(176px, 31vh, 280px);
+  margin-bottom: 18px;
+}
+
+.scene.encounter .scene-text {
+  right: 3px;
+  bottom: 3px;
+  left: 3px;
+  padding: 8px 16px;
+  font-size: 1.125rem;
+  text-align: center;
+  transform: none;
+}
+
+.scene.encounter .hero {
+  bottom: 31%;
+  left: 10%;
+  height: 42%;
+}
+
+.scene.encounter > .monster {
+  right: 10%;
+  bottom: 29%;
+  height: 66%;
 }
 
 .encounter .badge {
-  top: 10px;
-  left: 10px;
+  top: 6px;
+  left: 0;
   padding: 2px 12px;
   border-radius: 99px;
-  background: #ffcf3f;
+  background: var(--paper);
   font-size: 0.875rem;
   font-weight: bold;
 }
 
-.scene.encounter > .monster {
-  right: auto;
-  left: 50%;
-  height: 64%;
-  transform: translateX(-50%);
-}
-
-.encounter .scene-text {
-  bottom: 6px;
-  left: 50%;
-  transform: translateX(-50%);
-}
-
 .ending .scene-text {
-  top: 10px;
+  top: 8px;
   left: 50%;
   max-width: calc(100% - 16px);
   font-size: clamp(1rem, 5vw, 1.25rem);
@@ -468,7 +629,7 @@ a.main-button {
 }
 
 .scene.won {
-  background: radial-gradient(circle at 50% 70%, #fff6cf, #ffd978);
+  border-image: linear-gradient(var(--sky) 30%, var(--field)) fill 0 / 0 / 0 100vw;
 }
 
 .scene.won .hero {
@@ -484,7 +645,8 @@ a.main-button {
 }
 
 .confetti {
-  inset: 0;
+  inset: 0 -16px;
+  overflow: hidden;
 }
 
 .confetti i {
@@ -575,10 +737,6 @@ a.main-button {
 
 /* モンスターずかん */
 
-.zukan > .sub-button {
-  margin-top: 12px;
-}
-
 .tiles {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
@@ -592,42 +750,54 @@ a.main-button {
   grid-template-columns: repeat(4, 1fr);
 }
 
-.home .theme-title {
-  margin: 20px 0 8px;
-  font-size: 1.125rem;
-}
-
 .tile {
-  padding: 6px 0;
-  border: 2px solid var(--line);
-  border-radius: 12px;
-  background: #fff;
+  position: relative;
+  padding: 8px 0 6px;
+  border-radius: 10px;
+  background: var(--paper);
   font-size: 0.75rem;
   line-height: 1.4;
   text-align: center;
 }
 
-.tile .monster,
-.question {
-  height: 56px;
-  font-size: 2rem;
-  line-height: 56px;
+.tile .monster {
+  height: 60px;
 }
 
 .tile-name {
   font-weight: bold;
 }
 
+.tile-place {
+  color: var(--sub);
+}
+
+/* まだのモンスターは、かげだけ見せる */
 .tile.unknown {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  background: #e6ebf1;
+  background: #cbe2b6;
 }
 
-.tile.unknown,
-.tile-place {
-  color: var(--sub);
+.tile.unknown .tile-place {
+  color: var(--ink);
+}
+
+.tile.unknown .monster {
+  filter: brightness(0);
+  opacity: 0.45;
+}
+
+.question {
+  position: absolute;
+  top: 8px;
+  right: 0;
+  left: 0;
+  color: #fff;
+  font-family: var(--title-font);
+  font-size: 1.75rem;
+  line-height: 66px;
 }
 
 /* クイズ */
@@ -636,54 +806,62 @@ a.main-button {
   outline: none;
 }
 
-.ending {
-  margin-top: 12px;
-}
-
 .quiz-top {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin: 8px 0;
+  padding: 4px 0;
 }
 
 .prompt {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
   align-items: center;
-  gap: 4px 12px;
-  margin: 8px 0 12px;
+  gap: 4px 8px;
+  margin: 8px 0 11px;
+  padding: 2px 8px;
+  border-radius: 3px;
+  background: var(--paper);
+  box-shadow: 0 3px 0 var(--field-edge);
 }
 
 .prompt-word {
-  color: var(--accent);
-  font-size: clamp(1.75rem, 9vw, 2.5rem);
-  line-height: 1.2;
+  flex: 1 1 auto;
+  padding-left: 6px;
+  font-size: clamp(2rem, 9vw, 2.75rem);
   overflow-wrap: anywhere;
+}
+
+/* 長い単語でも、できるだけ1行にならべる */
+.prompt .listen {
+  padding: 6px 10px;
+  font-size: 0.9375rem;
 }
 
 .choices {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 8px;
+  gap: 10px 8px;
 }
 
 .choice {
   position: relative;
-  min-height: 72px;
+  min-height: 68px;
   padding: 8px 12px;
-  border: 2px solid var(--line);
-  border-radius: 12px;
-  background: #fff;
-  color: var(--ink);
+  box-shadow: 0 3px 0 var(--edge);
   font-size: 1.125rem;
   /* 「おばあさん、祖母」は「、」で折り返す。入りきらない長い語だけ途中で折る */
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
 
+.choice:active:enabled {
+  translate: 0 2px;
+  box-shadow: 0 1px 0 var(--edge);
+}
+
 .choice:disabled {
+  box-shadow: none;
   cursor: default;
 }
 
@@ -727,9 +905,9 @@ a.main-button {
 
 .feedback.good,
 .feedback.bad {
-  margin-top: 12px;
-  padding: 12px 16px;
-  border-radius: 12px;
+  margin-top: 10px;
+  padding: 10px 16px;
+  border-radius: 3px;
   background: var(--good-soft);
 }
 
@@ -750,24 +928,33 @@ a.main-button {
 .quiz-bottom {
   display: flex;
   gap: 8px;
-  margin-top: 12px;
+  margin-top: 10px;
+  padding-bottom: 5px;
+}
+
+.quiz-bottom > * {
+  padding-right: 12px;
+  padding-left: 12px;
 }
 
 .quiz-bottom .main-button {
   flex: 1;
+  min-height: 56px;
+  font-size: clamp(1.125rem, 5.8vw, 1.375rem);
 }
 
 .score {
-  margin-top: 12px;
-  padding: 12px 16px;
-  border-radius: 12px;
-  background: #fff;
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: 3px;
+  background: var(--paper);
+  box-shadow: 0 3px 0 var(--field-edge);
   text-align: center;
 }
 
 .score-count {
+  font-family: var(--title-font);
   font-size: 1.25rem;
-  font-weight: bold;
 }
 
 .score .level {
@@ -777,14 +964,15 @@ a.main-button {
 /* 狭い画面では、ことばの途中ではなく空白で折り返す */
 .score,
 .verdict,
-.result-buttons {
+.result-buttons,
+.main-button {
   word-break: keep-all;
 }
 
 .result-buttons {
   display: grid;
-  gap: 12px;
-  margin-top: 16px;
+  gap: 14px;
+  margin-top: 18px;
 }
 
 /* 練習プリント（A4）。画面には出さない */
@@ -797,6 +985,10 @@ a.main-button {
   @page {
     size: A4;
     margin: 12mm;
+  }
+
+  html {
+    background: #fff;
   }
 
   body:has(> .sheets) {

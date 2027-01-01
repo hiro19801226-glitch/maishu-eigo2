@@ -1,4 +1,3 @@
-import { drawHero } from '../art';
 import { button, el } from '../dom';
 import { allMonsters, defeatedMonsters, findOpponent, isDefeated } from '../monsters';
 import { getRecord } from '../progress';
@@ -42,6 +41,13 @@ function createOptions<T extends string>(
     fieldset.append(option);
   }
   return fieldset;
+}
+
+/** 見出しと、その右に置くボタン */
+function createSectionHead(title: HTMLElement, action: HTMLElement): HTMLElement {
+  const head = el('div', 'section-head');
+  head.append(title, action);
+  return head;
 }
 
 /** テーマ別のページへのリンク。検索のロボットも、ここからたどる */
@@ -92,26 +98,20 @@ export function createHome({ onStart, onList, onZukan }: HomeActions): HTMLEleme
     update();
   }
 
-  const player = el('div', 'player');
   const status = createLevel();
+  status.classList.add('level-sky');
   status.append(learned);
-  player.append(drawHero(), status);
 
   const soundLabel = () => `こうかおん：${settings.sound ? 'あり' : 'なし'}`;
-  const buttons = el('div', 'home-buttons');
-  buttons.append(
-    button('sub-button', 'ずかんを見る', onZukan),
-    button('sub-button', 'ことばいちらんを見る', onList),
-    button('sub-button', soundLabel(), (self) => {
-      changeSettings({ sound: !settings.sound });
-      self.textContent = soundLabel();
-      playSound('hit');
-    }),
-  );
+  const soundButton = button('sub-button sound', soundLabel(), (self) => {
+    changeSettings({ sound: !settings.sound });
+    self.textContent = soundLabel();
+    playSound('hit');
+  });
 
   updateThemes();
   screen.append(
-    player,
+    status,
     encounter,
     createOptions('grade', '学年', GRADES, settings.grade, (grade) => {
       changeSettings({ grade });
@@ -119,12 +119,15 @@ export function createHome({ onStart, onList, onZukan }: HomeActions): HTMLEleme
     }),
     themePicker,
     start,
-    createZukanTitle(),
+    createSectionHead(createZukanTitle(), button('sub-button', 'ずかんを見る', onZukan)),
     // さいきんたおした3体と、まだのもの
     createTiles([...defeatedMonsters().slice(0, 3), ...allMonsters.filter((m) => !isDefeated(m))].slice(0, 4)),
-    buttons,
-    el('h2', 'theme-title', 'テーマ別の英単語'),
+    createSectionHead(
+      el('h2', 'theme-title', 'テーマ別の英単語'),
+      button('sub-button', 'ことばいちらんを見る', onList),
+    ),
     createThemeLinks(),
+    soundButton,
   );
   return screen;
 }

@@ -142,6 +142,7 @@ export function createThemeHtml(theme: Theme, words: ListedWord[]): string {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#bfe4f8" />
     <meta name="description" content="${escape(description)}" />
     <link rel="canonical" href="${SITE_URL}words/${theme}/" />
     <link rel="icon" href="/icon.svg" type="image/svg+xml" sizes="any" />

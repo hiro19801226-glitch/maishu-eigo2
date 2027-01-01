@@ -5,8 +5,8 @@ import { allMonsters, defeatedMonsters, isDefeated, type Monster } from '../mons
 function createTile(monster: Monster): HTMLElement {
   const known = isDefeated(monster);
   const tile = el('li', known ? 'tile' : 'tile unknown');
-  if (known) tile.append(drawMonster(monster.look), el('p', 'tile-name', monster.name));
-  else tile.append(el('p', 'question', '？'));
+  // まだのモンスターは、style.css でかげにする
+  tile.append(drawMonster(monster.look), known ? el('p', 'tile-name', monster.name) : el('p', 'question', '？'));
   tile.append(el('p', 'tile-place', monster.place));
   return tile;
 }
